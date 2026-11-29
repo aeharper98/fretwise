@@ -190,8 +190,9 @@ struct WidgetHelpView: View {
                 Section {
                     step(1, "Lock your iPhone, then touch and hold the Lock Screen until it zooms out.")
                     step(2, "Tap Customize, then choose the Lock Screen.")
-                    step(3, "Tap the widget area — under the clock, or along the bottom of the screen if your iPhone lets you put widgets there — and choose Porch Talk.")
-                    step(4, "Tap Done. A new saying shows up every hour; tap it to read what it means.")
+                    step(3, "Tap the widget area under the clock and choose Porch Talk. The wide one shows the whole saying.")
+                    step(4, "On iOS 26 you can drag the widget row down to the bottom of the screen, just above the flashlight and camera.")
+                    step(5, "Tap Done. A new saying shows up every hour; tap it to read what it means.")
                 } header: {
                     Text("Lock Screen")
                 }

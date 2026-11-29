@@ -129,8 +129,13 @@ struct SayingWidgetView: View {
     private var text: String {
         entry.saying?.text ?? "Open Porch Talk to hear what folks say around here."
     }
+    /// The region this saying comes from: the most local of the place's regions that says it,
+    /// or the saying's own region when the place has none.
     private var label: String {
-        entry.needsLocation ? "Open Porch Talk" : entry.place.shortLabel
+        if entry.needsLocation { return "Open Porch Talk" }
+        guard let saying = entry.saying else { return entry.place.shortLabel }
+        let id = entry.place.regions.first(where: { saying.regions.contains($0) }) ?? saying.regions.first
+        return id.flatMap { Library.shared.region($0)?.name } ?? entry.place.shortLabel
     }
     private var link: URL {
         if let saying = entry.saying, !entry.needsLocation { return URL(string: "porchtalk://saying/\(saying.id)")! }
