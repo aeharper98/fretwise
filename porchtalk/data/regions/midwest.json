@@ -1,0 +1,90 @@
+{
+  "id": "midwest",
+  "name": "The Midwest",
+  "country": "US",
+  "lang": "en-US",
+  "blurb": "Ohio to Iowa and Missouri: plain-spoken, polite to a fault, and shaped by the Germans and Scandinavians who farmed it.",
+  "sayings": [
+    {
+      "id": "ope",
+      "text": "Ope!",
+      "means": "The little noise a Midwesterner makes when they bump into you, drop something, or need to squeeze past.",
+      "example": "Ope, just gonna sneak right past ya.",
+      "also": ["uppermidwest"]
+    },
+    {
+      "id": "grab-a-pop",
+      "text": "Grab me a pop.",
+      "means": "Grab me a soda.",
+      "where": "The Midwest, the Great Lakes and the Northwest say “pop.” The South says “Coke,” and the coasts say “soda.”",
+      "example": "There's pop in the cooler.",
+      "also": ["uppermidwest", "pnw"]
+    },
+    {
+      "id": "come-with",
+      "text": "Wanna come with?",
+      "means": "Do you want to come along?",
+      "origin": "Probably from German and Scandinavian settlers, whose languages let “come with” stand on its own, like German “mitkommen.”",
+      "example": "I'm running to the hardware store. Wanna come with?",
+      "also": ["uppermidwest", "chicago"]
+    },
+    {
+      "id": "supper",
+      "text": "Supper's at five.",
+      "means": "The evening meal is at five. On the farm, “dinner” was the big meal at noon.",
+      "example": "Dinner's at noon and supper's at five, so don't be late.",
+      "also": ["south", "plains"]
+    },
+    {
+      "id": "you-betcha",
+      "text": "You betcha!",
+      "means": "You bet; absolutely.",
+      "example": "Need a hand with that? You betcha.",
+      "also": ["uppermidwest"]
+    },
+    {
+      "id": "round-on-the-ends",
+      "text": "Round on the ends and high in the middle.",
+      "means": "The old riddle answer for O-hi-O.",
+      "where": "Ohio, where every schoolkid knows it.",
+      "example": "What's round on the ends and high in the middle? Ohio."
+    },
+    {
+      "id": "please-cincinnati",
+      "text": "Please?",
+      "means": "Pardon? What did you say?",
+      "where": "Cincinnati.",
+      "origin": "A habit from the city's many German immigrants: in German, “Bitte?” means both “please” and “come again?”",
+      "example": "Please? I didn't catch that."
+    },
+    {
+      "id": "gym-shoes",
+      "text": "Put on your gym shoes.",
+      "means": "Put on your sneakers.",
+      "where": "Chicago, Cincinnati, Detroit and around the Great Lakes.",
+      "example": "We're walking to the park, so put on your gym shoes.",
+      "also": ["chicago"]
+    },
+    {
+      "id": "warsh-up",
+      "text": "Go warsh up for supper.",
+      "means": "Go wash your hands before supper.",
+      "where": "Missouri and pockets of the Midland, where “wash” picks up an r.",
+      "example": "Get in here and warsh up for supper."
+    },
+    {
+      "id": "cattywampus",
+      "text": "It's all cattywampus.",
+      "means": "It's crooked, askew, out of whack.",
+      "example": "The garage door's off the track and all cattywampus.",
+      "also": ["south"]
+    },
+    {
+      "id": "not-the-heat",
+      "text": "It's not the heat, it's the humidity.",
+      "means": "The heat isn't the problem; it's how muggy it is.",
+      "example": "Ninety degrees and my shirt's soaked. It's not the heat, it's the humidity.",
+      "also": ["south", "florida"]
+    }
+  ]
+}

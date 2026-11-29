@@ -1,0 +1,131 @@
+name: Build Porch Talk for TestFlight
+
+# Porch Talk (porchtalk/): a lock screen widget app with sayings from where you are.
+# Run by hand from the Actions tab, or by pushing a tag like porchtalk-v1.0.
+on:
+  workflow_dispatch:
+  push:
+    tags: ['porchtalk-v*']
+
+concurrency:
+  group: porchtalk
+  cancel-in-progress: false
+
+env:
+  APP_ID: com.aeharper98.porchtalk
+  WIDGET_ID: com.aeharper98.porchtalk.widget
+  HOMEBREW_NO_AUTO_UPDATE: 1
+
+jobs:
+  ios:
+    runs-on: macos-latest
+    timeout-minutes: 45
+    env:
+      ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+      ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+      ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+      APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+    steps:
+      - name: Check that the Apple secrets are set
+        run: |
+          missing=0
+          for v in ASC_KEY_ID ASC_ISSUER_ID ASC_KEY_P8 APPLE_TEAM_ID; do
+            if [ -z "${!v}" ]; then echo "::error::Add the repository secret $v (Settings > Secrets and variables > Actions)."; missing=1; fi
+          done
+          exit $missing
+
+      - uses: actions/checkout@v4
+
+      - name: Check the sayings
+        run: python3 porchtalk/tools/build.py --check
+
+      - uses: maxim-lobanov/setup-xcode@v1
+        with:
+          xcode-version: latest-stable
+
+      - name: Generate the Xcode project
+        run: |
+          brew install xcodegen
+          xcodegen generate --spec porchtalk/project.yml
+
+      - name: Write the App Store Connect key
+        run: |
+          mkdir -p "$RUNNER_TEMP/keys"
+          printf '%s\n' "$ASC_KEY_P8" > "$RUNNER_TEMP/keys/AuthKey_$ASC_KEY_ID.p8"
+          echo "ASC_KEY_PATH=$RUNNER_TEMP/keys/AuthKey_$ASC_KEY_ID.p8" >> "$GITHUB_ENV"
+
+      # App Store Connect's API can register app IDs but can't create an app record: that's a
+      # one-time step on the website. Until it exists the build is signed but not uploaded.
+      - name: Register the app IDs and look for the App Store Connect app
+        id: asc
+        run: |
+          python3 ci/asc.py register "$APP_ID" "Porch Talk"
+          python3 ci/asc.py register "$WIDGET_ID" "Porch Talk Widget"
+          if python3 ci/asc.py app "$APP_ID"; then echo "upload=true" >> "$GITHUB_OUTPUT"; else echo "upload=false" >> "$GITHUB_OUTPUT"; fi
+
+      # Built unsigned, then signed at export with Apple's cloud-managed certificate (see testflight.yml).
+      - name: Archive
+        run: |
+          xcodebuild -project porchtalk/PorchTalk.xcodeproj -scheme PorchTalk -configuration Release \
+            -destination 'generic/platform=iOS' \
+            -archivePath "$RUNNER_TEMP/PorchTalk.xcarchive" \
+            DEVELOPMENT_TEAM="$APPLE_TEAM_ID" \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            CURRENT_PROJECT_VERSION="${{ github.run_number }}" \
+            archive
+
+      - name: Sign for the App Store
+        run: |
+          write_options() {
+            cat > "$RUNNER_TEMP/ExportOptions-$1.plist" <<PLIST
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0">
+          <dict>
+            <key>method</key><string>app-store-connect</string>
+            <key>destination</key><string>$1</string>
+            <key>teamID</key><string>$APPLE_TEAM_ID</string>
+            <key>signingStyle</key><string>automatic</string>
+            <key>manageAppVersionAndBuildNumber</key><false/>
+          </dict>
+          </plist>
+          PLIST
+          }
+          write_options export
+          write_options upload
+          xcodebuild -exportArchive \
+            -archivePath "$RUNNER_TEMP/PorchTalk.xcarchive" \
+            -exportOptionsPlist "$RUNNER_TEMP/ExportOptions-export.plist" \
+            -exportPath "$RUNNER_TEMP/export" \
+            -allowProvisioningUpdates \
+            -authenticationKeyPath "$ASC_KEY_PATH" \
+            -authenticationKeyID "$ASC_KEY_ID" \
+            -authenticationKeyIssuerID "$ASC_ISSUER_ID"
+          IPA=$(ls "$RUNNER_TEMP"/export/*.ipa | head -1)
+          ls -la "$RUNNER_TEMP/export"
+          unzip -q "$IPA" -d "$RUNNER_TEMP/ipa"
+          echo "Inside the app:"; ls "$RUNNER_TEMP"/ipa/Payload/*.app/PlugIns
+          ci/check-entitlements.sh "$IPA" application-identifier
+
+      - name: Upload to TestFlight
+        if: steps.asc.outputs.upload == 'true'
+        run: |
+          xcodebuild -exportArchive \
+            -archivePath "$RUNNER_TEMP/PorchTalk.xcarchive" \
+            -exportOptionsPlist "$RUNNER_TEMP/ExportOptions-upload.plist" \
+            -exportPath "$RUNNER_TEMP/upload" \
+            -allowProvisioningUpdates \
+            -authenticationKeyPath "$ASC_KEY_PATH" \
+            -authenticationKeyID "$ASC_KEY_ID" \
+            -authenticationKeyIssuerID "$ASC_ISSUER_ID"
+          echo "Uploaded Porch Talk build ${{ github.run_number }}. It appears in TestFlight after Apple finishes processing."
+
+      - name: Not uploaded yet
+        if: steps.asc.outputs.upload != 'true'
+        run: echo "::notice::Porch Talk built and signed. Add the app in App Store Connect (bundle ID $APP_ID), then run this workflow again to upload it."
+
+      - name: Remove the key
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/keys"

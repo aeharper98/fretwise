@@ -1,0 +1,59 @@
+{
+  "id": "plains",
+  "name": "The Great Plains",
+  "country": "US",
+  "lang": "en-US",
+  "blurb": "Kansas, Nebraska, Oklahoma and the Dakotas: wheat, wind and sky, and farm sense that comes in short sentences.",
+  "sayings": [
+    {
+      "id": "flatter-than-a-pancake",
+      "text": "Flatter than a pancake.",
+      "means": "Completely flat.",
+      "origin": "In 2003 a group of geographers measured a pancake and the state of Kansas and reported that Kansas really is flatter.",
+      "example": "You can watch your dog run away for three days out here. It's flatter than a pancake."
+    },
+    {
+      "id": "boomer-sooner",
+      "text": "Boomer Sooner!",
+      "means": "Oklahoma's rallying cry.",
+      "origin": "“Sooners” were settlers who slipped into the territory before the official start of the Land Run of 1889; “Boomers” had campaigned to open the land.",
+      "example": "Boomer Sooner! Game's at two."
+    },
+    {
+      "id": "root-hog-or-die",
+      "text": "Root hog or die.",
+      "means": "Fend for yourself: work hard or go without.",
+      "origin": "An old frontier saying, in print by the 1830s, from hogs left to forage for their own food.",
+      "example": "Nobody's coming to bail us out. It's root hog or die.",
+      "also": ["west"]
+    },
+    {
+      "id": "make-hay",
+      "text": "Make hay while the sun shines.",
+      "means": "Make the most of a good chance while it lasts.",
+      "origin": "An English farm proverb; John Heywood collected it in 1546.",
+      "example": "The market's good this week. Make hay while the sun shines.",
+      "also": ["midwest"]
+    },
+    {
+      "id": "wind-stops",
+      "text": "If the wind ever quits, we'll all fall over.",
+      "means": "A joke about the wind that never stops blowing on the plains.",
+      "example": "Lean into it. If the wind ever quits, we'll all fall over."
+    },
+    {
+      "id": "knee-high-fourth-of-july",
+      "text": "Knee-high by the Fourth of July.",
+      "means": "The old farmer's yardstick: corn should be knee-high by Independence Day.",
+      "where": "Corn country, from Nebraska to Ohio. With today's seed the corn is usually well past that.",
+      "example": "Corn's looking good, better than knee-high by the Fourth of July.",
+      "also": ["midwest"]
+    },
+    {
+      "id": "dont-count-chickens",
+      "text": "Don't count your chickens before they hatch.",
+      "means": "Don't count on something until it actually happens.",
+      "example": "The rain's not here yet. Don't count your chickens before they hatch."
+    }
+  ]
+}

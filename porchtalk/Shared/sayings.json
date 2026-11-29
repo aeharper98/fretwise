@@ -1,0 +1,1117 @@
+{
+ "regions": [
+  {
+   "id": "appalachia",
+   "name": "Appalachia",
+   "country": "US",
+   "blurb": "The mountains and hollers from north Georgia up through West Virginia, where old words from Scots-Irish and English settlers held on longer than almost anywhere else.",
+   "lang": "en-US"
+  },
+  {
+   "id": "chicago",
+   "name": "Chicago",
+   "country": "US",
+   "blurb": "The city of big shoulders, flat vowels and a wind with a name.",
+   "lang": "en-US"
+  },
+  {
+   "id": "florida",
+   "name": "Florida",
+   "country": "US",
+   "blurb": "Old Southern Florida in the north, everybody-from-somewhere-else in the south, and humidity everywhere.",
+   "lang": "en-US"
+  },
+  {
+   "id": "midwest",
+   "name": "The Midwest",
+   "country": "US",
+   "blurb": "Ohio to Iowa and Missouri: plain-spoken, polite to a fault, and shaped by the Germans and Scandinavians who farmed it.",
+   "lang": "en-US"
+  },
+  {
+   "id": "plains",
+   "name": "The Great Plains",
+   "country": "US",
+   "blurb": "Kansas, Nebraska, Oklahoma and the Dakotas: wheat, wind and sky, and farm sense that comes in short sentences.",
+   "lang": "en-US"
+  },
+  {
+   "id": "pnw",
+   "name": "The Pacific Northwest",
+   "country": "US",
+   "blurb": "Washington and Oregon: drizzle, evergreens and a few words borrowed from Chinook Jargon, the old trade language of the coast.",
+   "lang": "en-US"
+  },
+  {
+   "id": "south",
+   "name": "The South",
+   "country": "US",
+   "blurb": "From the Carolinas to Arkansas and down to the Gulf: slow vowels, quick wit, and manners that can say two things at once.",
+   "lang": "en-US"
+  },
+  {
+   "id": "texas",
+   "name": "Texas",
+   "country": "US",
+   "blurb": "Southern talk with a cowboy's swagger and a dash of Spanish, spread across a state big enough to have its own weather in every corner.",
+   "lang": "en-US"
+  },
+  {
+   "id": "uppermidwest",
+   "name": "The Upper Midwest",
+   "country": "US",
+   "blurb": "Minnesota, Wisconsin, Michigan and the Dakotas: long winters, lake cabins and Scandinavian manners that never complain out loud.",
+   "lang": "en-US"
+  },
+  {
+   "id": "west",
+   "name": "The Mountain West",
+   "country": "US",
+   "blurb": "Ranch country and high desert from Montana to Arizona, where cowboy sense still runs the conversation.",
+   "lang": "en-US"
+  }
+ ],
+ "places": [
+  {
+   "country": "US",
+   "regions": [
+    "appalachia",
+    "south"
+   ]
+  }
+ ],
+ "sayings": [
+  {
+   "id": "creek-dont-rise",
+   "text": "God willin' and the creek don't rise.",
+   "means": "If all goes to plan, barring something nobody can help.",
+   "where": "Mountain and rural Southern talk. You'll hear “Lord willin'” just as often.",
+   "origin": "The creek is just a creek: on back roads, high water could keep you home for days. A popular story says it began with Benjamin Hawkins writing about the Creek Nation in the 1700s, but nobody has ever found that letter.",
+   "example": "I'll be at the reunion Saturday, God willin' and the creek don't rise.",
+   "regions": [
+    "appalachia",
+    "south"
+   ]
+  },
+  {
+   "id": "ill-as-a-hornet",
+   "text": "Ill as a hornet.",
+   "means": "In a foul mood and ready to sting.",
+   "where": "In the mountains, “ill” means cross or bad-tempered, not sick.",
+   "example": "Don't ask Daddy about the truck yet. He's ill as a hornet.",
+   "regions": [
+    "appalachia"
+   ]
+  },
+  {
+   "id": "airish",
+   "text": "It's a mite airish out.",
+   "means": "It's a little chilly and breezy.",
+   "example": "Grab a jacket, it's a mite airish this morning.",
+   "regions": [
+    "appalachia"
+   ]
+  },
+  {
+   "id": "sigogglin",
+   "text": "That's all sigogglin.",
+   "means": "It's crooked, lopsided, out of square.",
+   "where": "West Virginia and the central mountains. Kin to “catawampus” and “slaunchways.”",
+   "example": "Hang that picture again, it's all sigogglin.",
+   "say": "si-GOG-lin",
+   "regions": [
+    "appalachia"
+   ]
+  },
+  {
+   "id": "mommicked",
+   "text": "You've plumb mommicked it up.",
+   "means": "You've made a real mess of it.",
+   "origin": "“Mommick” is an old English word for tearing something up. Shakespeare used it in Coriolanus, where a boy “mammocked” a butterfly.",
+   "example": "Who got into the flour? This kitchen's plumb mommicked.",
+   "regions": [
+    "appalachia"
+   ]
+  },
+  {
+   "id": "poke",
+   "text": "You want a poke for that?",
+   "means": "Do you want a paper bag for that?",
+   "where": "Appalachia and the hill country of the Midland.",
+   "origin": "“Poke” has meant a bag since the Middle Ages; it's the poke in “a pig in a poke,” and “pocket” started out as a little poke.",
+   "example": "Two pounds of apples. You want a poke for those?",
+   "regions": [
+    "appalachia"
+   ]
+  },
+  {
+   "id": "kindly",
+   "text": "I'm kindly tired.",
+   "means": "I'm kind of tired; a bit.",
+   "where": "In mountain talk, “kindly” softens just about anything.",
+   "example": "That stew's kindly salty, but I'll eat it.",
+   "regions": [
+    "appalachia"
+   ]
+  },
+  {
+   "id": "jarflies",
+   "text": "Listen at them jarflies.",
+   "means": "Listen to those cicadas.",
+   "where": "Kentucky, Tennessee and the mountains. “Listen at” is old mountain grammar too.",
+   "example": "Come August, the jarflies get so loud you can't hear the radio.",
+   "regions": [
+    "appalachia"
+   ]
+  },
+  {
+   "id": "set-a-spell",
+   "text": "Come in and set a spell.",
+   "means": "Come in, sit down and stay a while.",
+   "where": "Mountain and rural Southern hospitality. A “spell” is a stretch of time.",
+   "example": "Y'all come in and set a spell, the coffee's on.",
+   "regions": [
+    "appalachia",
+    "south"
+   ]
+  },
+  {
+   "id": "pert-near",
+   "text": "Pert near.",
+   "means": "Pretty near; almost.",
+   "where": "Appalachia, the Ozarks and the farm country of the Midwest.",
+   "example": "We're pert near done with the hay.",
+   "regions": [
+    "appalachia",
+    "plains"
+   ]
+  },
+  {
+   "id": "gaum",
+   "text": "What a gaum!",
+   "means": "What a sticky mess. To “gaum it up” is to smear and muddle it.",
+   "example": "The young'uns got syrup everywhere. What a gaum.",
+   "say": "gawm",
+   "regions": [
+    "appalachia"
+   ]
+  },
+  {
+   "id": "young-uns",
+   "text": "Round up the young'uns.",
+   "means": "Gather up the children.",
+   "example": "Round up the young'uns, supper's ready.",
+   "regions": [
+    "appalachia",
+    "south"
+   ]
+  },
+  {
+   "id": "i-reckon",
+   "text": "I reckon so.",
+   "means": "I suppose so; I think so.",
+   "origin": "“Reckon” first meant to count or calculate, then to think something through, which is the sense that stuck in the South.",
+   "example": "Reckon it'll rain? I reckon so.",
+   "regions": [
+    "appalachia",
+    "south"
+   ]
+  },
+  {
+   "id": "above-your-raisin",
+   "text": "Don't get above your raisin'.",
+   "means": "Don't act like you're better than the people and place you came from.",
+   "where": "Appalachia and the South, and a bluegrass standard.",
+   "origin": "Lester Flatt and Earl Scruggs recorded “Don't Get Above Your Raising” in the early 1950s, and Ricky Skaggs brought it back in the 1980s.",
+   "example": "One semester at college and he's correcting Mamaw's grammar. Don't get above your raisin'.",
+   "regions": [
+    "appalachia",
+    "south"
+   ]
+  },
+  {
+   "id": "ever-which-way",
+   "text": "Scattered ever which way.",
+   "means": "Scattered every direction at once.",
+   "example": "The wind got the laundry and it went ever which way.",
+   "regions": [
+    "appalachia"
+   ]
+  },
+  {
+   "id": "the-hawk",
+   "text": "The Hawk is out.",
+   "means": "The bitter winter wind off Lake Michigan is blowing.",
+   "origin": "Old Chicago slang. Lou Rawls talked about “the Hawk” in the intro to “Dead End Street” in 1967.",
+   "example": "Wear the heavy coat. The Hawk is out.",
+   "regions": [
+    "chicago"
+   ]
+  },
+  {
+   "id": "da-bears",
+   "text": "Da Bears.",
+   "means": "The Chicago Bears, and a way of life.",
+   "origin": "Saturday Night Live's “Superfans” sketches in the early 1990s made the accent famous.",
+   "example": "Who's gonna win it all? Da Bears.",
+   "regions": [
+    "chicago"
+   ]
+  },
+  {
+   "id": "dibs",
+   "text": "That spot's got dibs.",
+   "means": "Somebody shoveled that parking space and claimed it with a lawn chair. Don't touch it.",
+   "example": "Don't park there. The lawn chair means dibs.",
+   "regions": [
+    "chicago"
+   ]
+  },
+  {
+   "id": "take-the-l",
+   "text": "Take the L downtown.",
+   "means": "Ride the elevated train into the Loop.",
+   "example": "Parking's impossible. Take the L downtown.",
+   "regions": [
+    "chicago"
+   ]
+  },
+  {
+   "id": "frunchroom",
+   "text": "Sit in the frunchroom.",
+   "means": "Sit in the front room, the living room.",
+   "where": "Old-school Chicago, especially the South Side.",
+   "example": "Company's here, everybody into the frunchroom.",
+   "regions": [
+    "chicago"
+   ]
+  },
+  {
+   "id": "snowbirds",
+   "text": "The snowbirds are back.",
+   "means": "The northerners who winter in Florida have arrived. Expect traffic.",
+   "example": "Can't get a table anywhere. The snowbirds are back.",
+   "regions": [
+    "florida"
+   ]
+  },
+  {
+   "id": "florida-man",
+   "text": "Classic Florida Man.",
+   "means": "That's a wild news story with a Florida headline.",
+   "origin": "“Florida Man” headlines became an internet joke around 2013.",
+   "example": "He tried to pay for the beer with an alligator? Classic Florida Man.",
+   "regions": [
+    "florida"
+   ]
+  },
+  {
+   "id": "further-north",
+   "text": "The further north you go in Florida, the further south you get.",
+   "means": "North Florida feels like the Deep South; South Florida doesn't.",
+   "example": "Miami's one world, Tallahassee's another. The further north you go, the further south you get.",
+   "regions": [
+    "florida"
+   ]
+  },
+  {
+   "id": "lovebug-season",
+   "text": "Lovebug season again.",
+   "means": "Twice a year, in late spring and late summer, swarms of lovebugs splatter every windshield in the state.",
+   "example": "Wash the car? Not till lovebug season's over.",
+   "regions": [
+    "florida"
+   ]
+  },
+  {
+   "id": "conch-republic",
+   "text": "Welcome to the Conch Republic.",
+   "means": "Welcome to Key West, which calls itself a republic, mostly for fun.",
+   "origin": "In 1982 Key West “seceded” from the United States to protest a Border Patrol roadblock, then surrendered a minute later.",
+   "example": "You've crossed the Seven Mile Bridge. Welcome to the Conch Republic.",
+   "say": "konk",
+   "regions": [
+    "florida"
+   ]
+  },
+  {
+   "id": "ope",
+   "text": "Ope!",
+   "means": "The little noise a Midwesterner makes when they bump into you, drop something, or need to squeeze past.",
+   "example": "Ope, just gonna sneak right past ya.",
+   "regions": [
+    "midwest",
+    "uppermidwest"
+   ]
+  },
+  {
+   "id": "grab-a-pop",
+   "text": "Grab me a pop.",
+   "means": "Grab me a soda.",
+   "where": "The Midwest, the Great Lakes and the Northwest say “pop.” The South says “Coke,” and the coasts say “soda.”",
+   "example": "There's pop in the cooler.",
+   "regions": [
+    "midwest",
+    "uppermidwest",
+    "pnw"
+   ]
+  },
+  {
+   "id": "come-with",
+   "text": "Wanna come with?",
+   "means": "Do you want to come along?",
+   "origin": "Probably from German and Scandinavian settlers, whose languages let “come with” stand on its own, like German “mitkommen.”",
+   "example": "I'm running to the hardware store. Wanna come with?",
+   "regions": [
+    "midwest",
+    "uppermidwest",
+    "chicago"
+   ]
+  },
+  {
+   "id": "supper",
+   "text": "Supper's at five.",
+   "means": "The evening meal is at five. On the farm, “dinner” was the big meal at noon.",
+   "example": "Dinner's at noon and supper's at five, so don't be late.",
+   "regions": [
+    "midwest",
+    "south",
+    "plains"
+   ]
+  },
+  {
+   "id": "you-betcha",
+   "text": "You betcha!",
+   "means": "You bet; absolutely.",
+   "example": "Need a hand with that? You betcha.",
+   "regions": [
+    "midwest",
+    "uppermidwest"
+   ]
+  },
+  {
+   "id": "round-on-the-ends",
+   "text": "Round on the ends and high in the middle.",
+   "means": "The old riddle answer for O-hi-O.",
+   "where": "Ohio, where every schoolkid knows it.",
+   "example": "What's round on the ends and high in the middle? Ohio.",
+   "regions": [
+    "midwest"
+   ]
+  },
+  {
+   "id": "please-cincinnati",
+   "text": "Please?",
+   "means": "Pardon? What did you say?",
+   "where": "Cincinnati.",
+   "origin": "A habit from the city's many German immigrants: in German, “Bitte?” means both “please” and “come again?”",
+   "example": "Please? I didn't catch that.",
+   "regions": [
+    "midwest"
+   ]
+  },
+  {
+   "id": "gym-shoes",
+   "text": "Put on your gym shoes.",
+   "means": "Put on your sneakers.",
+   "where": "Chicago, Cincinnati, Detroit and around the Great Lakes.",
+   "example": "We're walking to the park, so put on your gym shoes.",
+   "regions": [
+    "midwest",
+    "chicago"
+   ]
+  },
+  {
+   "id": "warsh-up",
+   "text": "Go warsh up for supper.",
+   "means": "Go wash your hands before supper.",
+   "where": "Missouri and pockets of the Midland, where “wash” picks up an r.",
+   "example": "Get in here and warsh up for supper.",
+   "regions": [
+    "midwest"
+   ]
+  },
+  {
+   "id": "cattywampus",
+   "text": "It's all cattywampus.",
+   "means": "It's crooked, askew, out of whack.",
+   "example": "The garage door's off the track and all cattywampus.",
+   "regions": [
+    "midwest",
+    "south"
+   ]
+  },
+  {
+   "id": "not-the-heat",
+   "text": "It's not the heat, it's the humidity.",
+   "means": "The heat isn't the problem; it's how muggy it is.",
+   "example": "Ninety degrees and my shirt's soaked. It's not the heat, it's the humidity.",
+   "regions": [
+    "midwest",
+    "south",
+    "florida"
+   ]
+  },
+  {
+   "id": "flatter-than-a-pancake",
+   "text": "Flatter than a pancake.",
+   "means": "Completely flat.",
+   "origin": "In 2003 a group of geographers measured a pancake and the state of Kansas and reported that Kansas really is flatter.",
+   "example": "You can watch your dog run away for three days out here. It's flatter than a pancake.",
+   "regions": [
+    "plains"
+   ]
+  },
+  {
+   "id": "boomer-sooner",
+   "text": "Boomer Sooner!",
+   "means": "Oklahoma's rallying cry.",
+   "origin": "“Sooners” were settlers who slipped into the territory before the official start of the Land Run of 1889; “Boomers” had campaigned to open the land.",
+   "example": "Boomer Sooner! Game's at two.",
+   "regions": [
+    "plains"
+   ]
+  },
+  {
+   "id": "root-hog-or-die",
+   "text": "Root hog or die.",
+   "means": "Fend for yourself: work hard or go without.",
+   "origin": "An old frontier saying, in print by the 1830s, from hogs left to forage for their own food.",
+   "example": "Nobody's coming to bail us out. It's root hog or die.",
+   "regions": [
+    "plains",
+    "west"
+   ]
+  },
+  {
+   "id": "make-hay",
+   "text": "Make hay while the sun shines.",
+   "means": "Make the most of a good chance while it lasts.",
+   "origin": "An English farm proverb; John Heywood collected it in 1546.",
+   "example": "The market's good this week. Make hay while the sun shines.",
+   "regions": [
+    "plains",
+    "midwest"
+   ]
+  },
+  {
+   "id": "wind-stops",
+   "text": "If the wind ever quits, we'll all fall over.",
+   "means": "A joke about the wind that never stops blowing on the plains.",
+   "example": "Lean into it. If the wind ever quits, we'll all fall over.",
+   "regions": [
+    "plains"
+   ]
+  },
+  {
+   "id": "knee-high-fourth-of-july",
+   "text": "Knee-high by the Fourth of July.",
+   "means": "The old farmer's yardstick: corn should be knee-high by Independence Day.",
+   "where": "Corn country, from Nebraska to Ohio. With today's seed the corn is usually well past that.",
+   "example": "Corn's looking good, better than knee-high by the Fourth of July.",
+   "regions": [
+    "plains",
+    "midwest"
+   ]
+  },
+  {
+   "id": "dont-count-chickens",
+   "text": "Don't count your chickens before they hatch.",
+   "means": "Don't count on something until it actually happens.",
+   "example": "The rain's not here yet. Don't count your chickens before they hatch.",
+   "regions": [
+    "plains"
+   ]
+  },
+  {
+   "id": "sunbreak",
+   "text": "Looks like a sunbreak.",
+   "means": "The sun is poking through the clouds, briefly. Enjoy it.",
+   "example": "Sunbreak! Everybody outside.",
+   "regions": [
+    "pnw"
+   ]
+  },
+  {
+   "id": "mountain-is-out",
+   "text": "The mountain is out.",
+   "means": "Mount Rainier is visible today, clear of clouds.",
+   "where": "Seattle and Tacoma.",
+   "example": "Look south, the mountain is out!",
+   "regions": [
+    "pnw"
+   ]
+  },
+  {
+   "id": "skookum",
+   "text": "That's a skookum truck.",
+   "means": "That's strong, solid, first-rate.",
+   "origin": "From Chinook Jargon, the trade language of the Northwest coast.",
+   "example": "Built that fence himself. Skookum.",
+   "regions": [
+    "pnw"
+   ]
+  },
+  {
+   "id": "spendy",
+   "text": "Kinda spendy.",
+   "means": "Expensive.",
+   "example": "Twelve dollars for toast? Kinda spendy.",
+   "regions": [
+    "pnw",
+    "uppermidwest"
+   ]
+  },
+  {
+   "id": "seattle-freeze",
+   "text": "That's the Seattle Freeze.",
+   "means": "People are polite but distant here; it can take years to get invited over.",
+   "example": "Everyone's nice, but nobody calls. That's the Seattle Freeze.",
+   "regions": [
+    "pnw"
+   ]
+  },
+  {
+   "id": "keep-portland-weird",
+   "text": "Keep Portland weird.",
+   "means": "Support the local, quirky and homegrown.",
+   "origin": "Borrowed in the early 2000s from “Keep Austin Weird.”",
+   "example": "A doughnut with bacon and a toy on top? Keep Portland weird.",
+   "regions": [
+    "pnw"
+   ]
+  },
+  {
+   "id": "saltchuck",
+   "text": "Out on the saltchuck.",
+   "means": "Out on the ocean or the Sound.",
+   "origin": "In Chinook Jargon “chuck” means water, so saltchuck is salt water.",
+   "example": "We spent the day fishing out on the saltchuck.",
+   "regions": [
+    "pnw"
+   ]
+  },
+  {
+   "id": "no-umbrellas",
+   "text": "Nobody here uses an umbrella.",
+   "means": "Locals just pull up a hood; umbrellas mark you as a visitor.",
+   "example": "Put that umbrella away, it's only drizzling.",
+   "regions": [
+    "pnw"
+   ]
+  },
+  {
+   "id": "bless-your-heart",
+   "text": "Well, bless your heart.",
+   "means": "Sometimes real sympathy. Sometimes a polite way of saying you're a fool. The tone tells you which.",
+   "example": "You drove all that way and left the tickets on the counter? Bless your heart.",
+   "regions": [
+    "south"
+   ]
+  },
+  {
+   "id": "fixin-to",
+   "text": "I'm fixin' to.",
+   "means": "I'm about to; I'm getting ready to.",
+   "origin": "“Fix” used to mean to prepare or arrange. The South kept “fixing to” for anything you're about to do.",
+   "example": "I'm fixin' to run to the store. Need anything?",
+   "regions": [
+    "south",
+    "texas"
+   ]
+  },
+  {
+   "id": "yall-come-back",
+   "text": "Y'all come back now, y'hear?",
+   "means": "Goodbye, and you're welcome any time.",
+   "origin": "The tag line of The Beverly Hillbillies theme, picked by Flatt and Scruggs, carried it all over the country in the 1960s.",
+   "example": "Thanks for stopping by. Y'all come back now, y'hear?",
+   "regions": [
+    "south"
+   ]
+  },
+  {
+   "id": "might-could",
+   "text": "I might could.",
+   "means": "Maybe I could; it's possible.",
+   "where": "The South and Appalachia. Linguists call it a double modal.",
+   "origin": "Scots and Ulster speakers stack words like “might” and “could” the same way, and many settlers of the backcountry came from there.",
+   "example": "I might could help you move Saturday.",
+   "regions": [
+    "south",
+    "appalachia"
+   ]
+  },
+  {
+   "id": "dog-wont-hunt",
+   "text": "That dog won't hunt.",
+   "means": "That idea won't work; that argument doesn't hold water.",
+   "example": "Blame it on the weather? That dog won't hunt.",
+   "regions": [
+    "south",
+    "texas"
+   ]
+  },
+  {
+   "id": "wet-hen",
+   "text": "Madder than a wet hen.",
+   "means": "Hopping mad.",
+   "origin": "Farm wives dunked a broody hen in cold water to break her of sitting on eggs. She did not take it kindly.",
+   "example": "When she saw the mud on her new rug she was madder than a wet hen.",
+   "regions": [
+    "south"
+   ]
+  },
+  {
+   "id": "long-tailed-cat",
+   "text": "Nervous as a long-tailed cat in a room full of rocking chairs.",
+   "means": "Jumpy, on edge, expecting trouble any second.",
+   "example": "Waiting on that phone call he was nervous as a long-tailed cat in a room full of rocking chairs.",
+   "regions": [
+    "south"
+   ]
+  },
+  {
+   "id": "full-as-a-tick",
+   "text": "Full as a tick.",
+   "means": "Stuffed after a big meal.",
+   "example": "No pie for me, I'm full as a tick.",
+   "regions": [
+    "south"
+   ]
+  },
+  {
+   "id": "mash-the-button",
+   "text": "Mash the button.",
+   "means": "Press the button. In the South you mash it; you don't have to crush it.",
+   "example": "Mash the button for the third floor, would you?",
+   "regions": [
+    "south"
+   ]
+  },
+  {
+   "id": "carry-you",
+   "text": "I'll carry you to the store.",
+   "means": "I'll give you a ride to the store.",
+   "origin": "An old English sense of “carry,” to take someone along, that stayed in use in the South.",
+   "example": "Need to see the doctor? I'll carry you Tuesday.",
+   "regions": [
+    "south"
+   ]
+  },
+  {
+   "id": "cut-the-light",
+   "text": "Cut the light off.",
+   "means": "Turn the light off. (And “cut it on” to turn it on.)",
+   "example": "Cut the light off when you leave the porch.",
+   "regions": [
+    "south"
+   ]
+  },
+  {
+   "id": "hush-your-mouth",
+   "text": "Hush your mouth!",
+   "means": "Either “be quiet,” or a delighted “you don't say!”",
+   "example": "Twins? Hush your mouth!",
+   "regions": [
+    "south"
+   ]
+  },
+  {
+   "id": "blind-hog",
+   "text": "Even a blind hog finds an acorn now and then.",
+   "means": "Anybody gets lucky once in a while.",
+   "example": "He won the raffle? Well, even a blind hog finds an acorn now and then.",
+   "regions": [
+    "south"
+   ]
+  },
+  {
+   "id": "slap-your-mama",
+   "text": "So good it'll make you slap your mama.",
+   "means": "Delicious. Nobody actually slaps their mama.",
+   "example": "This cornbread is so good it'll make you slap your mama.",
+   "regions": [
+    "south"
+   ]
+  },
+  {
+   "id": "fair-to-middlin",
+   "text": "Fair to middlin'.",
+   "means": "So-so; not bad, not great.",
+   "origin": "The usual explanation is cotton grading, where “fair” and “middling” were grades of quality.",
+   "example": "How you doing? Oh, fair to middlin'.",
+   "regions": [
+    "south"
+   ]
+  },
+  {
+   "id": "hector-was-a-pup",
+   "text": "Since Hector was a pup.",
+   "means": "For a very long time.",
+   "example": "I've known that family since Hector was a pup.",
+   "regions": [
+    "south"
+   ]
+  },
+  {
+   "id": "big-for-britches",
+   "text": "Too big for his britches.",
+   "means": "Acting more important than he is.",
+   "example": "One promotion and now he's too big for his britches.",
+   "regions": [
+    "south"
+   ]
+  },
+  {
+   "id": "give-me-sugar",
+   "text": "Come give me some sugar.",
+   "means": "Come give me a kiss, usually from a grandmother.",
+   "example": "Come here and give Mamaw some sugar.",
+   "regions": [
+    "south"
+   ]
+  },
+  {
+   "id": "rode-hard",
+   "text": "Rode hard and put up wet.",
+   "means": "Worn out and looking rough.",
+   "origin": "A horse that's been ridden hard should be walked till it's cool and dry. Stabling it wet was a sign of neglect.",
+   "example": "After that double shift she looked rode hard and put up wet.",
+   "regions": [
+    "south",
+    "west",
+    "texas"
+   ]
+  },
+  {
+   "id": "all-hat-no-cattle",
+   "text": "All hat and no cattle.",
+   "means": "All talk and show, no substance.",
+   "example": "He talks big about his ranch, but he's all hat and no cattle.",
+   "regions": [
+    "texas",
+    "west"
+   ]
+  },
+  {
+   "id": "first-rodeo",
+   "text": "This ain't my first rodeo.",
+   "means": "I've done this before; I know what I'm doing.",
+   "example": "Relax, I've closed a deal or two. This ain't my first rodeo.",
+   "regions": [
+    "texas",
+    "west"
+   ]
+  },
+  {
+   "id": "dont-mess-with-texas",
+   "text": "Don't mess with Texas.",
+   "means": "A boast now, but it started as a plea not to litter.",
+   "origin": "It was the slogan of a Texas Department of Transportation anti-litter campaign that began in 1986.",
+   "example": "Pick that cup up off the road. Don't mess with Texas.",
+   "regions": [
+    "texas"
+   ]
+  },
+  {
+   "id": "come-and-take-it",
+   "text": "Come and take it.",
+   "means": "Try it, if you dare.",
+   "origin": "Texians painted it on a flag under a cannon at the Battle of Gonzales in 1835, daring Mexican soldiers to take the cannon back.",
+   "example": "The last rib? Come and take it.",
+   "regions": [
+    "texas"
+   ]
+  },
+  {
+   "id": "all-yall",
+   "text": "All y'all.",
+   "means": "Every one of you. “Y'all” can mean two people; “all y'all” means the whole bunch.",
+   "example": "All y'all are invited to the barbecue.",
+   "regions": [
+    "texas",
+    "south"
+   ]
+  },
+  {
+   "id": "what-kind-of-coke",
+   "text": "What kind of Coke you want?",
+   "means": "What soda would you like? In Texas any soft drink can be a Coke.",
+   "origin": "Dr Pepper was born in Waco, Texas, in the 1880s, so the answer might not be a Coca-Cola at all.",
+   "example": "What kind of Coke you want? Dr Pepper, please.",
+   "regions": [
+    "texas",
+    "south"
+   ]
+  },
+  {
+   "id": "two-dollar-pistol",
+   "text": "Hotter than a two-dollar pistol.",
+   "means": "Blazing hot, or wildly popular.",
+   "example": "It's August in Houston. Hotter than a two-dollar pistol.",
+   "regions": [
+    "texas"
+   ]
+  },
+  {
+   "id": "tump-over",
+   "text": "Don't tump that over.",
+   "means": "Don't tip that over.",
+   "example": "Careful with that canoe, you'll tump it.",
+   "regions": [
+    "texas",
+    "south"
+   ]
+  },
+  {
+   "id": "bribing-the-dogs",
+   "text": "So dry the trees are bribing the dogs.",
+   "means": "A Texas joke about a long drought.",
+   "example": "No rain since May. It's so dry the trees are bribing the dogs.",
+   "regions": [
+    "texas"
+   ]
+  },
+  {
+   "id": "remember-the-alamo",
+   "text": "Remember the Alamo!",
+   "means": "A rallying cry: don't give up, and don't forget why you're fighting.",
+   "origin": "Texian soldiers shouted it at the Battle of San Jacinto in April 1836, six weeks after the Alamo fell.",
+   "example": "Down by ten at halftime? Remember the Alamo!",
+   "regions": [
+    "texas"
+   ]
+  },
+  {
+   "id": "everythings-bigger",
+   "text": "Everything's bigger in Texas.",
+   "means": "Texas does it larger: portions, trucks, belt buckles, sky.",
+   "example": "That steak hangs off the plate. Everything's bigger in Texas.",
+   "regions": [
+    "texas"
+   ]
+  },
+  {
+   "id": "uff-da",
+   "text": "Uff da!",
+   "means": "Oh dear! An all-purpose groan for surprise, dismay or effort.",
+   "origin": "Brought over by Norwegian immigrants.",
+   "example": "Uff da, that snowbank's taller than me.",
+   "say": "OOF-dah",
+   "regions": [
+    "uppermidwest"
+   ]
+  },
+  {
+   "id": "oh-for-cute",
+   "text": "Oh, for cute!",
+   "means": "How cute!",
+   "where": "Minnesota and Wisconsin.",
+   "example": "You knitted him a hat? Oh, for cute!",
+   "regions": [
+    "uppermidwest"
+   ]
+  },
+  {
+   "id": "bring-a-hotdish",
+   "text": "Bring a hotdish.",
+   "means": "Bring a casserole to the potluck, ideally with tater tots on top.",
+   "where": "Minnesota and the Dakotas, where it's “hotdish,” never “casserole.”",
+   "example": "Church supper's Sunday. Bring a hotdish.",
+   "regions": [
+    "uppermidwest"
+   ]
+  },
+  {
+   "id": "the-bubbler",
+   "text": "Meet me at the bubbler.",
+   "means": "Meet me at the drinking fountain.",
+   "where": "Wisconsin, and parts of New England too.",
+   "example": "I'll be by the bubbler outside the gym.",
+   "regions": [
+    "uppermidwest"
+   ]
+  },
+  {
+   "id": "up-north",
+   "text": "We're going up north.",
+   "means": "We're heading to the cabin or the lake, in the woods to the north.",
+   "where": "Minnesota, Wisconsin and Michigan, where “up north” is a place, not just a direction.",
+   "example": "Can't make it Saturday, we're going up north.",
+   "regions": [
+    "uppermidwest"
+   ]
+  },
+  {
+   "id": "thats-different",
+   "text": "Well, that's different.",
+   "means": "Minnesota nice for “I don't like it.”",
+   "example": "Pickles in the hotdish? Well, that's different.",
+   "regions": [
+    "uppermidwest"
+   ]
+  },
+  {
+   "id": "could-be-worse",
+   "text": "Could be worse.",
+   "means": "Things are bad, but complaining isn't our way.",
+   "example": "Twenty below and the car won't start. Could be worse.",
+   "regions": [
+    "uppermidwest"
+   ]
+  },
+  {
+   "id": "holy-buckets",
+   "text": "Holy buckets!",
+   "means": "Wow! A Minnesota exclamation polite enough for church.",
+   "example": "Holy buckets, look at the size of that walleye!",
+   "regions": [
+    "uppermidwest"
+   ]
+  },
+  {
+   "id": "duck-duck-gray-duck",
+   "text": "Duck, duck, gray duck.",
+   "means": "Minnesota's version of “duck, duck, goose,” and Minnesotans will tell you it's the right one.",
+   "example": "At recess we played duck, duck, gray duck. What do you mean, goose?",
+   "regions": [
+    "uppermidwest"
+   ]
+  },
+  {
+   "id": "yooper",
+   "text": "He's a Yooper.",
+   "means": "He's from Michigan's Upper Peninsula, the U.P.",
+   "example": "Ask the Yoopers about snow. They measure it in feet.",
+   "regions": [
+    "uppermidwest"
+   ]
+  },
+  {
+   "id": "the-mitten",
+   "text": "I'm from the Mitten.",
+   "means": "I'm from Michigan. Hold up your hand and point to the town: the Lower Peninsula is shaped like a mitten.",
+   "example": "Where in Michigan? Right about here, by my thumb.",
+   "regions": [
+    "uppermidwest"
+   ]
+  },
+  {
+   "id": "spurs-on",
+   "text": "Never squat with your spurs on.",
+   "means": "Think before you act. Some mistakes hurt right away.",
+   "example": "Read the contract first. Never squat with your spurs on.",
+   "regions": [
+    "west"
+   ]
+  },
+  {
+   "id": "cowboy-up",
+   "text": "Cowboy up.",
+   "means": "Toughen up and keep going.",
+   "where": "Rodeo talk, for a rider who's been thrown and needs to get back on.",
+   "example": "Sore? Cowboy up, we've got fence to fix.",
+   "regions": [
+    "west"
+   ]
+  },
+  {
+   "id": "leave-the-gate",
+   "text": "Leave the gate the way you found it.",
+   "means": "Ranch manners: if a gate was shut, shut it behind you; if it was open, leave it open.",
+   "example": "Crossing the Johnsons' pasture? Leave the gate the way you found it.",
+   "regions": [
+    "west"
+   ]
+  },
+  {
+   "id": "whiskey-water",
+   "text": "Whiskey's for drinking; water's for fighting over.",
+   "means": "In the dry West, water rights are worth a feud.",
+   "origin": "It's often credited to Mark Twain, but no one has found it in anything he wrote.",
+   "example": "The ditch company meeting got loud. Whiskey's for drinking; water's for fighting over.",
+   "regions": [
+    "west"
+   ]
+  },
+  {
+   "id": "dry-heat",
+   "text": "But it's a dry heat.",
+   "means": "Arizona's answer to 115 degrees: at least it isn't humid.",
+   "example": "It's 112 out. But it's a dry heat.",
+   "regions": [
+    "west"
+   ]
+  },
+  {
+   "id": "red-or-green",
+   "text": "Red or green?",
+   "means": "Red chile or green chile on that? Say “Christmas” for both.",
+   "where": "New Mexico, where it's the first question at nearly every restaurant.",
+   "origin": "New Mexico made it the official state question in 1996.",
+   "example": "Enchiladas, please. Red or green? Christmas.",
+   "regions": [
+    "west"
+   ]
+  },
+  {
+   "id": "bluebird-day",
+   "text": "It's a bluebird day.",
+   "means": "Clear blue sky after a snowfall: a perfect day on the mountain.",
+   "where": "Ski country in Colorado, Utah and beyond.",
+   "example": "Two feet of new snow and a bluebird day. Call in sick.",
+   "regions": [
+    "west"
+   ]
+  },
+  {
+   "id": "oh-my-heck",
+   "text": "Oh my heck!",
+   "means": "Oh my goodness! Strong feeling, no swearing.",
+   "where": "Utah.",
+   "example": "Oh my heck, did you see that sunset?",
+   "regions": [
+    "west"
+   ]
+  },
+  {
+   "id": "big-sky-country",
+   "text": "Welcome to Big Sky Country.",
+   "means": "Welcome to Montana, where the sky seems to go on forever.",
+   "origin": "From A. B. Guthrie Jr.'s 1947 novel “The Big Sky,” which Montana later took for its slogan.",
+   "example": "Look at that horizon. Welcome to Big Sky Country.",
+   "regions": [
+    "west"
+   ]
+  },
+  {
+   "id": "ride-for-the-brand",
+   "text": "Ride for the brand.",
+   "means": "Be loyal to the outfit you work for.",
+   "where": "Cowboy code: a hand on a ranch rides for that ranch's brand.",
+   "example": "We don't badmouth the company to customers. We ride for the brand.",
+   "regions": [
+    "west"
+   ]
+  },
+  {
+   "id": "bull-horse-fool",
+   "text": "Never approach a bull from the front, a horse from behind, or a fool from any direction.",
+   "means": "Know what can hurt you, and steer clear of fools altogether.",
+   "example": "Don't argue with him. Never approach a bull from the front, a horse from behind, or a fool from any direction.",
+   "regions": [
+    "west"
+   ]
+  },
+  {
+   "id": "fourteener",
+   "text": "We bagged a fourteener.",
+   "means": "We climbed one of Colorado's peaks over 14,000 feet.",
+   "example": "Up at three, on top by nine. We bagged a fourteener.",
+   "regions": [
+    "west"
+   ]
+  }
+ ]
+}

@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """App Store Connect API helper for the TestFlight workflow.
 
-    asc.py icloud BUNDLE_ID     turn on iCloud (key-value storage) for the app's identifier
-    asc.py macos BUNDLE_ID      say whether the app record has a macOS version yet
+    asc.py icloud BUNDLE_ID          turn on iCloud (key-value storage) for the app's identifier
+    asc.py macos BUNDLE_ID           say whether the app record has a macOS version yet
+    asc.py register BUNDLE_ID NAME   register an iOS app identifier if it doesn't exist yet
+    asc.py app BUNDLE_ID             exit 0 if App Store Connect has an app record for it, else 1
 
 Reads ASC_KEY_ID, ASC_ISSUER_ID and ASC_KEY_PATH (the .p8 file). Standard library plus the
 openssl command line, so the runner needs no packages.
@@ -124,7 +126,33 @@ def macos(identifier):
               'then run this workflow again.')
 
 
+def register(identifier, name):
+    q = urllib.parse.urlencode({'filter[identifier]': identifier, 'limit': 200})
+    st, r = call('GET', f'/bundleIds?{q}')
+    if st == 200 and any(d['attributes']['identifier'] == identifier for d in r.get('data', [])):
+        print(f'App ID {identifier} is registered.')
+        return
+    body = {'data': {'type': 'bundleIds', 'attributes': {'identifier': identifier, 'name': name, 'platform': 'IOS'}}}
+    st, r = call('POST', '/bundleIds', body)
+    if st not in (200, 201):
+        sys.exit(f'::error::Could not register {identifier} ({st}): {errors(r)}')
+    print(f'Registered app ID {identifier} ({name}).')
+
+
+def app(identifier):
+    q = urllib.parse.urlencode({'filter[bundleId]': identifier})
+    st, r = call('GET', f'/apps?{q}')
+    apps = [a for a in r.get('data', []) if a['attributes'].get('bundleId') == identifier] if st == 200 else []
+    if apps:
+        print(f"App Store Connect has {apps[0]['attributes'].get('name')} for {identifier}.")
+        return
+    print(f'::warning::No App Store Connect app for {identifier} yet, so this build is signed but not uploaded. '
+          'In App Store Connect choose Apps > + > New App, pick iOS and this bundle ID, then run the workflow again.')
+    sys.exit(1)
+
+
 if __name__ == '__main__':
-    if len(sys.argv) != 3 or sys.argv[1] not in ('icloud', 'macos'):
+    cmds = {'icloud': (icloud, 1), 'macos': (macos, 1), 'register': (register, 2), 'app': (app, 1)}
+    if len(sys.argv) < 3 or sys.argv[1] not in cmds or len(sys.argv) - 2 != cmds[sys.argv[1]][1]:
         sys.exit(__doc__)
-    {'icloud': icloud, 'macos': macos}[sys.argv[1]](sys.argv[2])
+    cmds[sys.argv[1]][0](*sys.argv[2:])

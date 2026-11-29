@@ -1,0 +1,89 @@
+{
+  "id": "west",
+  "name": "The Mountain West",
+  "country": "US",
+  "lang": "en-US",
+  "blurb": "Ranch country and high desert from Montana to Arizona, where cowboy sense still runs the conversation.",
+  "sayings": [
+    {
+      "id": "spurs-on",
+      "text": "Never squat with your spurs on.",
+      "means": "Think before you act. Some mistakes hurt right away.",
+      "example": "Read the contract first. Never squat with your spurs on."
+    },
+    {
+      "id": "cowboy-up",
+      "text": "Cowboy up.",
+      "means": "Toughen up and keep going.",
+      "where": "Rodeo talk, for a rider who's been thrown and needs to get back on.",
+      "example": "Sore? Cowboy up, we've got fence to fix."
+    },
+    {
+      "id": "leave-the-gate",
+      "text": "Leave the gate the way you found it.",
+      "means": "Ranch manners: if a gate was shut, shut it behind you; if it was open, leave it open.",
+      "example": "Crossing the Johnsons' pasture? Leave the gate the way you found it."
+    },
+    {
+      "id": "whiskey-water",
+      "text": "Whiskey's for drinking; water's for fighting over.",
+      "means": "In the dry West, water rights are worth a feud.",
+      "origin": "It's often credited to Mark Twain, but no one has found it in anything he wrote.",
+      "example": "The ditch company meeting got loud. Whiskey's for drinking; water's for fighting over."
+    },
+    {
+      "id": "dry-heat",
+      "text": "But it's a dry heat.",
+      "means": "Arizona's answer to 115 degrees: at least it isn't humid.",
+      "example": "It's 112 out. But it's a dry heat."
+    },
+    {
+      "id": "red-or-green",
+      "text": "Red or green?",
+      "means": "Red chile or green chile on that? Say “Christmas” for both.",
+      "where": "New Mexico, where it's the first question at nearly every restaurant.",
+      "origin": "New Mexico made it the official state question in 1996.",
+      "example": "Enchiladas, please. Red or green? Christmas."
+    },
+    {
+      "id": "bluebird-day",
+      "text": "It's a bluebird day.",
+      "means": "Clear blue sky after a snowfall: a perfect day on the mountain.",
+      "where": "Ski country in Colorado, Utah and beyond.",
+      "example": "Two feet of new snow and a bluebird day. Call in sick."
+    },
+    {
+      "id": "oh-my-heck",
+      "text": "Oh my heck!",
+      "means": "Oh my goodness! Strong feeling, no swearing.",
+      "where": "Utah.",
+      "example": "Oh my heck, did you see that sunset?"
+    },
+    {
+      "id": "big-sky-country",
+      "text": "Welcome to Big Sky Country.",
+      "means": "Welcome to Montana, where the sky seems to go on forever.",
+      "origin": "From A. B. Guthrie Jr.'s 1947 novel “The Big Sky,” which Montana later took for its slogan.",
+      "example": "Look at that horizon. Welcome to Big Sky Country."
+    },
+    {
+      "id": "ride-for-the-brand",
+      "text": "Ride for the brand.",
+      "means": "Be loyal to the outfit you work for.",
+      "where": "Cowboy code: a hand on a ranch rides for that ranch's brand.",
+      "example": "We don't badmouth the company to customers. We ride for the brand."
+    },
+    {
+      "id": "bull-horse-fool",
+      "text": "Never approach a bull from the front, a horse from behind, or a fool from any direction.",
+      "means": "Know what can hurt you, and steer clear of fools altogether.",
+      "example": "Don't argue with him. Never approach a bull from the front, a horse from behind, or a fool from any direction."
+    },
+    {
+      "id": "fourteener",
+      "text": "We bagged a fourteener.",
+      "means": "We climbed one of Colorado's peaks over 14,000 feet.",
+      "example": "Up at three, on top by nine. We bagged a fourteener."
+    }
+  ]
+}

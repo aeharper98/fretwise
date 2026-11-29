@@ -1,0 +1,62 @@
+{
+  "id": "pnw",
+  "name": "The Pacific Northwest",
+  "country": "US",
+  "lang": "en-US",
+  "blurb": "Washington and Oregon: drizzle, evergreens and a few words borrowed from Chinook Jargon, the old trade language of the coast.",
+  "sayings": [
+    {
+      "id": "sunbreak",
+      "text": "Looks like a sunbreak.",
+      "means": "The sun is poking through the clouds, briefly. Enjoy it.",
+      "example": "Sunbreak! Everybody outside."
+    },
+    {
+      "id": "mountain-is-out",
+      "text": "The mountain is out.",
+      "means": "Mount Rainier is visible today, clear of clouds.",
+      "where": "Seattle and Tacoma.",
+      "example": "Look south, the mountain is out!"
+    },
+    {
+      "id": "skookum",
+      "text": "That's a skookum truck.",
+      "means": "That's strong, solid, first-rate.",
+      "origin": "From Chinook Jargon, the trade language of the Northwest coast.",
+      "example": "Built that fence himself. Skookum."
+    },
+    {
+      "id": "spendy",
+      "text": "Kinda spendy.",
+      "means": "Expensive.",
+      "example": "Twelve dollars for toast? Kinda spendy.",
+      "also": ["uppermidwest"]
+    },
+    {
+      "id": "seattle-freeze",
+      "text": "That's the Seattle Freeze.",
+      "means": "People are polite but distant here; it can take years to get invited over.",
+      "example": "Everyone's nice, but nobody calls. That's the Seattle Freeze."
+    },
+    {
+      "id": "keep-portland-weird",
+      "text": "Keep Portland weird.",
+      "means": "Support the local, quirky and homegrown.",
+      "origin": "Borrowed in the early 2000s from “Keep Austin Weird.”",
+      "example": "A doughnut with bacon and a toy on top? Keep Portland weird."
+    },
+    {
+      "id": "saltchuck",
+      "text": "Out on the saltchuck.",
+      "means": "Out on the ocean or the Sound.",
+      "origin": "In Chinook Jargon “chuck” means water, so saltchuck is salt water.",
+      "example": "We spent the day fishing out on the saltchuck."
+    },
+    {
+      "id": "no-umbrellas",
+      "text": "Nobody here uses an umbrella.",
+      "means": "Locals just pull up a hood; umbrellas mark you as a visitor.",
+      "example": "Put that umbrella away, it's only drizzling."
+    }
+  ]
+}

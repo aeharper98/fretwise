@@ -1,0 +1,121 @@
+{
+  "id": "appalachia",
+  "name": "Appalachia",
+  "country": "US",
+  "lang": "en-US",
+  "blurb": "The mountains and hollers from north Georgia up through West Virginia, where old words from Scots-Irish and English settlers held on longer than almost anywhere else.",
+  "sayings": [
+    {
+      "id": "creek-dont-rise",
+      "text": "God willin' and the creek don't rise.",
+      "means": "If all goes to plan, barring something nobody can help.",
+      "where": "Mountain and rural Southern talk. You'll hear “Lord willin'” just as often.",
+      "origin": "The creek is just a creek: on back roads, high water could keep you home for days. A popular story says it began with Benjamin Hawkins writing about the Creek Nation in the 1700s, but nobody has ever found that letter.",
+      "example": "I'll be at the reunion Saturday, God willin' and the creek don't rise.",
+      "also": ["south"]
+    },
+    {
+      "id": "ill-as-a-hornet",
+      "text": "Ill as a hornet.",
+      "means": "In a foul mood and ready to sting.",
+      "where": "In the mountains, “ill” means cross or bad-tempered, not sick.",
+      "example": "Don't ask Daddy about the truck yet. He's ill as a hornet."
+    },
+    {
+      "id": "airish",
+      "text": "It's a mite airish out.",
+      "means": "It's a little chilly and breezy.",
+      "example": "Grab a jacket, it's a mite airish this morning."
+    },
+    {
+      "id": "sigogglin",
+      "text": "That's all sigogglin.",
+      "means": "It's crooked, lopsided, out of square.",
+      "where": "West Virginia and the central mountains. Kin to “catawampus” and “slaunchways.”",
+      "say": "si-GOG-lin",
+      "example": "Hang that picture again, it's all sigogglin."
+    },
+    {
+      "id": "mommicked",
+      "text": "You've plumb mommicked it up.",
+      "means": "You've made a real mess of it.",
+      "origin": "“Mommick” is an old English word for tearing something up. Shakespeare used it in Coriolanus, where a boy “mammocked” a butterfly.",
+      "example": "Who got into the flour? This kitchen's plumb mommicked."
+    },
+    {
+      "id": "poke",
+      "text": "You want a poke for that?",
+      "means": "Do you want a paper bag for that?",
+      "where": "Appalachia and the hill country of the Midland.",
+      "origin": "“Poke” has meant a bag since the Middle Ages; it's the poke in “a pig in a poke,” and “pocket” started out as a little poke.",
+      "example": "Two pounds of apples. You want a poke for those?"
+    },
+    {
+      "id": "kindly",
+      "text": "I'm kindly tired.",
+      "means": "I'm kind of tired; a bit.",
+      "where": "In mountain talk, “kindly” softens just about anything.",
+      "example": "That stew's kindly salty, but I'll eat it."
+    },
+    {
+      "id": "jarflies",
+      "text": "Listen at them jarflies.",
+      "means": "Listen to those cicadas.",
+      "where": "Kentucky, Tennessee and the mountains. “Listen at” is old mountain grammar too.",
+      "example": "Come August, the jarflies get so loud you can't hear the radio."
+    },
+    {
+      "id": "set-a-spell",
+      "text": "Come in and set a spell.",
+      "means": "Come in, sit down and stay a while.",
+      "where": "Mountain and rural Southern hospitality. A “spell” is a stretch of time.",
+      "example": "Y'all come in and set a spell, the coffee's on.",
+      "also": ["south"]
+    },
+    {
+      "id": "pert-near",
+      "text": "Pert near.",
+      "means": "Pretty near; almost.",
+      "where": "Appalachia, the Ozarks and the farm country of the Midwest.",
+      "example": "We're pert near done with the hay.",
+      "also": ["plains"]
+    },
+    {
+      "id": "gaum",
+      "text": "What a gaum!",
+      "means": "What a sticky mess. To “gaum it up” is to smear and muddle it.",
+      "say": "gawm",
+      "example": "The young'uns got syrup everywhere. What a gaum."
+    },
+    {
+      "id": "young-uns",
+      "text": "Round up the young'uns.",
+      "means": "Gather up the children.",
+      "example": "Round up the young'uns, supper's ready.",
+      "also": ["south"]
+    },
+    {
+      "id": "i-reckon",
+      "text": "I reckon so.",
+      "means": "I suppose so; I think so.",
+      "origin": "“Reckon” first meant to count or calculate, then to think something through, which is the sense that stuck in the South.",
+      "example": "Reckon it'll rain? I reckon so.",
+      "also": ["south"]
+    },
+    {
+      "id": "above-your-raisin",
+      "text": "Don't get above your raisin'.",
+      "means": "Don't act like you're better than the people and place you came from.",
+      "where": "Appalachia and the South, and a bluegrass standard.",
+      "origin": "Lester Flatt and Earl Scruggs recorded “Don't Get Above Your Raising” in the early 1950s, and Ricky Skaggs brought it back in the 1980s.",
+      "example": "One semester at college and he's correcting Mamaw's grammar. Don't get above your raisin'.",
+      "also": ["south"]
+    },
+    {
+      "id": "ever-which-way",
+      "text": "Scattered ever which way.",
+      "means": "Scattered every direction at once.",
+      "example": "The wind got the laundry and it went ever which way."
+    }
+  ]
+}

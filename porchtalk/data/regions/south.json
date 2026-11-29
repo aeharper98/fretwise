@@ -1,0 +1,135 @@
+{
+  "id": "south",
+  "name": "The South",
+  "country": "US",
+  "lang": "en-US",
+  "blurb": "From the Carolinas to Arkansas and down to the Gulf: slow vowels, quick wit, and manners that can say two things at once.",
+  "sayings": [
+    {
+      "id": "bless-your-heart",
+      "text": "Well, bless your heart.",
+      "means": "Sometimes real sympathy. Sometimes a polite way of saying you're a fool. The tone tells you which.",
+      "example": "You drove all that way and left the tickets on the counter? Bless your heart."
+    },
+    {
+      "id": "fixin-to",
+      "text": "I'm fixin' to.",
+      "means": "I'm about to; I'm getting ready to.",
+      "origin": "“Fix” used to mean to prepare or arrange. The South kept “fixing to” for anything you're about to do.",
+      "example": "I'm fixin' to run to the store. Need anything?",
+      "also": ["texas"]
+    },
+    {
+      "id": "yall-come-back",
+      "text": "Y'all come back now, y'hear?",
+      "means": "Goodbye, and you're welcome any time.",
+      "origin": "The tag line of The Beverly Hillbillies theme, picked by Flatt and Scruggs, carried it all over the country in the 1960s.",
+      "example": "Thanks for stopping by. Y'all come back now, y'hear?"
+    },
+    {
+      "id": "might-could",
+      "text": "I might could.",
+      "means": "Maybe I could; it's possible.",
+      "where": "The South and Appalachia. Linguists call it a double modal.",
+      "origin": "Scots and Ulster speakers stack words like “might” and “could” the same way, and many settlers of the backcountry came from there.",
+      "example": "I might could help you move Saturday.",
+      "also": ["appalachia"]
+    },
+    {
+      "id": "dog-wont-hunt",
+      "text": "That dog won't hunt.",
+      "means": "That idea won't work; that argument doesn't hold water.",
+      "example": "Blame it on the weather? That dog won't hunt.",
+      "also": ["texas"]
+    },
+    {
+      "id": "wet-hen",
+      "text": "Madder than a wet hen.",
+      "means": "Hopping mad.",
+      "origin": "Farm wives dunked a broody hen in cold water to break her of sitting on eggs. She did not take it kindly.",
+      "example": "When she saw the mud on her new rug she was madder than a wet hen."
+    },
+    {
+      "id": "long-tailed-cat",
+      "text": "Nervous as a long-tailed cat in a room full of rocking chairs.",
+      "means": "Jumpy, on edge, expecting trouble any second.",
+      "example": "Waiting on that phone call he was nervous as a long-tailed cat in a room full of rocking chairs."
+    },
+    {
+      "id": "full-as-a-tick",
+      "text": "Full as a tick.",
+      "means": "Stuffed after a big meal.",
+      "example": "No pie for me, I'm full as a tick."
+    },
+    {
+      "id": "mash-the-button",
+      "text": "Mash the button.",
+      "means": "Press the button. In the South you mash it; you don't have to crush it.",
+      "example": "Mash the button for the third floor, would you?"
+    },
+    {
+      "id": "carry-you",
+      "text": "I'll carry you to the store.",
+      "means": "I'll give you a ride to the store.",
+      "origin": "An old English sense of “carry,” to take someone along, that stayed in use in the South.",
+      "example": "Need to see the doctor? I'll carry you Tuesday."
+    },
+    {
+      "id": "cut-the-light",
+      "text": "Cut the light off.",
+      "means": "Turn the light off. (And “cut it on” to turn it on.)",
+      "example": "Cut the light off when you leave the porch."
+    },
+    {
+      "id": "hush-your-mouth",
+      "text": "Hush your mouth!",
+      "means": "Either “be quiet,” or a delighted “you don't say!”",
+      "example": "Twins? Hush your mouth!"
+    },
+    {
+      "id": "blind-hog",
+      "text": "Even a blind hog finds an acorn now and then.",
+      "means": "Anybody gets lucky once in a while.",
+      "example": "He won the raffle? Well, even a blind hog finds an acorn now and then."
+    },
+    {
+      "id": "slap-your-mama",
+      "text": "So good it'll make you slap your mama.",
+      "means": "Delicious. Nobody actually slaps their mama.",
+      "example": "This cornbread is so good it'll make you slap your mama."
+    },
+    {
+      "id": "fair-to-middlin",
+      "text": "Fair to middlin'.",
+      "means": "So-so; not bad, not great.",
+      "origin": "The usual explanation is cotton grading, where “fair” and “middling” were grades of quality.",
+      "example": "How you doing? Oh, fair to middlin'."
+    },
+    {
+      "id": "hector-was-a-pup",
+      "text": "Since Hector was a pup.",
+      "means": "For a very long time.",
+      "example": "I've known that family since Hector was a pup."
+    },
+    {
+      "id": "big-for-britches",
+      "text": "Too big for his britches.",
+      "means": "Acting more important than he is.",
+      "example": "One promotion and now he's too big for his britches."
+    },
+    {
+      "id": "give-me-sugar",
+      "text": "Come give me some sugar.",
+      "means": "Come give me a kiss, usually from a grandmother.",
+      "example": "Come here and give Mamaw some sugar."
+    },
+    {
+      "id": "rode-hard",
+      "text": "Rode hard and put up wet.",
+      "means": "Worn out and looking rough.",
+      "origin": "A horse that's been ridden hard should be walked till it's cool and dry. Stabling it wet was a sign of neglect.",
+      "example": "After that double shift she looked rode hard and put up wet.",
+      "also": ["west", "texas"]
+    }
+  ]
+}

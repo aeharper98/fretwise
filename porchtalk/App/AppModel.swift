@@ -1,0 +1,133 @@
+import SwiftUI
+import CoreLocation
+import WidgetKit
+import AVFoundation
+
+/// The app's state: where you are (or the place you picked), your saved sayings, and a saying to
+/// open when the widget is tapped.
+@MainActor
+final class AppModel: NSObject, ObservableObject, CLLocationManagerDelegate {
+    enum Status { case unknown, finding, found, denied, failed }
+
+    @Published var place: Place
+    @Published var status: Status = .unknown
+    @Published var pickedRegion: String? {
+        didSet { UserDefaults.standard.set(pickedRegion, forKey: "pickedRegion"); refreshPlace() }
+    }
+    @Published var saved: [String] {
+        didSet { UserDefaults.standard.set(saved, forKey: "saved") }
+    }
+    @Published var opened: Saying?
+    @Published var showWidgetHelp = false
+
+    private let manager = CLLocationManager()
+    private var found: Place?
+
+    override init() {
+        found = PlaceCache.last
+        pickedRegion = UserDefaults.standard.string(forKey: "pickedRegion")
+        saved = UserDefaults.standard.stringArray(forKey: "saved") ?? []
+        place = PlaceCache.last ?? .anywhere
+        super.init()
+        manager.delegate = self
+        manager.desiredAccuracy = kCLLocationAccuracyKilometer
+        refreshPlace()
+        if found != nil { status = .found }
+    }
+
+    var authorization: CLAuthorizationStatus { manager.authorizationStatus }
+
+    /// Asks for location the first time; afterwards just looks again.
+    func locate() {
+        switch manager.authorizationStatus {
+        case .notDetermined:
+            status = .finding
+            manager.requestWhenInUseAuthorization()
+        case .denied, .restricted:
+            status = .denied
+        default:
+            status = .finding
+            manager.requestLocation()
+        }
+    }
+
+    private func refreshPlace() {
+        if let id = pickedRegion, let region = Library.shared.region(id) {
+            place = Place(name: region.name, regions: [region.id])
+        } else {
+            place = found ?? .anywhere
+        }
+    }
+
+    nonisolated func locationManagerDidChangeAuthorization(_ manager: CLLocationManager) {
+        let status = manager.authorizationStatus
+        Task { @MainActor in
+            switch status {
+            case .authorizedWhenInUse, .authorizedAlways:
+                self.status = .finding
+                self.manager.requestLocation()
+            case .denied, .restricted:
+                self.status = .denied
+            default:
+                break
+            }
+        }
+    }
+
+    nonisolated func locationManager(_ manager: CLLocationManager, didUpdateLocations locations: [CLLocation]) {
+        guard let location = locations.last else { return }
+        Task { @MainActor in
+            if let place = await PlaceFinder.place(for: location) {
+                self.found = place
+                PlaceCache.last = place
+                self.status = .found
+                self.refreshPlace()
+                WidgetCenter.shared.reloadAllTimelines()
+            } else {
+                self.status = self.found == nil ? .failed : .found
+            }
+        }
+    }
+
+    nonisolated func locationManager(_ manager: CLLocationManager, didFailWithError error: Error) {
+        Task { @MainActor in self.status = self.found == nil ? .failed : .found }
+    }
+
+    // MARK: saved sayings
+
+    func isSaved(_ saying: Saying) -> Bool { saved.contains(saying.id) }
+
+    func toggleSaved(_ saying: Saying) {
+        if let i = saved.firstIndex(of: saying.id) { saved.remove(at: i) } else { saved.insert(saying.id, at: 0) }
+    }
+
+    // MARK: links from the widget: porchtalk://saying/<id> or porchtalk://here
+
+    func open(_ url: URL) {
+        guard url.scheme == "porchtalk" else { return }
+        if url.host == "saying", let id = url.pathComponents.dropFirst().first, let saying = Library.shared.saying(id) {
+            opened = saying
+        } else {
+            opened = nil
+            if found == nil { locate() }
+        }
+    }
+}
+
+/// Reads sayings aloud in the voice of their region, through the speaker even with the ringer off.
+@MainActor
+final class Speaker {
+    static let shared = Speaker()
+    private let synth = AVSpeechSynthesizer()
+
+    func say(_ saying: Saying) {
+        try? AVAudioSession.sharedInstance().setCategory(.playback, mode: .spokenAudio)
+        try? AVAudioSession.sharedInstance().setActive(true)
+        synth.stopSpeaking(at: .immediate)
+        let utterance = AVSpeechUtterance(string: saying.text)
+        let lang = Library.shared.voice(for: saying)
+        utterance.voice = AVSpeechSynthesisVoice(language: lang) ?? AVSpeechSynthesisVoice(language: "en-US")
+        utterance.rate = 0.45
+        synth.speak(utterance)
+    }
+}

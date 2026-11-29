@@ -1,0 +1,42 @@
+{
+  "id": "chicago",
+  "name": "Chicago",
+  "country": "US",
+  "lang": "en-US",
+  "blurb": "The city of big shoulders, flat vowels and a wind with a name.",
+  "sayings": [
+    {
+      "id": "the-hawk",
+      "text": "The Hawk is out.",
+      "means": "The bitter winter wind off Lake Michigan is blowing.",
+      "origin": "Old Chicago slang. Lou Rawls talked about “the Hawk” in the intro to “Dead End Street” in 1967.",
+      "example": "Wear the heavy coat. The Hawk is out."
+    },
+    {
+      "id": "da-bears",
+      "text": "Da Bears.",
+      "means": "The Chicago Bears, and a way of life.",
+      "origin": "Saturday Night Live's “Superfans” sketches in the early 1990s made the accent famous.",
+      "example": "Who's gonna win it all? Da Bears."
+    },
+    {
+      "id": "dibs",
+      "text": "That spot's got dibs.",
+      "means": "Somebody shoveled that parking space and claimed it with a lawn chair. Don't touch it.",
+      "example": "Don't park there. The lawn chair means dibs."
+    },
+    {
+      "id": "take-the-l",
+      "text": "Take the L downtown.",
+      "means": "Ride the elevated train into the Loop.",
+      "example": "Parking's impossible. Take the L downtown."
+    },
+    {
+      "id": "frunchroom",
+      "text": "Sit in the frunchroom.",
+      "means": "Sit in the front room, the living room.",
+      "where": "Old-school Chicago, especially the South Side.",
+      "example": "Company's here, everybody into the frunchroom."
+    }
+  ]
+}

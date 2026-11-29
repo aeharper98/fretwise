@@ -1,0 +1,81 @@
+{
+  "id": "uppermidwest",
+  "name": "The Upper Midwest",
+  "country": "US",
+  "lang": "en-US",
+  "blurb": "Minnesota, Wisconsin, Michigan and the Dakotas: long winters, lake cabins and Scandinavian manners that never complain out loud.",
+  "sayings": [
+    {
+      "id": "uff-da",
+      "text": "Uff da!",
+      "means": "Oh dear! An all-purpose groan for surprise, dismay or effort.",
+      "origin": "Brought over by Norwegian immigrants.",
+      "say": "OOF-dah",
+      "example": "Uff da, that snowbank's taller than me."
+    },
+    {
+      "id": "oh-for-cute",
+      "text": "Oh, for cute!",
+      "means": "How cute!",
+      "where": "Minnesota and Wisconsin.",
+      "example": "You knitted him a hat? Oh, for cute!"
+    },
+    {
+      "id": "bring-a-hotdish",
+      "text": "Bring a hotdish.",
+      "means": "Bring a casserole to the potluck, ideally with tater tots on top.",
+      "where": "Minnesota and the Dakotas, where it's “hotdish,” never “casserole.”",
+      "example": "Church supper's Sunday. Bring a hotdish."
+    },
+    {
+      "id": "the-bubbler",
+      "text": "Meet me at the bubbler.",
+      "means": "Meet me at the drinking fountain.",
+      "where": "Wisconsin, and parts of New England too.",
+      "example": "I'll be by the bubbler outside the gym."
+    },
+    {
+      "id": "up-north",
+      "text": "We're going up north.",
+      "means": "We're heading to the cabin or the lake, in the woods to the north.",
+      "where": "Minnesota, Wisconsin and Michigan, where “up north” is a place, not just a direction.",
+      "example": "Can't make it Saturday, we're going up north."
+    },
+    {
+      "id": "thats-different",
+      "text": "Well, that's different.",
+      "means": "Minnesota nice for “I don't like it.”",
+      "example": "Pickles in the hotdish? Well, that's different."
+    },
+    {
+      "id": "could-be-worse",
+      "text": "Could be worse.",
+      "means": "Things are bad, but complaining isn't our way.",
+      "example": "Twenty below and the car won't start. Could be worse."
+    },
+    {
+      "id": "holy-buckets",
+      "text": "Holy buckets!",
+      "means": "Wow! A Minnesota exclamation polite enough for church.",
+      "example": "Holy buckets, look at the size of that walleye!"
+    },
+    {
+      "id": "duck-duck-gray-duck",
+      "text": "Duck, duck, gray duck.",
+      "means": "Minnesota's version of “duck, duck, goose,” and Minnesotans will tell you it's the right one.",
+      "example": "At recess we played duck, duck, gray duck. What do you mean, goose?"
+    },
+    {
+      "id": "yooper",
+      "text": "He's a Yooper.",
+      "means": "He's from Michigan's Upper Peninsula, the U.P.",
+      "example": "Ask the Yoopers about snow. They measure it in feet."
+    },
+    {
+      "id": "the-mitten",
+      "text": "I'm from the Mitten.",
+      "means": "I'm from Michigan. Hold up your hand and point to the town: the Lower Peninsula is shaped like a mitten.",
+      "example": "Where in Michigan? Right about here, by my thumb."
+    }
+  ]
+}

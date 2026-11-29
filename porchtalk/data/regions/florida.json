@@ -1,0 +1,42 @@
+{
+  "id": "florida",
+  "name": "Florida",
+  "country": "US",
+  "lang": "en-US",
+  "blurb": "Old Southern Florida in the north, everybody-from-somewhere-else in the south, and humidity everywhere.",
+  "sayings": [
+    {
+      "id": "snowbirds",
+      "text": "The snowbirds are back.",
+      "means": "The northerners who winter in Florida have arrived. Expect traffic.",
+      "example": "Can't get a table anywhere. The snowbirds are back."
+    },
+    {
+      "id": "florida-man",
+      "text": "Classic Florida Man.",
+      "means": "That's a wild news story with a Florida headline.",
+      "origin": "“Florida Man” headlines became an internet joke around 2013.",
+      "example": "He tried to pay for the beer with an alligator? Classic Florida Man."
+    },
+    {
+      "id": "further-north",
+      "text": "The further north you go in Florida, the further south you get.",
+      "means": "North Florida feels like the Deep South; South Florida doesn't.",
+      "example": "Miami's one world, Tallahassee's another. The further north you go, the further south you get."
+    },
+    {
+      "id": "lovebug-season",
+      "text": "Lovebug season again.",
+      "means": "Twice a year, in late spring and late summer, swarms of lovebugs splatter every windshield in the state.",
+      "example": "Wash the car? Not till lovebug season's over."
+    },
+    {
+      "id": "conch-republic",
+      "text": "Welcome to the Conch Republic.",
+      "means": "Welcome to Key West, which calls itself a republic, mostly for fun.",
+      "origin": "In 1982 Key West “seceded” from the United States to protest a Border Patrol roadblock, then surrendered a minute later.",
+      "say": "konk",
+      "example": "You've crossed the Seven Mile Bridge. Welcome to the Conch Republic."
+    }
+  ]
+}

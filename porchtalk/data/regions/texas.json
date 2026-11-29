@@ -1,0 +1,84 @@
+{
+  "id": "texas",
+  "name": "Texas",
+  "country": "US",
+  "lang": "en-US",
+  "blurb": "Southern talk with a cowboy's swagger and a dash of Spanish, spread across a state big enough to have its own weather in every corner.",
+  "sayings": [
+    {
+      "id": "all-hat-no-cattle",
+      "text": "All hat and no cattle.",
+      "means": "All talk and show, no substance.",
+      "example": "He talks big about his ranch, but he's all hat and no cattle.",
+      "also": ["west"]
+    },
+    {
+      "id": "first-rodeo",
+      "text": "This ain't my first rodeo.",
+      "means": "I've done this before; I know what I'm doing.",
+      "example": "Relax, I've closed a deal or two. This ain't my first rodeo.",
+      "also": ["west"]
+    },
+    {
+      "id": "dont-mess-with-texas",
+      "text": "Don't mess with Texas.",
+      "means": "A boast now, but it started as a plea not to litter.",
+      "origin": "It was the slogan of a Texas Department of Transportation anti-litter campaign that began in 1986.",
+      "example": "Pick that cup up off the road. Don't mess with Texas."
+    },
+    {
+      "id": "come-and-take-it",
+      "text": "Come and take it.",
+      "means": "Try it, if you dare.",
+      "origin": "Texians painted it on a flag under a cannon at the Battle of Gonzales in 1835, daring Mexican soldiers to take the cannon back.",
+      "example": "The last rib? Come and take it."
+    },
+    {
+      "id": "all-yall",
+      "text": "All y'all.",
+      "means": "Every one of you. “Y'all” can mean two people; “all y'all” means the whole bunch.",
+      "example": "All y'all are invited to the barbecue.",
+      "also": ["south"]
+    },
+    {
+      "id": "what-kind-of-coke",
+      "text": "What kind of Coke you want?",
+      "means": "What soda would you like? In Texas any soft drink can be a Coke.",
+      "origin": "Dr Pepper was born in Waco, Texas, in the 1880s, so the answer might not be a Coca-Cola at all.",
+      "example": "What kind of Coke you want? Dr Pepper, please.",
+      "also": ["south"]
+    },
+    {
+      "id": "two-dollar-pistol",
+      "text": "Hotter than a two-dollar pistol.",
+      "means": "Blazing hot, or wildly popular.",
+      "example": "It's August in Houston. Hotter than a two-dollar pistol."
+    },
+    {
+      "id": "tump-over",
+      "text": "Don't tump that over.",
+      "means": "Don't tip that over.",
+      "example": "Careful with that canoe, you'll tump it.",
+      "also": ["south"]
+    },
+    {
+      "id": "bribing-the-dogs",
+      "text": "So dry the trees are bribing the dogs.",
+      "means": "A Texas joke about a long drought.",
+      "example": "No rain since May. It's so dry the trees are bribing the dogs."
+    },
+    {
+      "id": "remember-the-alamo",
+      "text": "Remember the Alamo!",
+      "means": "A rallying cry: don't give up, and don't forget why you're fighting.",
+      "origin": "Texian soldiers shouted it at the Battle of San Jacinto in April 1836, six weeks after the Alamo fell.",
+      "example": "Down by ten at halftime? Remember the Alamo!"
+    },
+    {
+      "id": "everythings-bigger",
+      "text": "Everything's bigger in Texas.",
+      "means": "Texas does it larger: portions, trucks, belt buckles, sky.",
+      "example": "That steak hangs off the plate. Everything's bigger in Texas."
+    }
+  ]
+}

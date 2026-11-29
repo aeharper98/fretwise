@@ -7,3 +7,4 @@ node_modules/
 research_notes/
 mac/*.xcodeproj
 __pycache__/
+porchtalk/*.xcodeproj
