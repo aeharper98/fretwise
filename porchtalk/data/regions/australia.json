@@ -1,0 +1,77 @@
+{
+  "id": "australia",
+  "name": "Australia",
+  "country": "AU",
+  "lang": "en-AU",
+  "blurb": "Strine shortens every word it can and keeps a straight face while doing it.",
+  "sayings": [
+    {
+      "id": "no-worries",
+      "text": "No worries, mate.",
+      "means": "No problem; you're welcome; it's fine.",
+      "example": "Thanks for the lift. No worries, mate."
+    },
+    {
+      "id": "this-arvo",
+      "text": "See you this arvo.",
+      "means": "See you this afternoon.",
+      "example": "Footy's on this arvo."
+    },
+    {
+      "id": "shell-be-right",
+      "text": "She'll be right.",
+      "means": "It'll be fine. It'll sort itself out.",
+      "example": "Bit of a crack in the windscreen? She'll be right."
+    },
+    {
+      "id": "fair-dinkum",
+      "text": "Fair dinkum.",
+      "means": "Genuine; true; honest.",
+      "example": "He caught a fish that big? Fair dinkum?"
+    },
+    {
+      "id": "flat-out-lizard",
+      "text": "Flat out like a lizard drinking.",
+      "means": "Extremely busy.",
+      "example": "Can't talk, I'm flat out like a lizard drinking."
+    },
+    {
+      "id": "mad-as-a-cut-snake",
+      "text": "Mad as a cut snake.",
+      "means": "Furious, or completely crazy.",
+      "example": "When he saw the dent in his ute he was mad as a cut snake."
+    },
+    {
+      "id": "servo-bottle-o",
+      "text": "Stop at the servo, then the bottle-o.",
+      "means": "Stop at the gas station, then the liquor store.",
+      "example": "Need ice? Stop at the servo, then the bottle-o."
+    },
+    {
+      "id": "chuck-a-sickie",
+      "text": "Chuck a sickie.",
+      "means": "Take a day off work, claiming you're sick when you aren't.",
+      "example": "Surf's up Monday. Might chuck a sickie."
+    },
+    {
+      "id": "strewth",
+      "text": "Strewth!",
+      "means": "Goodness! Wow!",
+      "origin": "A squashed-up “God's truth.”",
+      "example": "Strewth, look at the size of that spider."
+    },
+    {
+      "id": "thongs",
+      "text": "Chuck your thongs on.",
+      "means": "Put your flip-flops on.",
+      "example": "Chuck your thongs on, we're going to the beach."
+    },
+    {
+      "id": "hard-yakka",
+      "text": "That's hard yakka.",
+      "means": "That's hard work.",
+      "origin": "“Yakka” probably comes from an Aboriginal language of the Brisbane area, Yagara.",
+      "example": "Shearing all day is hard yakka."
+    }
+  ]
+}

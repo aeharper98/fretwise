@@ -1,0 +1,66 @@
+{
+  "id": "canada",
+  "name": "Canada",
+  "country": "CA",
+  "lang": "en-CA",
+  "blurb": "Polite, practical and cold-hardy, with a coffee order and a coin for everything.",
+  "sayings": [
+    {
+      "id": "eh",
+      "text": "Nice day, eh?",
+      "means": "Nice day, isn't it? “Eh” turns anything into a friendly question.",
+      "example": "Cold one today, eh?"
+    },
+    {
+      "id": "double-double",
+      "text": "Grab me a double-double.",
+      "means": "Get me a Tim Hortons coffee with two creams and two sugars.",
+      "example": "Stopping at Timmies. Double-double?"
+    },
+    {
+      "id": "toque",
+      "text": "Wear your toque.",
+      "means": "Wear your knit winter hat.",
+      "say": "toohk",
+      "example": "It's minus twenty, wear your toque."
+    },
+    {
+      "id": "loonie-toonie",
+      "text": "Got a toonie for the parking?",
+      "means": "Got a two-dollar coin for the parking? A one-dollar coin is a loonie.",
+      "origin": "The dollar coin, out in 1987, has a loon on it, so the two-dollar coin of 1996 became the toonie.",
+      "example": "It's a loonie for the cart and a toonie for the coffee."
+    },
+    {
+      "id": "give-er",
+      "text": "Just give'r.",
+      "means": "Go all out; give it everything.",
+      "example": "Hill's steep, just give'r."
+    },
+    {
+      "id": "hoser",
+      "text": "Take off, ya hoser.",
+      "means": "Get lost, you oaf. Said affectionately, mostly.",
+      "origin": "Made famous by Bob and Doug McKenzie, the beer-loving brothers of SCTV, around 1980.",
+      "example": "You ate the last butter tart? Take off, ya hoser."
+    },
+    {
+      "id": "two-four",
+      "text": "Pick up a two-four.",
+      "means": "Pick up a case of twenty-four beers.",
+      "example": "Long weekend at the cottage. Pick up a two-four."
+    },
+    {
+      "id": "keener",
+      "text": "Such a keener.",
+      "means": "An eager beaver; the student who does the extra reading.",
+      "example": "She handed in the project a week early. Such a keener."
+    },
+    {
+      "id": "washroom",
+      "text": "Where's the washroom?",
+      "means": "Where's the restroom?",
+      "example": "Excuse me, where's the washroom?"
+    }
+  ]
+}

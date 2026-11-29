@@ -1,0 +1,71 @@
+{
+  "id": "scotland",
+  "name": "Scotland",
+  "country": "GB",
+  "lang": "en-GB",
+  "blurb": "Scots words and Gaelic blessings, carried on the wind and the rain.",
+  "sayings": [
+    {
+      "id": "lang-may-yer-lum-reek",
+      "text": "Lang may yer lum reek.",
+      "means": "Long may your chimney smoke: may you live long and well.",
+      "example": "Happy New Year, and lang may yer lum reek!"
+    },
+    {
+      "id": "haud-yer-wheesht",
+      "text": "Haud yer wheesht.",
+      "means": "Be quiet.",
+      "example": "Haud yer wheesht, the match is on."
+    },
+    {
+      "id": "dinnae-fash",
+      "text": "Dinnae fash yersel.",
+      "means": "Don't worry yourself.",
+      "example": "You missed the bus? Dinnae fash yersel, I'll drive you."
+    },
+    {
+      "id": "whits-fur-ye",
+      "text": "Whit's fur ye'll no go by ye.",
+      "means": "What's meant for you won't pass you by.",
+      "example": "Didn't get the flat? Whit's fur ye'll no go by ye."
+    },
+    {
+      "id": "dreich",
+      "text": "It's awfy dreich the day.",
+      "means": "The weather's awfully dreary and wet today.",
+      "example": "Grey sky, drizzle, wind. Awfy dreich the day."
+    },
+    {
+      "id": "gie-it-laldy",
+      "text": "Gie it laldy!",
+      "means": "Give it everything you've got!",
+      "example": "Last chorus, everybody gie it laldy!"
+    },
+    {
+      "id": "slainte-mhath",
+      "text": "Slàinte mhath!",
+      "means": "Good health! Cheers, in Scottish Gaelic.",
+      "say": "SLAN-juh vah",
+      "example": "Raise your glasses. Slàinte mhath!"
+    },
+    {
+      "id": "glaikit",
+      "text": "Don't look so glaikit.",
+      "means": "Don't look so gormless and foolish.",
+      "example": "Stop standing there looking glaikit and help me."
+    },
+    {
+      "id": "peely-wally",
+      "text": "You're looking peely-wally.",
+      "means": "You look pale and poorly.",
+      "example": "You're looking peely-wally, have you eaten?"
+    },
+    {
+      "id": "many-a-mickle",
+      "text": "Mony a mickle maks a muckle.",
+      "means": "Little bits add up to a lot.",
+      "origin": "The older form is “mony a pickle maks a mickle”: a pickle is a little, a mickle is a lot.",
+      "example": "Put your change in the jar. Mony a mickle maks a muckle."
+    }
+  ]
+}

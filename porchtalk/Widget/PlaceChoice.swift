@@ -4,32 +4,90 @@ import AppIntents
 /// The places a widget can be set to, in its Edit Widget settings.
 enum PlaceChoice: String, AppEnum {
     case here
+    case alaska
     case appalachia
+    case california
     case chicago
     case florida
+    case hawaii
+    case louisiana
+    case maryland
     case midwest
+    case newengland
+    case newjersey
+    case nyc
+    case padutch
+    case philly
+    case pittsburgh
     case plains
     case pnw
     case south
     case texas
     case uppermidwest
+    case upstate
+    case us
     case west
+    case england
+    case northernireland
+    case scotland
+    case wales
+    case ireland
+    case canada
+    case newfoundland
+    case quebec
+    case australia
+    case newzealand
+    case germany
+    case spain
+    case france
+    case italy
+    case japan
+    case mexico
 
     static var typeDisplayRepresentation: TypeDisplayRepresentation { "Place" }
 
     static var caseDisplayRepresentations: [PlaceChoice: DisplayRepresentation] {
         [
             .here: "Where I am",
+            .alaska: "Alaska",
             .appalachia: "Appalachia",
+            .california: "California",
             .chicago: "Chicago",
             .florida: "Florida",
+            .hawaii: "Hawaiʻi",
+            .louisiana: "South Louisiana",
+            .maryland: "Maryland and D.C.",
             .midwest: "The Midwest",
+            .newengland: "New England",
+            .newjersey: "New Jersey",
+            .nyc: "New York City",
+            .padutch: "Pennsylvania Dutch Country",
+            .philly: "Philadelphia",
+            .pittsburgh: "Pittsburgh",
             .plains: "The Great Plains",
             .pnw: "The Pacific Northwest",
             .south: "The South",
             .texas: "Texas",
             .uppermidwest: "The Upper Midwest",
+            .upstate: "Upstate New York",
+            .us: "All over America",
             .west: "The Mountain West",
+            .england: "England",
+            .northernireland: "Northern Ireland",
+            .scotland: "Scotland",
+            .wales: "Wales",
+            .ireland: "Ireland",
+            .canada: "Canada",
+            .newfoundland: "Newfoundland",
+            .quebec: "Québec",
+            .australia: "Australia",
+            .newzealand: "New Zealand",
+            .germany: "Germany",
+            .spain: "Spain",
+            .france: "France",
+            .italy: "Italy",
+            .japan: "Japan",
+            .mexico: "Mexico",
         ]
     }
 }

@@ -1,0 +1,48 @@
+{
+  "id": "wales",
+  "name": "Wales",
+  "country": "GB",
+  "lang": "en-GB",
+  "blurb": "Welsh English carries the rhythm, and some of the words, of Welsh itself.",
+  "sayings": [
+    {
+      "id": "tidy",
+      "text": "Tidy!",
+      "means": "Great; lovely; just right.",
+      "example": "Chips and a pint? Tidy."
+    },
+    {
+      "id": "now-in-a-minute",
+      "text": "I'll do it now in a minute.",
+      "means": "I'll do it soon. Eventually.",
+      "example": "I'll put the kettle on now in a minute."
+    },
+    {
+      "id": "cwtch",
+      "text": "Give us a cwtch.",
+      "means": "Give me a cuddle.",
+      "say": "cutch",
+      "example": "Come here and give your nan a cwtch."
+    },
+    {
+      "id": "iechyd-da",
+      "text": "Iechyd da!",
+      "means": "Good health! Cheers, in Welsh.",
+      "say": "YEH-chid dah, with the ch of “loch”",
+      "example": "Glasses up. Iechyd da!"
+    },
+    {
+      "id": "lush",
+      "text": "That's lush.",
+      "means": "That's lovely.",
+      "example": "The view from the top is lush."
+    },
+    {
+      "id": "diolch",
+      "text": "Diolch.",
+      "means": "Thank you, in Welsh.",
+      "say": "DEE-olch",
+      "example": "Diolch, see you next week."
+    }
+  ]
+}

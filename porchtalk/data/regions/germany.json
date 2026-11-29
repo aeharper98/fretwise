@@ -1,0 +1,58 @@
+{
+  "id": "germany",
+  "name": "Germany",
+  "country": "DE",
+  "lang": "de-DE",
+  "blurb": "German sayings: precise, a little blunt, and surprisingly fond of sausages and pigs.",
+  "sayings": [
+    {
+      "id": "nur-bahnhof",
+      "text": "Ich verstehe nur Bahnhof.",
+      "means": "It's all Greek to me.",
+      "literal": "I only understand train station.",
+      "example": "He explained the tax form twice. Ich verstehe nur Bahnhof."
+    },
+    {
+      "id": "nicht-mein-bier",
+      "text": "Das ist nicht mein Bier.",
+      "means": "That's not my problem.",
+      "literal": "That's not my beer.",
+      "example": "Their argument? Das ist nicht mein Bier."
+    },
+    {
+      "id": "da-steppt-der-baer",
+      "text": "Da steppt der Bär.",
+      "means": "That's where the party is.",
+      "literal": "The bear tap-dances there.",
+      "example": "Saturday at the festival? Da steppt der Bär."
+    },
+    {
+      "id": "tomaten-auf-den-augen",
+      "text": "Hast du Tomaten auf den Augen?",
+      "means": "Are you blind? It's right in front of you.",
+      "literal": "Do you have tomatoes on your eyes?",
+      "example": "The keys are on the table. Hast du Tomaten auf den Augen?"
+    },
+    {
+      "id": "daumen-druecken",
+      "text": "Ich drücke dir die Daumen.",
+      "means": "I'll keep my fingers crossed for you.",
+      "literal": "I'm pressing my thumbs for you.",
+      "example": "Job interview tomorrow? Ich drücke dir die Daumen."
+    },
+    {
+      "id": "wurst-hat-zwei",
+      "text": "Alles hat ein Ende, nur die Wurst hat zwei.",
+      "means": "All good things come to an end.",
+      "literal": "Everything has an end; only the sausage has two.",
+      "example": "Last day of vacation. Alles hat ein Ende, nur die Wurst hat zwei."
+    },
+    {
+      "id": "schwein-gehabt",
+      "text": "Schwein gehabt!",
+      "means": "That was lucky!",
+      "literal": "Had pig!",
+      "example": "Caught the last train by a second. Schwein gehabt!"
+    }
+  ]
+}

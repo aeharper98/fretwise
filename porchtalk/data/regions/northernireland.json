@@ -1,0 +1,45 @@
+{
+  "id": "northernireland",
+  "name": "Northern Ireland",
+  "country": "GB",
+  "lang": "en-IE",
+  "blurb": "Ulster talk, with a strong dose of Scots and a wit as dry as the weather is wet.",
+  "sayings": [
+    {
+      "id": "what-about-ye",
+      "text": "What about ye?",
+      "means": "How are you? The classic Belfast hello, often just “Bout ye.”",
+      "example": "What about ye, big lad?"
+    },
+    {
+      "id": "wee-buns",
+      "text": "That's wee buns.",
+      "means": "That's easy.",
+      "example": "Fix the bike? Wee buns."
+    },
+    {
+      "id": "catch-yourself-on",
+      "text": "Catch yourself on.",
+      "means": "Wise up; don't be ridiculous.",
+      "example": "You think I'd pay that? Catch yourself on."
+    },
+    {
+      "id": "dead-on",
+      "text": "Dead on.",
+      "means": "Great; fine; no bother.",
+      "example": "Meet you at eight? Dead on."
+    },
+    {
+      "id": "scundered",
+      "text": "I was scundered.",
+      "means": "I was mortified, embarrassed to bits.",
+      "example": "Tripped up the stairs in front of everyone. Scundered."
+    },
+    {
+      "id": "wee",
+      "text": "Do you want a wee cup of tea?",
+      "means": "Do you want a cup of tea? Everything is “wee” here, whatever its size.",
+      "example": "Sit down there and have a wee cup of tea."
+    }
+  ]
+}

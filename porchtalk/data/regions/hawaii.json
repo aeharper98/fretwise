@@ -1,0 +1,86 @@
+{
+  "id": "hawaii",
+  "name": "Hawaiʻi",
+  "country": "US",
+  "lang": "en-US",
+  "blurb": "Hawaiʻi Pidgin grew on the sugar plantations, where Hawaiian, English, Portuguese, Japanese, Chinese and Filipino workers needed a common tongue.",
+  "sayings": [
+    {
+      "id": "da-kine",
+      "text": "Pass me da kine.",
+      "means": "Pass me the thing. “Da kine” fills in for almost any word you can't think of.",
+      "example": "You know, da kine, the one with the blue cover."
+    },
+    {
+      "id": "howzit-brah",
+      "text": "Howzit, brah?",
+      "means": "How's it going, friend?",
+      "example": "Howzit, brah? Long time."
+    },
+    {
+      "id": "pau-hana",
+      "text": "Pau hana time!",
+      "means": "Work's done, time to relax. “Pau” is Hawaiian for finished, “hana” for work.",
+      "say": "pow HAH-nah",
+      "example": "Pau hana time, let's go beach."
+    },
+    {
+      "id": "ono-grindz",
+      "text": "Ono grindz.",
+      "means": "Delicious food. “Ono” is Hawaiian for delicious.",
+      "example": "That plate lunch spot get ono grindz."
+    },
+    {
+      "id": "talk-story",
+      "text": "Let's talk story.",
+      "means": "Let's sit and chat a while.",
+      "example": "Come over tonight, we go talk story."
+    },
+    {
+      "id": "shoots",
+      "text": "Shoots!",
+      "means": "Okay! Sounds good.",
+      "example": "Meet at six? Shoots!"
+    },
+    {
+      "id": "broke-da-mouth",
+      "text": "Broke da mouth!",
+      "means": "So delicious.",
+      "example": "Auntie's kalua pig? Broke da mouth."
+    },
+    {
+      "id": "mahalo",
+      "text": "Mahalo.",
+      "means": "Thank you.",
+      "say": "mah-HAH-loh",
+      "example": "Mahalo for the ride."
+    },
+    {
+      "id": "ohana",
+      "text": "ʻOhana means family.",
+      "means": "Family, including the friends you choose.",
+      "origin": "A Hawaiian word; Disney's “Lilo & Stitch” (2002) carried it around the world.",
+      "example": "Everybody at the table is ʻohana."
+    },
+    {
+      "id": "hana-hou",
+      "text": "Hana hou!",
+      "means": "Encore! One more time!",
+      "say": "HAH-nah HOH",
+      "example": "The crowd wanted another song: Hana hou!"
+    },
+    {
+      "id": "mauka-makai",
+      "text": "Go mauka, then makai.",
+      "means": "Head toward the mountains, then toward the ocean. Directions in Hawaiʻi go by mountain and sea.",
+      "say": "MAU-kah, mah-KAI",
+      "example": "The house is mauka side of the highway."
+    },
+    {
+      "id": "slippahs",
+      "text": "No forget your slippahs.",
+      "means": "Don't forget your flip-flops.",
+      "example": "Leave your slippahs by the door."
+    }
+  ]
+}

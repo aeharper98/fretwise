@@ -1,0 +1,67 @@
+{
+  "id": "california",
+  "name": "California",
+  "country": "US",
+  "lang": "en-US",
+  "blurb": "Surf talk in the south, hella in the north, and freeways with “the” in front of them.",
+  "sayings": [
+    {
+      "id": "hella",
+      "text": "That's hella good.",
+      "means": "That's really good. “Hella” means very, or a lot.",
+      "where": "Northern California, especially the Bay Area. Polite company says “hecka.”",
+      "example": "There were hella people at the show."
+    },
+    {
+      "id": "the-405",
+      "text": "Take the 405 to the 10.",
+      "means": "Southern Californians put “the” in front of freeway numbers.",
+      "example": "Avoid the 405 at five o'clock, trust me."
+    },
+    {
+      "id": "stoked",
+      "text": "I'm so stoked.",
+      "means": "I'm thrilled.",
+      "where": "Surf culture, now everywhere.",
+      "example": "Six-foot swell tomorrow? I'm so stoked."
+    },
+    {
+      "id": "gnarly",
+      "text": "Gnarly waves today.",
+      "means": "Big, rough, intense. Good or bad depends on who's talking.",
+      "example": "That wipeout was gnarly."
+    },
+    {
+      "id": "june-gloom",
+      "text": "Just June gloom.",
+      "means": "The gray, overcast mornings of early summer on the coast, after “May gray.”",
+      "example": "It'll burn off by noon. Just June gloom."
+    },
+    {
+      "id": "karl-the-fog",
+      "text": "Karl's rolling in.",
+      "means": "San Francisco's fog is coming in. Locals call it Karl.",
+      "origin": "The name took off with a joke social media account written in the fog's voice, around 2010.",
+      "example": "Bring a jacket to the ballgame, Karl's rolling in."
+    },
+    {
+      "id": "like-totally",
+      "text": "Like, totally.",
+      "means": "Yes, absolutely.",
+      "origin": "Valley Girl talk from the San Fernando Valley, made famous by Frank Zappa's 1982 song “Valley Girl,” with his daughter Moon.",
+      "example": "Are you going to the mall? Like, totally."
+    },
+    {
+      "id": "animal-style",
+      "text": "Make it animal style.",
+      "means": "Order an In-N-Out burger with extra spread, grilled onions and pickles, the patty cooked in mustard.",
+      "example": "Double-double, animal style."
+    },
+    {
+      "id": "earthquake-weather",
+      "text": "Feels like earthquake weather.",
+      "means": "Hot, still and eerie. Seismologists say there's no such thing.",
+      "example": "No wind, no birds. Feels like earthquake weather."
+    }
+  ]
+}

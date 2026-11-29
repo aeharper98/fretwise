@@ -1,0 +1,53 @@
+{
+  "id": "padutch",
+  "name": "Pennsylvania Dutch Country",
+  "country": "US",
+  "lang": "en-US",
+  "blurb": "Lancaster County and the farmland around it, where English picked up the grammar of the German dialect the Pennsylvania Dutch brought over.",
+  "sayings": [
+    {
+      "id": "outen-the-light",
+      "text": "Outen the light.",
+      "means": "Turn off the light.",
+      "origin": "Pennsylvania Dutch English, shaped by Pennsylvania German, the dialect of the area's German-speaking settlers.",
+      "example": "Outen the light when you come up to bed."
+    },
+    {
+      "id": "the-pie-is-all",
+      "text": "The pie is all.",
+      "means": "The pie is all gone.",
+      "example": "Sorry, the shoofly pie is all."
+    },
+    {
+      "id": "wonderful-good",
+      "text": "It's wonderful good.",
+      "means": "It's very good.",
+      "example": "Your chow-chow is wonderful good."
+    },
+    {
+      "id": "ferhoodled",
+      "text": "I'm all ferhoodled.",
+      "means": "I'm confused and mixed up.",
+      "origin": "From the Pennsylvania German word for muddled.",
+      "example": "Too many detours, I'm all ferhoodled."
+    },
+    {
+      "id": "throw-the-cow",
+      "text": "Throw the cow over the fence some hay.",
+      "means": "The old joke about Pennsylvania Dutch word order. It means give the cow some hay over the fence.",
+      "example": "Go throw the cow over the fence some hay, then come eat."
+    },
+    {
+      "id": "kissin-wears-out",
+      "text": "Kissin' wears out, cookin' don't.",
+      "means": "Romance fades; a good cook is forever.",
+      "example": "Marry the one who can bake. Kissin' wears out, cookin' don't."
+    },
+    {
+      "id": "too-soon-old",
+      "text": "We grow too soon old and too late smart.",
+      "means": "By the time we've learned our lessons, we're old.",
+      "example": "If I'd only known that at twenty. We grow too soon old and too late smart."
+    }
+  ]
+}

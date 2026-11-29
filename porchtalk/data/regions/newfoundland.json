@@ -1,0 +1,45 @@
+{
+  "id": "newfoundland",
+  "name": "Newfoundland",
+  "country": "CA",
+  "lang": "en-CA",
+  "blurb": "The Rock's English came from the West Country of England and the south of Ireland, and has had four hundred years to get wonderful.",
+  "sayings": [
+    {
+      "id": "where-you-to",
+      "text": "Where you to?",
+      "means": "Where are you?",
+      "example": "I'm at the wharf, where you to?"
+    },
+    {
+      "id": "stay-where-youre-to",
+      "text": "Stay where you're to 'til I comes where you're at.",
+      "means": "Stay where you are until I get to you.",
+      "example": "Don't move! Stay where you're to 'til I comes where you're at."
+    },
+    {
+      "id": "some-good",
+      "text": "Some good, b'y!",
+      "means": "Very good, my friend!",
+      "example": "That fish and brewis? Some good, b'y!"
+    },
+    {
+      "id": "yes-by",
+      "text": "Yes b'y!",
+      "means": "Yes, boy! Agreement, surprise or celebration, depending on how it's said.",
+      "example": "We won the toss? Yes b'y!"
+    },
+    {
+      "id": "mauzy",
+      "text": "Some mauzy out today.",
+      "means": "It's foggy, mild and damp today.",
+      "example": "Can't see the harbour, it's some mauzy out."
+    },
+    {
+      "id": "luh",
+      "text": "Luh!",
+      "means": "Look! Here, take it!",
+      "example": "Luh, there's the iceberg."
+    }
+  ]
+}

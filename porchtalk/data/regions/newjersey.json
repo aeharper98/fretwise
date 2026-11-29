@@ -1,0 +1,39 @@
+{
+  "id": "newjersey",
+  "name": "New Jersey",
+  "country": "US",
+  "lang": "en-US",
+  "blurb": "Squeezed between New York and Philadelphia and proud of it: diners, the Shore and roads with their own rules.",
+  "sayings": [
+    {
+      "id": "what-exit",
+      "text": "You're from Jersey? What exit?",
+      "means": "The joke that every New Jerseyan gives directions by Turnpike or Parkway exit.",
+      "example": "You're from Jersey? What exit? Exit 9, New Brunswick."
+    },
+    {
+      "id": "jughandle",
+      "text": "Take the jughandle.",
+      "means": "To turn left, exit to the right and loop around. It's New Jersey's famous ramp.",
+      "example": "You can't turn left here. Take the jughandle."
+    },
+    {
+      "id": "bennies",
+      "text": "Here come the bennies.",
+      "means": "Shore locals' word for the summer crowds driving down from up north.",
+      "example": "Memorial Day weekend. Here come the bennies."
+    },
+    {
+      "id": "taylor-ham",
+      "text": "Taylor ham or pork roll?",
+      "means": "New Jersey's great argument: North Jersey says Taylor ham, South Jersey says pork roll.",
+      "example": "Taylor ham, egg and cheese on a hard roll. Fight me."
+    },
+    {
+      "id": "the-shore",
+      "text": "Not the beach. The Shore.",
+      "means": "In New Jersey you don't go to the beach, you go down the Shore.",
+      "example": "We rent a place at the Shore every August."
+    }
+  ]
+}

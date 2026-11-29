@@ -1,0 +1,59 @@
+{
+  "id": "pittsburgh",
+  "name": "Pittsburgh",
+  "country": "US",
+  "lang": "en-US",
+  "blurb": "Steel-town talk from western Pennsylvania, with Scots-Irish roots and a vocabulary all its own.",
+  "sayings": [
+    {
+      "id": "yinz",
+      "text": "Yinz goin' dahntahn?",
+      "means": "Are you all going downtown?",
+      "origin": "“Yinz” comes from “you ones,” brought by Scots-Irish settlers.",
+      "example": "Yinz goin' dahntahn for the game?"
+    },
+    {
+      "id": "n-at",
+      "text": "...and stuff n'at.",
+      "means": "...and so on, and that.",
+      "example": "We got pierogies, chipped ham, cookies n'at."
+    },
+    {
+      "id": "redd-up",
+      "text": "Redd up your room.",
+      "means": "Tidy up your room.",
+      "origin": "From Scots and northern English “redd,” to clear or put in order.",
+      "example": "Company's coming, so redd up the living room."
+    },
+    {
+      "id": "slippy",
+      "text": "It's slippy out.",
+      "means": "It's slippery out.",
+      "example": "Watch the steps, it's slippy out."
+    },
+    {
+      "id": "needs-washed",
+      "text": "The car needs washed.",
+      "means": "The car needs washing. Pittsburgh skips the “to be.”",
+      "example": "The dog needs walked and the car needs washed."
+    },
+    {
+      "id": "nebby",
+      "text": "Don't be so nebby.",
+      "means": "Don't be so nosy.",
+      "example": "The neighbor's peeking through the blinds again. So nebby."
+    },
+    {
+      "id": "gumband",
+      "text": "Hand me a gumband.",
+      "means": "Hand me a rubber band.",
+      "example": "Put a gumband around those cards."
+    },
+    {
+      "id": "jagoff",
+      "text": "Some jagoff cut me off.",
+      "means": "Some jerk cut me off. (Mildly rude.)",
+      "example": "Some jagoff took my parking chair."
+    }
+  ]
+}

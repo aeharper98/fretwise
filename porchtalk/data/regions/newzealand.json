@@ -1,0 +1,72 @@
+{
+  "id": "newzealand",
+  "name": "New Zealand",
+  "country": "NZ",
+  "lang": "en-AU",
+  "blurb": "Kiwi English, laid-back and dry, with Māori words woven through everyday talk.",
+  "sayings": [
+    {
+      "id": "sweet-as",
+      "text": "Sweet as.",
+      "means": "Great; no problem. (As what? It doesn't matter.)",
+      "example": "Pick you up at nine? Sweet as."
+    },
+    {
+      "id": "kia-ora",
+      "text": "Kia ora!",
+      "means": "Hello! Thanks! Literally a Māori wish for good health.",
+      "say": "kee-ah OH-rah",
+      "example": "Kia ora, welcome in."
+    },
+    {
+      "id": "chur",
+      "text": "Chur!",
+      "means": "Thanks! Cheers! Nice one!",
+      "example": "You saved me a seat? Chur!"
+    },
+    {
+      "id": "jandals",
+      "text": "Grab your jandals.",
+      "means": "Grab your flip-flops.",
+      "example": "Grab your jandals, we're off to the beach."
+    },
+    {
+      "id": "chilly-bin",
+      "text": "Chuck it in the chilly bin.",
+      "means": "Put it in the cooler.",
+      "example": "Drinks are in the chilly bin."
+    },
+    {
+      "id": "tramping",
+      "text": "We're going tramping.",
+      "means": "We're going hiking.",
+      "example": "Long weekend, we're going tramping in the Tararuas."
+    },
+    {
+      "id": "yeah-nah",
+      "text": "Yeah, nah.",
+      "means": "No. (While politely acknowledging you.)",
+      "example": "Want to go out in this rain? Yeah, nah."
+    },
+    {
+      "id": "the-bach",
+      "text": "Down at the bach.",
+      "means": "At the holiday house. In the South Island it's a “crib.”",
+      "say": "batch",
+      "example": "Summer holidays down at the bach."
+    },
+    {
+      "id": "number-8-wire",
+      "text": "Number 8 wire.",
+      "means": "Kiwi ingenuity: fixing anything with whatever's at hand.",
+      "origin": "Named after the gauge of fencing wire found on every farm.",
+      "example": "Held the exhaust on with a coat hanger. Pure number 8 wire."
+    },
+    {
+      "id": "kia-kaha",
+      "text": "Kia kaha.",
+      "means": "Stay strong. A Māori encouragement.",
+      "example": "Tough week ahead. Kia kaha."
+    }
+  ]
+}

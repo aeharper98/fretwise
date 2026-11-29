@@ -1,0 +1,65 @@
+{
+  "id": "mexico",
+  "name": "Mexico",
+  "country": "MX",
+  "lang": "es-MX",
+  "blurb": "Dichos, Mexico's proverbs, passed down at the kitchen table, plus the slang you'll hear on the street.",
+  "sayings": [
+    {
+      "id": "camaron-que-se-duerme",
+      "text": "Camarón que se duerme se lo lleva la corriente.",
+      "means": "If you snooze, you lose.",
+      "literal": "The shrimp that falls asleep gets carried off by the current.",
+      "example": "The tickets sold out in an hour. Camarón que se duerme se lo lleva la corriente."
+    },
+    {
+      "id": "no-hay-mal",
+      "text": "No hay mal que por bien no venga.",
+      "means": "Every cloud has a silver lining.",
+      "literal": "There's no bad that doesn't come for some good.",
+      "example": "Lost the job, found a better one. No hay mal que por bien no venga."
+    },
+    {
+      "id": "aguas",
+      "text": "¡Aguas!",
+      "means": "Watch out! Heads up!",
+      "literal": "Waters!",
+      "example": "¡Aguas! There's a car coming."
+    },
+    {
+      "id": "ahorita",
+      "text": "Ahorita.",
+      "means": "Right now. Or in a bit. Or maybe later. Tone and context decide.",
+      "literal": "A little now.",
+      "example": "When will dinner be ready? Ahorita."
+    },
+    {
+      "id": "que-onda",
+      "text": "¿Qué onda?",
+      "means": "What's up?",
+      "literal": "What wave?",
+      "example": "¿Qué onda, güey? Long time no see."
+    },
+    {
+      "id": "echale-ganas",
+      "text": "¡Échale ganas!",
+      "means": "Give it your all! You can do it!",
+      "literal": "Throw desire at it!",
+      "example": "Big exam tomorrow? ¡Échale ganas!"
+    },
+    {
+      "id": "dime-con-quien-andas",
+      "text": "Dime con quién andas y te diré quién eres.",
+      "means": "You're judged by the company you keep.",
+      "literal": "Tell me who you walk with and I'll tell you who you are.",
+      "example": "Your grandmother always said: dime con quién andas y te diré quién eres."
+    },
+    {
+      "id": "al-mal-tiempo",
+      "text": "Al mal tiempo, buena cara.",
+      "means": "Keep smiling through hard times.",
+      "literal": "To bad weather, a good face.",
+      "example": "Rain on the wedding day? Al mal tiempo, buena cara."
+    }
+  ]
+}

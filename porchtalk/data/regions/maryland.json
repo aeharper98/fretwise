@@ -1,0 +1,41 @@
+{
+  "id": "maryland",
+  "name": "Maryland and D.C.",
+  "country": "US",
+  "lang": "en-US",
+  "blurb": "Baltimore, the Chesapeake and the capital: crabs, Old Bay and a city that calls everyone hon.",
+  "sayings": [
+    {
+      "id": "hon",
+      "text": "How ya doin', hon?",
+      "means": "How are you, dear? In Baltimore everybody is hon.",
+      "example": "What can I get ya, hon?"
+    },
+    {
+      "id": "downy-ocean",
+      "text": "Goin' downy ocean, hon.",
+      "means": "Going down to Ocean City, Maryland, for vacation.",
+      "example": "We're goin' downy ocean for the week."
+    },
+    {
+      "id": "old-bay",
+      "text": "Put Old Bay on it.",
+      "means": "Season it with Old Bay: crabs, fries, corn, everything.",
+      "origin": "Old Bay seasoning was created in Baltimore in 1939.",
+      "example": "Plain fries? Put Old Bay on it."
+    },
+    {
+      "id": "natty-boh",
+      "text": "Grab a Natty Boh.",
+      "means": "Grab a National Bohemian, Baltimore's old hometown beer.",
+      "example": "Crabs on the table and a Natty Boh in hand."
+    },
+    {
+      "id": "inside-the-beltway",
+      "text": "That's an inside-the-Beltway thing.",
+      "means": "That's something only Washington insiders care about.",
+      "where": "Washington, D.C., ringed by the Capital Beltway highway.",
+      "example": "Nobody back home cares about that bill. It's an inside-the-Beltway thing."
+    }
+  ]
+}

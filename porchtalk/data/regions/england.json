@@ -1,0 +1,93 @@
+{
+  "id": "england",
+  "name": "England",
+  "country": "GB",
+  "lang": "en-GB",
+  "blurb": "From Cockney London to the Yorkshire Dales: understatement, tea, and a different word for everything.",
+  "sayings": [
+    {
+      "id": "bobs-your-uncle",
+      "text": "...and Bob's your uncle.",
+      "means": "And there you have it. It's that simple.",
+      "origin": "A favourite story ties it to 1887, when Lord Salisbury made his nephew Arthur Balfour a minister. Nobody has proved it.",
+      "example": "Two turns left, one right, and Bob's your uncle."
+    },
+    {
+      "id": "chuffed",
+      "text": "I'm well chuffed.",
+      "means": "I'm really pleased.",
+      "example": "Got the job! I'm well chuffed."
+    },
+    {
+      "id": "knackered",
+      "text": "I'm absolutely knackered.",
+      "means": "I'm exhausted.",
+      "example": "Double shift and a long drive home. Absolutely knackered."
+    },
+    {
+      "id": "fancy-a-cuppa",
+      "text": "Fancy a cuppa?",
+      "means": "Would you like a cup of tea?",
+      "example": "Kettle's on. Fancy a cuppa?"
+    },
+    {
+      "id": "gutted",
+      "text": "I'm gutted.",
+      "means": "I'm bitterly disappointed.",
+      "example": "They lost in the last minute. Gutted."
+    },
+    {
+      "id": "ay-up-me-duck",
+      "text": "Ay up, me duck!",
+      "means": "Hello, love! “Duck” is a friendly name for anybody.",
+      "where": "The East Midlands: Nottingham, Derby, Leicester.",
+      "example": "Ay up, me duck, you alright?"
+    },
+    {
+      "id": "muck-brass",
+      "text": "Where there's muck, there's brass.",
+      "means": "There's money to be made in dirty work. “Brass” is money.",
+      "where": "Northern England.",
+      "example": "Scrap metal pays. Where there's muck, there's brass."
+    },
+    {
+      "id": "apples-and-pears",
+      "text": "Up the apples and pears.",
+      "means": "Up the stairs.",
+      "origin": "Cockney rhyming slang from London's East End: “apples and pears” rhymes with stairs.",
+      "example": "Off to bed, up the apples and pears."
+    },
+    {
+      "id": "keep-calm",
+      "text": "Keep calm and carry on.",
+      "means": "Stay steady when things go wrong.",
+      "origin": "A 1939 government poster that was barely used. A bookshop in Alnwick found a copy in 2000 and it went everywhere.",
+      "example": "The train's cancelled again. Keep calm and carry on."
+    },
+    {
+      "id": "innit",
+      "text": "Bit cold, innit?",
+      "means": "It's a bit cold, isn't it?",
+      "example": "Bit early for a Monday, innit?"
+    },
+    {
+      "id": "taking-the-mickey",
+      "text": "Are you taking the mickey?",
+      "means": "Are you making fun of me?",
+      "example": "Ten quid for a sandwich? Are you taking the mickey?"
+    },
+    {
+      "id": "not-my-cup-of-tea",
+      "text": "It's not my cup of tea.",
+      "means": "It's not to my taste.",
+      "example": "Opera's lovely, but it's not my cup of tea."
+    },
+    {
+      "id": "mind-the-gap",
+      "text": "Mind the gap.",
+      "means": "Watch the space between the train and the platform.",
+      "origin": "London Underground announcements have said it since 1968.",
+      "example": "Doors closing. Mind the gap."
+    }
+  ]
+}

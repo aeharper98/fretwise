@@ -1,0 +1,55 @@
+{
+  "id": "philly",
+  "name": "Philadelphia",
+  "country": "US",
+  "lang": "en-US",
+  "blurb": "Philly and its suburbs: a city with its own vowels, its own sandwiches and one all-purpose noun.",
+  "sayings": [
+    {
+      "id": "jawn",
+      "text": "Pass me that jawn.",
+      "means": "Pass me that thing. “Jawn” can stand for almost anything: an object, a place, an event.",
+      "origin": "Philadelphia slang, probably from “joint.”",
+      "example": "That new taco jawn on Passyunk is good."
+    },
+    {
+      "id": "wooder-ice",
+      "text": "Get a wooder ice.",
+      "means": "Get a water ice, Philly's Italian ice, said the Philly way.",
+      "example": "Hot out. Let's get a cherry wooder ice."
+    },
+    {
+      "id": "hoagie",
+      "text": "Grab a hoagie.",
+      "means": "Grab a sub sandwich. In Philly it's a hoagie, period.",
+      "example": "Grab an Italian hoagie for the game."
+    },
+    {
+      "id": "down-the-shore",
+      "text": "Goin' down the shore.",
+      "means": "Heading to the Jersey Shore for the weekend.",
+      "example": "Can't come Saturday, we're goin' down the shore.",
+      "also": ["newjersey"]
+    },
+    {
+      "id": "youse",
+      "text": "Youse want anything?",
+      "means": "Do you all want anything?",
+      "example": "I'm getting coffee. Youse want anything?",
+      "also": ["newjersey"]
+    },
+    {
+      "id": "whiz-wit",
+      "text": "Whiz wit.",
+      "means": "A cheesesteak with Cheez Whiz and fried onions.",
+      "where": "At the big steak shops: name the cheese, then “wit” or “wit-out” onions, and keep the line moving.",
+      "example": "Two whiz wit and a provolone wit-out."
+    },
+    {
+      "id": "go-birds",
+      "text": "Go Birds!",
+      "means": "Go Eagles. In Philadelphia it also works as hello, goodbye and sometimes amen.",
+      "example": "See you Sunday. Go Birds!"
+    }
+  ]
+}

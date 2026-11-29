@@ -1,0 +1,102 @@
+{
+  "id": "nyc",
+  "name": "New York City",
+  "country": "US",
+  "lang": "en-US",
+  "blurb": "Five boroughs of fast talk, with Yiddish, Italian, Irish, Puerto Rican and Dominican New York all in the mix.",
+  "sayings": [
+    {
+      "id": "fuhgeddaboudit",
+      "text": "Fuhgeddaboudit.",
+      "means": "Forget about it: no way, never mind, or it's the best, depending on the tone.",
+      "origin": "The movie “Donnie Brasco” (1997) gave a whole speech to its meanings.",
+      "example": "Pizza from that place? Fuhgeddaboudit."
+    },
+    {
+      "id": "on-line",
+      "text": "We waited on line for an hour.",
+      "means": "We waited in line for an hour.",
+      "example": "The bagel place had everybody on line out the door."
+    },
+    {
+      "id": "the-city",
+      "text": "Going into the city.",
+      "means": "Going to Manhattan, as anyone from the other four boroughs or the suburbs says.",
+      "example": "I'm from Queens, but I work in the city."
+    },
+    {
+      "id": "schlep",
+      "text": "I schlepped it up five flights.",
+      "means": "I lugged it up five flights of stairs.",
+      "origin": "From Yiddish, from a German word meaning to drag.",
+      "example": "No elevator, so I schlepped the couch up myself."
+    },
+    {
+      "id": "bodega",
+      "text": "Grab a sandwich at the bodega.",
+      "means": "Grab a sandwich at the corner store, the one with the cat.",
+      "origin": "Spanish for a storeroom or grocery, brought by Puerto Rican and Dominican New Yorkers.",
+      "example": "Bodega's open all night if you need milk."
+    },
+    {
+      "id": "regular-coffee",
+      "text": "Regular coffee.",
+      "means": "Coffee with milk and sugar. Not black.",
+      "example": "Two regular coffees and a buttered roll."
+    },
+    {
+      "id": "mad-cold",
+      "text": "It's mad cold.",
+      "means": "It's really cold.",
+      "example": "Wear the big coat, it's mad cold out."
+    },
+    {
+      "id": "deadass",
+      "text": "Deadass?",
+      "means": "Seriously? For real?",
+      "example": "You got Knicks tickets? Deadass?"
+    },
+    {
+      "id": "the-stoop",
+      "text": "Sitting on the stoop.",
+      "means": "Sitting on the front steps of the building.",
+      "origin": "From the Dutch “stoep,” a leftover from New Amsterdam.",
+      "example": "Summer nights the whole block's out on the stoop."
+    },
+    {
+      "id": "im-walkin-here",
+      "text": "Hey, I'm walkin' here!",
+      "means": "Watch where you're driving.",
+      "origin": "Dustin Hoffman's line, banging on a taxi, in “Midnight Cowboy” (1969).",
+      "example": "The cab ran the light and the guy yells, “Hey, I'm walkin' here!”"
+    },
+    {
+      "id": "schmear",
+      "text": "A bagel with a schmear.",
+      "means": "A bagel with a smear of cream cheese.",
+      "origin": "Yiddish for a smear or spread.",
+      "example": "Everything bagel with a schmear, please."
+    },
+    {
+      "id": "kvetch",
+      "text": "Stop kvetching.",
+      "means": "Stop complaining.",
+      "origin": "From Yiddish.",
+      "example": "The train's late, it's always late. Stop kvetching."
+    },
+    {
+      "id": "the-big-apple",
+      "text": "The Big Apple.",
+      "means": "New York City.",
+      "origin": "A sportswriter, John J. Fitz Gerald, made it popular in the 1920s; a 1970s tourism campaign made it stick.",
+      "example": "First time in the Big Apple?"
+    },
+    {
+      "id": "make-it-there",
+      "text": "If you can make it there, you'll make it anywhere.",
+      "means": "Succeed in New York and you can succeed anywhere.",
+      "origin": "From “Theme from New York, New York” (1977); Frank Sinatra's 1980 recording made it the city's anthem.",
+      "example": "Tiny apartment, big dreams. If you can make it there, you'll make it anywhere."
+    }
+  ]
+}

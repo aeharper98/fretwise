@@ -1,0 +1,76 @@
+{
+  "id": "us",
+  "name": "All over America",
+  "country": "US",
+  "lang": "en-US",
+  "blurb": "Sayings you'll hear in every corner of the country, from the kitchen table to the ballpark.",
+  "sayings": [
+    {
+      "id": "wait-five-minutes",
+      "text": "Don't like the weather? Wait five minutes.",
+      "means": "The weather here changes fast.",
+      "origin": "Nearly every state claims it. It's often pinned on Mark Twain, with no evidence that he said it.",
+      "example": "Sun, hail, then sun again. Don't like the weather? Wait five minutes."
+    },
+    {
+      "id": "early-bird",
+      "text": "The early bird gets the worm.",
+      "means": "Whoever starts first gets the best of it.",
+      "origin": "An English proverb, in John Ray's collection of 1670.",
+      "example": "Yard sale opens at seven. The early bird gets the worm."
+    },
+    {
+      "id": "close-no-cigar",
+      "text": "Close, but no cigar.",
+      "means": "Almost, but not quite.",
+      "origin": "Probably from fairground games that gave cigars as prizes.",
+      "example": "You guessed 40 and it was 42. Close, but no cigar."
+    },
+    {
+      "id": "knee-high-grasshopper",
+      "text": "Since I was knee-high to a grasshopper.",
+      "means": "Since I was very small.",
+      "origin": "American, from the 1800s.",
+      "example": "I've been fishing this creek since I was knee-high to a grasshopper."
+    },
+    {
+      "id": "hold-your-horses",
+      "text": "Hold your horses.",
+      "means": "Wait; be patient.",
+      "example": "Hold your horses, I'm still tying my shoes."
+    },
+    {
+      "id": "heavens-to-betsy",
+      "text": "Heavens to Betsy!",
+      "means": "Goodness gracious!",
+      "origin": "American since the 1800s. Nobody knows who Betsy was.",
+      "example": "Heavens to Betsy, look at all this snow!"
+    },
+    {
+      "id": "wooden-nickels",
+      "text": "Don't take any wooden nickels.",
+      "means": "Take care; don't let anybody cheat you.",
+      "example": "Have fun at the fair, and don't take any wooden nickels."
+    },
+    {
+      "id": "aint-broke",
+      "text": "If it ain't broke, don't fix it.",
+      "means": "Leave well enough alone.",
+      "origin": "Bert Lance, a budget director for President Carter, made it popular in 1977.",
+      "example": "The old truck still runs. If it ain't broke, don't fix it."
+    },
+    {
+      "id": "not-my-circus",
+      "text": "Not my circus, not my monkeys.",
+      "means": "Not my problem, and not mine to fix.",
+      "origin": "A Polish proverb: “Nie mój cyrk, nie moje małpy.”",
+      "example": "The neighbors are arguing about the fence again. Not my circus, not my monkeys."
+    },
+    {
+      "id": "cows-come-home",
+      "text": "Till the cows come home.",
+      "means": "For a very long time.",
+      "example": "You can argue till the cows come home, I'm not changing my mind."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "france",
+  "name": "France",
+  "country": "FR",
+  "lang": "fr-FR",
+  "blurb": "French expressions, many of them about vegetables, animals and how much things cost.",
+  "sayings": [
+    {
+      "id": "avoir-le-cafard",
+      "text": "J'ai le cafard.",
+      "means": "I'm feeling blue.",
+      "literal": "I have the cockroach.",
+      "origin": "Baudelaire gave the cockroach this gloomy meaning in his poems of the 1850s.",
+      "example": "Rainy Sunday, nothing to do. J'ai le cafard."
+    },
+    {
+      "id": "poser-un-lapin",
+      "text": "Il m'a posé un lapin.",
+      "means": "He stood me up.",
+      "literal": "He placed a rabbit on me.",
+      "example": "I waited an hour at the café. Il m'a posé un lapin."
+    },
+    {
+      "id": "poules-dents",
+      "text": "Quand les poules auront des dents.",
+      "means": "When pigs fly; never.",
+      "literal": "When hens have teeth.",
+      "example": "He'll pay me back quand les poules auront des dents."
+    },
+    {
+      "id": "carottes-sont-cuites",
+      "text": "Les carottes sont cuites.",
+      "means": "It's all over; nothing more can be done.",
+      "literal": "The carrots are cooked.",
+      "example": "Down four goals with a minute left. Les carottes sont cuites."
+    },
+    {
+      "id": "avoir-la-peche",
+      "text": "J'ai la pêche!",
+      "means": "I'm full of energy!",
+      "literal": "I have the peach!",
+      "example": "Eight hours of sleep and a coffee. J'ai la pêche!"
+    },
+    {
+      "id": "yeux-de-la-tete",
+      "text": "Ça coûte les yeux de la tête.",
+      "means": "It costs an arm and a leg.",
+      "literal": "It costs the eyes from your head.",
+      "example": "A flat in Paris? Ça coûte les yeux de la tête."
+    }
+  ]
+}

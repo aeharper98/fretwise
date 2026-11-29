@@ -1,0 +1,83 @@
+{
+  "id": "ireland",
+  "name": "Ireland",
+  "country": "IE",
+  "lang": "en-IE",
+  "blurb": "Irish English, with Irish-language turns of phrase and a gift for making everything sound like a story.",
+  "sayings": [
+    {
+      "id": "its-grand",
+      "text": "Ah, it's grand.",
+      "means": "It's fine; it's okay.",
+      "example": "Don't worry about it, it's grand."
+    },
+    {
+      "id": "whats-the-craic",
+      "text": "What's the craic?",
+      "means": "What's new? What's going on?",
+      "origin": "“Craic” is the Irish spelling of an English word, “crack,” meaning fun and news.",
+      "say": "crack",
+      "example": "Howya, what's the craic?"
+    },
+    {
+      "id": "giving-out",
+      "text": "Mam was giving out to me.",
+      "means": "Mam was scolding me.",
+      "example": "I came home late and Mam was giving out to me."
+    },
+    {
+      "id": "your-man",
+      "text": "Your man over there.",
+      "means": "That fella over there. He's nothing to do with you.",
+      "example": "Your man over there owes me a fiver."
+    },
+    {
+      "id": "i-will-yeah",
+      "text": "I will, yeah.",
+      "means": "I definitely won't.",
+      "example": "Clean my room on a Saturday? I will, yeah."
+    },
+    {
+      "id": "sure-look",
+      "text": "Sure look, it'll be grand.",
+      "means": "Oh well, it'll work out.",
+      "example": "Missed the bus? Sure look, it'll be grand."
+    },
+    {
+      "id": "eejit",
+      "text": "Ya big eejit.",
+      "means": "You big idiot. Fondly, mostly.",
+      "example": "You locked the keys in the car? Ya big eejit."
+    },
+    {
+      "id": "soft-day",
+      "text": "A soft day, thank God.",
+      "means": "A mild, misty, drizzly day.",
+      "example": "Soft day today, thank God. Good for the garden."
+    },
+    {
+      "id": "road-rise",
+      "text": "May the road rise to meet you.",
+      "means": "May your way be easy. The opening of a traditional Irish blessing.",
+      "example": "Safe travels, and may the road rise to meet you."
+    },
+    {
+      "id": "thats-gas",
+      "text": "That's gas.",
+      "means": "That's hilarious.",
+      "example": "He fell in the pond chasing the duck? That's gas."
+    },
+    {
+      "id": "banjaxed",
+      "text": "The telly's banjaxed.",
+      "means": "The TV's broken.",
+      "example": "Car's banjaxed again."
+    },
+    {
+      "id": "in-the-press",
+      "text": "It's in the press.",
+      "means": "It's in the cupboard.",
+      "example": "The biscuits are in the press beside the cooker."
+    }
+  ]
+}

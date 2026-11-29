@@ -1,0 +1,60 @@
+{
+  "id": "alaska",
+  "name": "Alaska",
+  "country": "US",
+  "lang": "en-US",
+  "blurb": "Gold-rush words, Chinook Jargon and a calendar run by ice and light.",
+  "sayings": [
+    {
+      "id": "going-outside",
+      "text": "Going Outside for the winter.",
+      "means": "Leaving Alaska. “Outside” is anywhere that isn't Alaska.",
+      "example": "The neighbors went Outside till breakup."
+    },
+    {
+      "id": "lower-48",
+      "text": "Down in the Lower 48.",
+      "means": "Down in the contiguous United States.",
+      "example": "My sister lives down in the Lower 48."
+    },
+    {
+      "id": "cheechako",
+      "text": "He's a cheechako.",
+      "means": "He's a newcomer, a greenhorn.",
+      "origin": "From Chinook Jargon; gold-rush miners used it for the new arrivals.",
+      "say": "chee-CHAH-ko",
+      "example": "Shorts in October? Cheechako."
+    },
+    {
+      "id": "sourdough",
+      "text": "She's a real sourdough.",
+      "means": "She's an old-timer who's lived through plenty of Alaska winters.",
+      "origin": "Gold-rush prospectors kept sourdough starter alive to bake bread all winter.",
+      "example": "Ask her about the '64 quake. She's a real sourdough."
+    },
+    {
+      "id": "breakup",
+      "text": "Breakup's late this year.",
+      "means": "The spring thaw, when the river ice breaks up, is running late.",
+      "example": "Can't take the truck on the river road till breakup's over."
+    },
+    {
+      "id": "termination-dust",
+      "text": "Termination dust on the mountains.",
+      "means": "The first snow on the peaks: summer's over.",
+      "example": "Saw termination dust this morning. Better split more wood."
+    },
+    {
+      "id": "snowmachine",
+      "text": "Take the snowmachine.",
+      "means": "Take the snowmobile. In Alaska it's a snowmachine.",
+      "example": "The road's drifted shut, take the snowmachine."
+    },
+    {
+      "id": "the-bush",
+      "text": "He lives out in the Bush.",
+      "means": "He lives in rural Alaska, off the road system.",
+      "example": "Groceries go out to the Bush by small plane."
+    }
+  ]
+}

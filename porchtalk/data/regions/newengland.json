@@ -1,0 +1,109 @@
+{
+  "id": "newengland",
+  "name": "New England",
+  "country": "US",
+  "lang": "en-US",
+  "blurb": "Maine to Connecticut: dropped r's, dry Yankee humor, and a thrift that wastes not even words.",
+  "sayings": [
+    {
+      "id": "wicked-good",
+      "text": "Wicked good.",
+      "means": "Really good. In New England “wicked” just means very.",
+      "example": "That chowder was wicked good."
+    },
+    {
+      "id": "ayuh",
+      "text": "Ayuh.",
+      "means": "Yes; yep. Pure Maine.",
+      "say": "AY-yuh",
+      "example": "Cold enough for ya? Ayuh."
+    },
+    {
+      "id": "from-away",
+      "text": "She's from away.",
+      "means": "She's not from Maine, even if she's lived here thirty years.",
+      "example": "Nice enough fella, but he's from away."
+    },
+    {
+      "id": "cant-get-there",
+      "text": "You can't get there from here.",
+      "means": "The directions are too twisty to explain, or there's just no good road.",
+      "origin": "The punch line of an old Maine joke made famous by the “Bert and I” comedy records of the late 1950s.",
+      "example": "Millinocket? Well now, you can't get there from here."
+    },
+    {
+      "id": "mud-season",
+      "text": "It's mud season.",
+      "means": "It's the spring thaw, when dirt roads turn to soup.",
+      "where": "Vermont, New Hampshire and Maine, where it's a fifth season.",
+      "example": "Don't take the back road, it's mud season."
+    },
+    {
+      "id": "the-packie",
+      "text": "Swing by the packie.",
+      "means": "Stop at the liquor store, the package store.",
+      "where": "Massachusetts and Connecticut.",
+      "example": "Swing by the packie on your way over."
+    },
+    {
+      "id": "frappe",
+      "text": "A coffee frappe, please.",
+      "means": "A coffee milkshake with ice cream. In Rhode Island ask for a “cabinet.”",
+      "say": "frap",
+      "example": "Two coffee frappes and a lobster roll."
+    },
+    {
+      "id": "jimmies",
+      "text": "Chocolate jimmies on top.",
+      "means": "Chocolate sprinkles on top.",
+      "where": "Boston, and Philadelphia too.",
+      "example": "Vanilla cone with chocolate jimmies, please.",
+      "also": ["philly"]
+    },
+    {
+      "id": "pahk-the-cah",
+      "text": "Pahk the cah in Hahvahd Yahd.",
+      "means": "Park the car in Harvard Yard: the classic test of a Boston accent, which drops its r's. (You can't actually park there.)",
+      "example": "Say it like a local: pahk the cah in Hahvahd Yahd."
+    },
+    {
+      "id": "use-it-up",
+      "text": "Use it up, wear it out, make it do, or do without.",
+      "means": "Yankee thrift: waste nothing.",
+      "origin": "An old New England saying that became a home-front slogan during World War II.",
+      "example": "Patch the jacket. Use it up, wear it out, make it do, or do without."
+    },
+    {
+      "id": "down-cellar",
+      "text": "It's down cellar.",
+      "means": "It's in the basement.",
+      "example": "The canning jars are down cellar."
+    },
+    {
+      "id": "the-rotary",
+      "text": "Go around the rotary.",
+      "means": "Go around the traffic circle.",
+      "example": "Take the second exit off the rotary."
+    },
+    {
+      "id": "noreaster",
+      "text": "A nor'easter's coming.",
+      "means": "A big coastal storm is on the way, with wind out of the northeast.",
+      "example": "Buy milk and bread, a nor'easter's coming."
+    },
+    {
+      "id": "grab-a-dunks",
+      "text": "Grab me a Dunks.",
+      "means": "Get me a Dunkin' coffee.",
+      "origin": "Dunkin' Donuts started in Quincy, Massachusetts, in 1950.",
+      "example": "Medium regular from Dunks, please."
+    },
+    {
+      "id": "happy-as-a-clam",
+      "text": "Happy as a clam at high tide.",
+      "means": "Content and carefree.",
+      "origin": "Clams are dug at low tide. At high tide they're safe under the water.",
+      "example": "Give him a boat and a free afternoon and he's happy as a clam at high tide."
+    }
+  ]
+}

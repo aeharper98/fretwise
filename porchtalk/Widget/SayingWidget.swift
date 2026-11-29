@@ -46,12 +46,12 @@ struct SayingProvider: AppIntentTimelineProvider {
 
     func snapshot(for configuration: PlaceIntent, in context: Context) async -> SayingEntry {
         if context.isPreview { return placeholder(in: context) }
-        let (place, missing) = await resolve(configuration, wait: 3)
+        let (place, missing) = await resolve(configuration, wait: 2)
         return SayingEntry(date: .now, saying: SayingPicker.saying(for: place, at: .now), place: place, needsLocation: missing)
     }
 
     func timeline(for configuration: PlaceIntent, in context: Context) async -> Timeline<SayingEntry> {
-        let (place, missing) = await resolve(configuration, wait: 10)
+        let (place, missing) = await resolve(configuration, wait: 5)
         let now = Date()
         let hour = Calendar.current.dateInterval(of: .hour, for: now)?.start ?? now
         // a new saying each hour; after three hours the widget asks again, which also notices if you've moved
@@ -69,7 +69,7 @@ struct SayingProvider: AppIntentTimelineProvider {
         }
         if let location = await WidgetLocator.shared.location(timeout: wait) {
             if PlaceCache.fits(PlaceCache.last, location), let cached = PlaceCache.last { return (cached, false) }
-            if let found = await PlaceFinder.place(for: location, timeout: wait) {
+            if let found = await PlaceFinder.place(for: location, timeout: wait + 1) {
                 PlaceCache.last = found
                 return (found, false)
             }

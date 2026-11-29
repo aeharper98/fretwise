@@ -1,0 +1,50 @@
+{
+  "id": "quebec",
+  "name": "Québec",
+  "country": "CA",
+  "lang": "fr-CA",
+  "blurb": "Québec French: old words from France, new ones from the snow, and a few English ones taken in and made French.",
+  "sayings": [
+    {
+      "id": "bonjour-hi",
+      "text": "Bonjour-hi!",
+      "means": "Hello in both languages at once, so the customer can answer in either.",
+      "where": "Montreal shops and cafés.",
+      "example": "Bonjour-hi! Table for two?"
+    },
+    {
+      "id": "je-me-souviens",
+      "text": "Je me souviens.",
+      "means": "I remember. Québec's motto, on every licence plate.",
+      "example": "It's right there on the plate: Je me souviens."
+    },
+    {
+      "id": "tiguidou",
+      "text": "C'est tiguidou!",
+      "means": "That's great! All good!",
+      "say": "tee-gee-doo",
+      "example": "On se voit à huit heures? C'est tiguidou!"
+    },
+    {
+      "id": "attache-ta-tuque",
+      "text": "Attache ta tuque avec de la broche.",
+      "means": "Hold on tight, it's going to be wild.",
+      "literal": "Tie your toque on with wire.",
+      "example": "Big storm tonight. Attache ta tuque avec de la broche."
+    },
+    {
+      "id": "eau-dans-la-cave",
+      "text": "T'as de l'eau dans la cave.",
+      "means": "Your pants are too short.",
+      "literal": "You've got water in the basement.",
+      "example": "Those jeans shrank. T'as de l'eau dans la cave!"
+    },
+    {
+      "id": "il-fait-frette",
+      "text": "Il fait frette!",
+      "means": "It's freezing!",
+      "example": "Moins trente ce matin. Il fait frette!",
+      "where": "“Frette” is the Québécois way of saying “froid,” cold."
+    }
+  ]
+}

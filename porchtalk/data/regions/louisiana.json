@@ -1,0 +1,102 @@
+{
+  "id": "louisiana",
+  "name": "South Louisiana",
+  "country": "US",
+  "lang": "en-US",
+  "blurb": "New Orleans and Acadiana, where Cajun and Creole French got folded into English and nobody minded.",
+  "sayings": [
+    {
+      "id": "bons-temps-rouler",
+      "text": "Laissez les bons temps rouler!",
+      "means": "Let the good times roll!",
+      "origin": "A word-for-word Cajun French version of the English phrase. A speaker from Paris wouldn't put it that way.",
+      "say": "lay-say lay bawn tawn roo-lay",
+      "example": "It's Mardi Gras, cher. Laissez les bons temps rouler!"
+    },
+    {
+      "id": "where-yat",
+      "text": "Where y'at?",
+      "means": "How are you doing? The answer is “Awright!”",
+      "where": "New Orleans, where it gave the local accent its nickname, “Yat.”",
+      "example": "Hey, where y'at, baby? Awright, awright."
+    },
+    {
+      "id": "make-groceries",
+      "text": "I gotta make groceries.",
+      "means": "I need to go grocery shopping.",
+      "origin": "Probably a word-for-word take on the French “faire son marché,” to do one's shopping.",
+      "example": "We're out of coffee and rice. I gotta make groceries."
+    },
+    {
+      "id": "lagniappe",
+      "text": "A little lagniappe.",
+      "means": "A little something extra, thrown in for free.",
+      "origin": "From Louisiana French, borrowed from Spanish “la ñapa,” which comes from a Quechua word for a gift added to a purchase. Mark Twain called it “a word worth travelling to New Orleans to get.”",
+      "say": "LAN-yap",
+      "example": "The baker tossed in a praline for lagniappe."
+    },
+    {
+      "id": "cher",
+      "text": "How you doin', cher?",
+      "means": "How are you, dear? “Cher” is a Cajun term of endearment for anybody.",
+      "say": "sha",
+      "example": "Come sit down, cher, I'll fix you a plate."
+    },
+    {
+      "id": "fais-do-do",
+      "text": "We're going to the fais do-do.",
+      "means": "We're going to a Cajun dance party.",
+      "origin": "“Fais do-do” is baby talk for “go to sleep.” Parents put the little ones down in a back room so they could dance.",
+      "say": "fay doe-doe",
+      "example": "Bring your fiddle to the fais do-do Saturday night."
+    },
+    {
+      "id": "neutral-ground",
+      "text": "Meet us on the neutral ground.",
+      "means": "Meet us on the grassy median in the middle of the avenue.",
+      "origin": "Canal Street's wide median was the “neutral ground” between the French Creole and American sides of 19th-century New Orleans.",
+      "example": "We set our ladders up on the neutral ground for the parade."
+    },
+    {
+      "id": "who-dat",
+      "text": "Who dat?",
+      "means": "The Saints chant: “Who dat say dey gonna beat dem Saints?”",
+      "example": "Who dat! Saints by seven."
+    },
+    {
+      "id": "mais-yeah",
+      "text": "Mais, yeah!",
+      "means": "Well, of course! You bet.",
+      "say": "may yeah",
+      "example": "You coming to the crawfish boil? Mais, yeah!"
+    },
+    {
+      "id": "envie",
+      "text": "I got an envie for some boudin.",
+      "means": "I've got a craving for some boudin, the Cajun pork-and-rice sausage.",
+      "origin": "From the French “avoir envie,” to want or crave.",
+      "say": "ahn-VEE",
+      "example": "I got an envie for a shrimp po'boy."
+    },
+    {
+      "id": "pass-a-good-time",
+      "text": "Pass a good time!",
+      "means": "Have a good time!",
+      "origin": "Straight from French “passer un bon temps.”",
+      "example": "Y'all pass a good time at the festival."
+    },
+    {
+      "id": "get-down-out-the-car",
+      "text": "Get down out the car.",
+      "means": "Get out of the car.",
+      "origin": "Likely from French “descendre,” which covers both getting down and getting out of a vehicle.",
+      "example": "We're here, get down out the car and help carry."
+    },
+    {
+      "id": "make-a-pass",
+      "text": "I'ma make a pass by Mama's.",
+      "means": "I'm going to stop by Mama's for a bit.",
+      "example": "Make a pass by the house after work."
+    }
+  ]
+}

@@ -106,16 +106,25 @@ enum SayingPicker {
     }
 
     /// The saying for the hour that holds `date`. Each day walks the pool in a fresh shuffled order,
-    /// so the lock screen changes every hour without repeating until the pool runs out.
+    /// so the lock screen changes every hour. The most local region's sayings go in twice, so they
+    /// come up about twice as often as the wider region's.
     static func saying(for place: Place, at date: Date) -> Saying? {
         let pool = pool(for: place)
         guard !pool.isEmpty else { return nil }
+        var weighted = pool
+        if place.regions.count > 1, let first = place.regions.first {
+            weighted += pool.filter { $0.regions.contains(first) }
+        }
         let calendar = Calendar.current
         let day = calendar.ordinality(of: .day, in: .era, for: date) ?? 0
         let hour = calendar.component(.hour, from: date)
         var rng = SeededRandom(seed: UInt64(day) &* 0x9E37_79B9_7F4A_7C15 ^ stableHash(place.regions.joined(separator: ",")))
-        let order = Array(pool.indices).shuffled(using: &rng)
-        return pool[order[hour % order.count]]
+        var order = weighted.shuffled(using: &rng)
+        // the same saying twice in a row looks like the widget is stuck
+        for i in 1..<max(order.count, 1) where order[i].id == order[i - 1].id {
+            if let j = order.indices.first(where: { $0 > i && order[$0].id != order[i].id }) { order.swapAt(i, j) }
+        }
+        return order[hour % order.count]
     }
 
     static func stableHash(_ s: String) -> UInt64 {

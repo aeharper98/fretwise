@@ -1,10 +1,24 @@
 {
  "regions": [
   {
+   "id": "alaska",
+   "name": "Alaska",
+   "country": "US",
+   "blurb": "Gold-rush words, Chinook Jargon and a calendar run by ice and light.",
+   "lang": "en-US"
+  },
+  {
    "id": "appalachia",
    "name": "Appalachia",
    "country": "US",
    "blurb": "The mountains and hollers from north Georgia up through West Virginia, where old words from Scots-Irish and English settlers held on longer than almost anywhere else.",
+   "lang": "en-US"
+  },
+  {
+   "id": "california",
+   "name": "California",
+   "country": "US",
+   "blurb": "Surf talk in the south, hella in the north, and freeways with “the” in front of them.",
    "lang": "en-US"
   },
   {
@@ -22,10 +36,73 @@
    "lang": "en-US"
   },
   {
+   "id": "hawaii",
+   "name": "Hawaiʻi",
+   "country": "US",
+   "blurb": "Hawaiʻi Pidgin grew on the sugar plantations, where Hawaiian, English, Portuguese, Japanese, Chinese and Filipino workers needed a common tongue.",
+   "lang": "en-US"
+  },
+  {
+   "id": "louisiana",
+   "name": "South Louisiana",
+   "country": "US",
+   "blurb": "New Orleans and Acadiana, where Cajun and Creole French got folded into English and nobody minded.",
+   "lang": "en-US"
+  },
+  {
+   "id": "maryland",
+   "name": "Maryland and D.C.",
+   "country": "US",
+   "blurb": "Baltimore, the Chesapeake and the capital: crabs, Old Bay and a city that calls everyone hon.",
+   "lang": "en-US"
+  },
+  {
    "id": "midwest",
    "name": "The Midwest",
    "country": "US",
    "blurb": "Ohio to Iowa and Missouri: plain-spoken, polite to a fault, and shaped by the Germans and Scandinavians who farmed it.",
+   "lang": "en-US"
+  },
+  {
+   "id": "newengland",
+   "name": "New England",
+   "country": "US",
+   "blurb": "Maine to Connecticut: dropped r's, dry Yankee humor, and a thrift that wastes not even words.",
+   "lang": "en-US"
+  },
+  {
+   "id": "newjersey",
+   "name": "New Jersey",
+   "country": "US",
+   "blurb": "Squeezed between New York and Philadelphia and proud of it: diners, the Shore and roads with their own rules.",
+   "lang": "en-US"
+  },
+  {
+   "id": "nyc",
+   "name": "New York City",
+   "country": "US",
+   "blurb": "Five boroughs of fast talk, with Yiddish, Italian, Irish, Puerto Rican and Dominican New York all in the mix.",
+   "lang": "en-US"
+  },
+  {
+   "id": "padutch",
+   "name": "Pennsylvania Dutch Country",
+   "country": "US",
+   "blurb": "Lancaster County and the farmland around it, where English picked up the grammar of the German dialect the Pennsylvania Dutch brought over.",
+   "lang": "en-US"
+  },
+  {
+   "id": "philly",
+   "name": "Philadelphia",
+   "country": "US",
+   "blurb": "Philly and its suburbs: a city with its own vowels, its own sandwiches and one all-purpose noun.",
+   "lang": "en-US"
+  },
+  {
+   "id": "pittsburgh",
+   "name": "Pittsburgh",
+   "country": "US",
+   "blurb": "Steel-town talk from western Pennsylvania, with Scots-Irish roots and a vocabulary all its own.",
    "lang": "en-US"
   },
   {
@@ -64,23 +141,1053 @@
    "lang": "en-US"
   },
   {
+   "id": "upstate",
+   "name": "Upstate New York",
+   "country": "US",
+   "blurb": "Everything in New York that isn't the city: Great Lakes snow, small towns and food you can only get there.",
+   "lang": "en-US"
+  },
+  {
+   "id": "us",
+   "name": "All over America",
+   "country": "US",
+   "blurb": "Sayings you'll hear in every corner of the country, from the kitchen table to the ballpark.",
+   "lang": "en-US"
+  },
+  {
    "id": "west",
    "name": "The Mountain West",
    "country": "US",
    "blurb": "Ranch country and high desert from Montana to Arizona, where cowboy sense still runs the conversation.",
    "lang": "en-US"
+  },
+  {
+   "id": "england",
+   "name": "England",
+   "country": "GB",
+   "blurb": "From Cockney London to the Yorkshire Dales: understatement, tea, and a different word for everything.",
+   "lang": "en-GB"
+  },
+  {
+   "id": "northernireland",
+   "name": "Northern Ireland",
+   "country": "GB",
+   "blurb": "Ulster talk, with a strong dose of Scots and a wit as dry as the weather is wet.",
+   "lang": "en-IE"
+  },
+  {
+   "id": "scotland",
+   "name": "Scotland",
+   "country": "GB",
+   "blurb": "Scots words and Gaelic blessings, carried on the wind and the rain.",
+   "lang": "en-GB"
+  },
+  {
+   "id": "wales",
+   "name": "Wales",
+   "country": "GB",
+   "blurb": "Welsh English carries the rhythm, and some of the words, of Welsh itself.",
+   "lang": "en-GB"
+  },
+  {
+   "id": "ireland",
+   "name": "Ireland",
+   "country": "IE",
+   "blurb": "Irish English, with Irish-language turns of phrase and a gift for making everything sound like a story.",
+   "lang": "en-IE"
+  },
+  {
+   "id": "canada",
+   "name": "Canada",
+   "country": "CA",
+   "blurb": "Polite, practical and cold-hardy, with a coffee order and a coin for everything.",
+   "lang": "en-CA"
+  },
+  {
+   "id": "newfoundland",
+   "name": "Newfoundland",
+   "country": "CA",
+   "blurb": "The Rock's English came from the West Country of England and the south of Ireland, and has had four hundred years to get wonderful.",
+   "lang": "en-CA"
+  },
+  {
+   "id": "quebec",
+   "name": "Québec",
+   "country": "CA",
+   "blurb": "Québec French: old words from France, new ones from the snow, and a few English ones taken in and made French.",
+   "lang": "fr-CA"
+  },
+  {
+   "id": "australia",
+   "name": "Australia",
+   "country": "AU",
+   "blurb": "Strine shortens every word it can and keeps a straight face while doing it.",
+   "lang": "en-AU"
+  },
+  {
+   "id": "newzealand",
+   "name": "New Zealand",
+   "country": "NZ",
+   "blurb": "Kiwi English, laid-back and dry, with Māori words woven through everyday talk.",
+   "lang": "en-AU"
+  },
+  {
+   "id": "germany",
+   "name": "Germany",
+   "country": "DE",
+   "blurb": "German sayings: precise, a little blunt, and surprisingly fond of sausages and pigs.",
+   "lang": "de-DE"
+  },
+  {
+   "id": "spain",
+   "name": "Spain",
+   "country": "ES",
+   "blurb": "Castilian Spanish expressions, many of them about food, which tells you what matters.",
+   "lang": "es-ES"
+  },
+  {
+   "id": "france",
+   "name": "France",
+   "country": "FR",
+   "blurb": "French expressions, many of them about vegetables, animals and how much things cost.",
+   "lang": "fr-FR"
+  },
+  {
+   "id": "italy",
+   "name": "Italy",
+   "country": "IT",
+   "blurb": "Italian sayings, many of them from the kitchen and the countryside.",
+   "lang": "it-IT"
+  },
+  {
+   "id": "japan",
+   "name": "Japan",
+   "country": "JP",
+   "blurb": "Kotowaza, Japanese proverbs, many of them older than the cities they're said in.",
+   "lang": "ja-JP"
+  },
+  {
+   "id": "mexico",
+   "name": "Mexico",
+   "country": "MX",
+   "blurb": "Dichos, Mexico's proverbs, passed down at the kitchen table, plus the slang you'll hear on the street.",
+   "lang": "es-MX"
   }
  ],
  "places": [
   {
    "country": "US",
+   "state": "LA",
+   "cities": [
+    "New Orleans",
+    "Metairie",
+    "Kenner",
+    "Chalmette",
+    "Gretna",
+    "Harvey",
+    "Marrero",
+    "Arabi"
+   ],
+   "regions": [
+    "louisiana",
+    "south"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "NY",
+   "cities": [
+    "New York",
+    "Brooklyn",
+    "Queens",
+    "Bronx",
+    "The Bronx",
+    "Staten Island",
+    "Manhattan",
+    "Astoria",
+    "Flushing",
+    "Jamaica",
+    "Long Island City",
+    "Yonkers"
+   ],
+   "regions": [
+    "nyc",
+    "us"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "IL",
+   "cities": [
+    "Chicago",
+    "Evanston",
+    "Cicero",
+    "Oak Park",
+    "Berwyn",
+    "Skokie",
+    "Oak Lawn",
+    "Calumet City"
+   ],
+   "regions": [
+    "chicago",
+    "midwest"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "PA",
+   "cities": [
+    "Philadelphia",
+    "Upper Darby",
+    "Norristown",
+    "Chester",
+    "Bensalem",
+    "King of Prussia",
+    "Media",
+    "Conshohocken",
+    "Bristol"
+   ],
+   "regions": [
+    "philly",
+    "newjersey",
+    "padutch"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "PA",
+   "cities": [
+    "Pittsburgh",
+    "McKeesport",
+    "Bethel Park",
+    "Mt. Lebanon",
+    "Mount Lebanon",
+    "Penn Hills",
+    "Monroeville",
+    "Wilkinsburg",
+    "Greensburg",
+    "Washington",
+    "Butler"
+   ],
+   "regions": [
+    "pittsburgh",
+    "appalachia"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "PA",
+   "cities": [
+    "Lancaster",
+    "Lititz",
+    "Ephrata",
+    "Intercourse",
+    "Bird-in-Hand",
+    "Strasburg",
+    "Reading",
+    "Lebanon",
+    "Kutztown",
+    "Allentown",
+    "Hershey"
+   ],
+   "regions": [
+    "padutch"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "OH",
+   "cities": [
+    "Cincinnati"
+   ],
+   "regions": [
+    "midwest"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "FL",
+   "cities": [
+    "Key West",
+    "Marathon",
+    "Key Largo",
+    "Islamorada"
+   ],
+   "regions": [
+    "florida"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "PA",
+   "maxLon": -79.0,
+   "regions": [
+    "pittsburgh",
+    "appalachia"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "PA",
+   "minLon": -75.6,
+   "regions": [
+    "philly",
+    "padutch"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "PA",
+   "regions": [
+    "padutch",
+    "appalachia"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "WV",
    "regions": [
     "appalachia",
     "south"
    ]
+  },
+  {
+   "country": "US",
+   "state": "KY",
+   "minLon": -84.2,
+   "regions": [
+    "appalachia",
+    "south"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "KY",
+   "regions": [
+    "south",
+    "appalachia",
+    "midwest"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "TN",
+   "minLon": -85.5,
+   "regions": [
+    "appalachia",
+    "south"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "TN",
+   "regions": [
+    "south"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "NC",
+   "maxLon": -81.3,
+   "regions": [
+    "appalachia",
+    "south"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "NC",
+   "regions": [
+    "south"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "VA",
+   "maxLon": -79.8,
+   "regions": [
+    "appalachia",
+    "south"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "VA",
+   "minLat": 38.5,
+   "minLon": -77.8,
+   "regions": [
+    "maryland",
+    "south"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "VA",
+   "regions": [
+    "south"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "GA",
+   "minLat": 34.3,
+   "regions": [
+    "appalachia",
+    "south"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "AL",
+   "minLat": 34.3,
+   "regions": [
+    "south",
+    "appalachia"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "SC",
+   "maxLon": -82.3,
+   "regions": [
+    "south",
+    "appalachia"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "OH",
+   "minLon": -83.1,
+   "maxLat": 39.6,
+   "regions": [
+    "appalachia",
+    "midwest"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "MD",
+   "maxLon": -78.2,
+   "regions": [
+    "appalachia",
+    "maryland"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "LA",
+   "maxLat": 31.0,
+   "regions": [
+    "louisiana",
+    "south"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "LA",
+   "regions": [
+    "south",
+    "louisiana"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "TX",
+   "maxLon": -100.0,
+   "regions": [
+    "texas",
+    "west"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "TX",
+   "regions": [
+    "texas",
+    "south"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "FL",
+   "minLat": 29.5,
+   "regions": [
+    "south",
+    "florida"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "FL",
+   "regions": [
+    "florida",
+    "south"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "GA",
+   "regions": [
+    "south"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "AL",
+   "regions": [
+    "south"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "SC",
+   "regions": [
+    "south"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "MS",
+   "regions": [
+    "south"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "AR",
+   "regions": [
+    "south",
+    "plains"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "NY",
+   "minLon": -74.3,
+   "maxLat": 41.2,
+   "regions": [
+    "nyc",
+    "us"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "NY",
+   "regions": [
+    "upstate",
+    "us"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "NJ",
+   "minLat": 40.3,
+   "regions": [
+    "newjersey",
+    "nyc"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "NJ",
+   "regions": [
+    "newjersey",
+    "philly"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "DE",
+   "regions": [
+    "maryland",
+    "philly"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "MD",
+   "regions": [
+    "maryland",
+    "south"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "DC",
+   "regions": [
+    "maryland"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "MA",
+   "regions": [
+    "newengland"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "ME",
+   "regions": [
+    "newengland"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "NH",
+   "regions": [
+    "newengland"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "VT",
+   "regions": [
+    "newengland"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "RI",
+   "regions": [
+    "newengland"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "CT",
+   "regions": [
+    "newengland",
+    "nyc"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "MI",
+   "minLat": 45.4,
+   "maxLon": -85.5,
+   "regions": [
+    "uppermidwest"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "MI",
+   "minLat": 45.85,
+   "regions": [
+    "uppermidwest"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "MI",
+   "regions": [
+    "uppermidwest",
+    "midwest"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "MN",
+   "regions": [
+    "uppermidwest",
+    "midwest"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "WI",
+   "regions": [
+    "uppermidwest",
+    "midwest"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "ND",
+   "regions": [
+    "uppermidwest",
+    "plains"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "SD",
+   "regions": [
+    "plains",
+    "uppermidwest"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "NE",
+   "regions": [
+    "plains",
+    "midwest"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "KS",
+   "regions": [
+    "plains",
+    "midwest"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "OK",
+   "regions": [
+    "plains",
+    "texas",
+    "west"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "IA",
+   "regions": [
+    "midwest",
+    "plains"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "MO",
+   "regions": [
+    "midwest",
+    "south"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "IL",
+   "regions": [
+    "midwest"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "IN",
+   "regions": [
+    "midwest"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "OH",
+   "regions": [
+    "midwest"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "WA",
+   "maxLon": -120.5,
+   "regions": [
+    "pnw"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "WA",
+   "regions": [
+    "pnw",
+    "west"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "OR",
+   "maxLon": -120.5,
+   "regions": [
+    "pnw"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "OR",
+   "regions": [
+    "pnw",
+    "west"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "CA",
+   "regions": [
+    "california",
+    "us"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "AK",
+   "regions": [
+    "alaska",
+    "us"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "HI",
+   "regions": [
+    "hawaii"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "MT",
+   "regions": [
+    "west"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "WY",
+   "regions": [
+    "west"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "CO",
+   "regions": [
+    "west"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "ID",
+   "regions": [
+    "west",
+    "pnw"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "UT",
+   "regions": [
+    "west"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "NV",
+   "regions": [
+    "west",
+    "california"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "NM",
+   "regions": [
+    "west",
+    "texas"
+   ]
+  },
+  {
+   "country": "US",
+   "state": "AZ",
+   "regions": [
+    "west"
+   ]
+  },
+  {
+   "country": "US",
+   "regions": [
+    "us"
+   ]
+  },
+  {
+   "country": "GB",
+   "state": "Scotland",
+   "regions": [
+    "scotland"
+   ]
+  },
+  {
+   "country": "GB",
+   "state": "Wales",
+   "regions": [
+    "wales",
+    "england"
+   ]
+  },
+  {
+   "country": "GB",
+   "state": "Northern Ireland",
+   "regions": [
+    "northernireland",
+    "ireland"
+   ]
+  },
+  {
+   "country": "GB",
+   "regions": [
+    "england"
+   ]
+  },
+  {
+   "country": "IE",
+   "regions": [
+    "ireland"
+   ]
+  },
+  {
+   "country": "CA",
+   "state": "NL",
+   "regions": [
+    "newfoundland",
+    "canada"
+   ]
+  },
+  {
+   "country": "CA",
+   "state": "QC",
+   "regions": [
+    "quebec",
+    "canada"
+   ]
+  },
+  {
+   "country": "CA",
+   "regions": [
+    "canada"
+   ]
+  },
+  {
+   "country": "AU",
+   "regions": [
+    "australia"
+   ]
+  },
+  {
+   "country": "NZ",
+   "regions": [
+    "newzealand"
+   ]
+  },
+  {
+   "country": "MX",
+   "regions": [
+    "mexico"
+   ]
+  },
+  {
+   "country": "ES",
+   "regions": [
+    "spain"
+   ]
+  },
+  {
+   "country": "FR",
+   "regions": [
+    "france"
+   ]
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "germany"
+   ]
+  },
+  {
+   "country": "AT",
+   "regions": [
+    "germany"
+   ]
+  },
+  {
+   "country": "IT",
+   "regions": [
+    "italy"
+   ]
+  },
+  {
+   "country": "JP",
+   "regions": [
+    "japan"
+   ]
   }
  ],
  "sayings": [
+  {
+   "id": "going-outside",
+   "text": "Going Outside for the winter.",
+   "means": "Leaving Alaska. “Outside” is anywhere that isn't Alaska.",
+   "example": "The neighbors went Outside till breakup.",
+   "regions": [
+    "alaska"
+   ]
+  },
+  {
+   "id": "lower-48",
+   "text": "Down in the Lower 48.",
+   "means": "Down in the contiguous United States.",
+   "example": "My sister lives down in the Lower 48.",
+   "regions": [
+    "alaska"
+   ]
+  },
+  {
+   "id": "cheechako",
+   "text": "He's a cheechako.",
+   "means": "He's a newcomer, a greenhorn.",
+   "origin": "From Chinook Jargon; gold-rush miners used it for the new arrivals.",
+   "example": "Shorts in October? Cheechako.",
+   "say": "chee-CHAH-ko",
+   "regions": [
+    "alaska"
+   ]
+  },
+  {
+   "id": "sourdough",
+   "text": "She's a real sourdough.",
+   "means": "She's an old-timer who's lived through plenty of Alaska winters.",
+   "origin": "Gold-rush prospectors kept sourdough starter alive to bake bread all winter.",
+   "example": "Ask her about the '64 quake. She's a real sourdough.",
+   "regions": [
+    "alaska"
+   ]
+  },
+  {
+   "id": "breakup",
+   "text": "Breakup's late this year.",
+   "means": "The spring thaw, when the river ice breaks up, is running late.",
+   "example": "Can't take the truck on the river road till breakup's over.",
+   "regions": [
+    "alaska"
+   ]
+  },
+  {
+   "id": "termination-dust",
+   "text": "Termination dust on the mountains.",
+   "means": "The first snow on the peaks: summer's over.",
+   "example": "Saw termination dust this morning. Better split more wood.",
+   "regions": [
+    "alaska"
+   ]
+  },
+  {
+   "id": "snowmachine",
+   "text": "Take the snowmachine.",
+   "means": "Take the snowmobile. In Alaska it's a snowmachine.",
+   "example": "The road's drifted shut, take the snowmachine.",
+   "regions": [
+    "alaska"
+   ]
+  },
+  {
+   "id": "the-bush",
+   "text": "He lives out in the Bush.",
+   "means": "He lives in rural Alaska, off the road system.",
+   "example": "Groceries go out to the Bush by small plane.",
+   "regions": [
+    "alaska"
+   ]
+  },
   {
    "id": "creek-dont-rise",
    "text": "God willin' and the creek don't rise.",
@@ -239,6 +1346,276 @@
    ]
   },
   {
+   "id": "no-worries",
+   "text": "No worries, mate.",
+   "means": "No problem; you're welcome; it's fine.",
+   "example": "Thanks for the lift. No worries, mate.",
+   "regions": [
+    "australia"
+   ]
+  },
+  {
+   "id": "this-arvo",
+   "text": "See you this arvo.",
+   "means": "See you this afternoon.",
+   "example": "Footy's on this arvo.",
+   "regions": [
+    "australia"
+   ]
+  },
+  {
+   "id": "shell-be-right",
+   "text": "She'll be right.",
+   "means": "It'll be fine. It'll sort itself out.",
+   "example": "Bit of a crack in the windscreen? She'll be right.",
+   "regions": [
+    "australia"
+   ]
+  },
+  {
+   "id": "fair-dinkum",
+   "text": "Fair dinkum.",
+   "means": "Genuine; true; honest.",
+   "example": "He caught a fish that big? Fair dinkum?",
+   "regions": [
+    "australia"
+   ]
+  },
+  {
+   "id": "flat-out-lizard",
+   "text": "Flat out like a lizard drinking.",
+   "means": "Extremely busy.",
+   "example": "Can't talk, I'm flat out like a lizard drinking.",
+   "regions": [
+    "australia"
+   ]
+  },
+  {
+   "id": "mad-as-a-cut-snake",
+   "text": "Mad as a cut snake.",
+   "means": "Furious, or completely crazy.",
+   "example": "When he saw the dent in his ute he was mad as a cut snake.",
+   "regions": [
+    "australia"
+   ]
+  },
+  {
+   "id": "servo-bottle-o",
+   "text": "Stop at the servo, then the bottle-o.",
+   "means": "Stop at the gas station, then the liquor store.",
+   "example": "Need ice? Stop at the servo, then the bottle-o.",
+   "regions": [
+    "australia"
+   ]
+  },
+  {
+   "id": "chuck-a-sickie",
+   "text": "Chuck a sickie.",
+   "means": "Take a day off work, claiming you're sick when you aren't.",
+   "example": "Surf's up Monday. Might chuck a sickie.",
+   "regions": [
+    "australia"
+   ]
+  },
+  {
+   "id": "strewth",
+   "text": "Strewth!",
+   "means": "Goodness! Wow!",
+   "origin": "A squashed-up “God's truth.”",
+   "example": "Strewth, look at the size of that spider.",
+   "regions": [
+    "australia"
+   ]
+  },
+  {
+   "id": "thongs",
+   "text": "Chuck your thongs on.",
+   "means": "Put your flip-flops on.",
+   "example": "Chuck your thongs on, we're going to the beach.",
+   "regions": [
+    "australia"
+   ]
+  },
+  {
+   "id": "hard-yakka",
+   "text": "That's hard yakka.",
+   "means": "That's hard work.",
+   "origin": "“Yakka” probably comes from an Aboriginal language of the Brisbane area, Yagara.",
+   "example": "Shearing all day is hard yakka.",
+   "regions": [
+    "australia"
+   ]
+  },
+  {
+   "id": "hella",
+   "text": "That's hella good.",
+   "means": "That's really good. “Hella” means very, or a lot.",
+   "where": "Northern California, especially the Bay Area. Polite company says “hecka.”",
+   "example": "There were hella people at the show.",
+   "regions": [
+    "california"
+   ]
+  },
+  {
+   "id": "the-405",
+   "text": "Take the 405 to the 10.",
+   "means": "Southern Californians put “the” in front of freeway numbers.",
+   "example": "Avoid the 405 at five o'clock, trust me.",
+   "regions": [
+    "california"
+   ]
+  },
+  {
+   "id": "stoked",
+   "text": "I'm so stoked.",
+   "means": "I'm thrilled.",
+   "where": "Surf culture, now everywhere.",
+   "example": "Six-foot swell tomorrow? I'm so stoked.",
+   "regions": [
+    "california"
+   ]
+  },
+  {
+   "id": "gnarly",
+   "text": "Gnarly waves today.",
+   "means": "Big, rough, intense. Good or bad depends on who's talking.",
+   "example": "That wipeout was gnarly.",
+   "regions": [
+    "california"
+   ]
+  },
+  {
+   "id": "june-gloom",
+   "text": "Just June gloom.",
+   "means": "The gray, overcast mornings of early summer on the coast, after “May gray.”",
+   "example": "It'll burn off by noon. Just June gloom.",
+   "regions": [
+    "california"
+   ]
+  },
+  {
+   "id": "karl-the-fog",
+   "text": "Karl's rolling in.",
+   "means": "San Francisco's fog is coming in. Locals call it Karl.",
+   "origin": "The name took off with a joke social media account written in the fog's voice, around 2010.",
+   "example": "Bring a jacket to the ballgame, Karl's rolling in.",
+   "regions": [
+    "california"
+   ]
+  },
+  {
+   "id": "like-totally",
+   "text": "Like, totally.",
+   "means": "Yes, absolutely.",
+   "origin": "Valley Girl talk from the San Fernando Valley, made famous by Frank Zappa's 1982 song “Valley Girl,” with his daughter Moon.",
+   "example": "Are you going to the mall? Like, totally.",
+   "regions": [
+    "california"
+   ]
+  },
+  {
+   "id": "animal-style",
+   "text": "Make it animal style.",
+   "means": "Order an In-N-Out burger with extra spread, grilled onions and pickles, the patty cooked in mustard.",
+   "example": "Double-double, animal style.",
+   "regions": [
+    "california"
+   ]
+  },
+  {
+   "id": "earthquake-weather",
+   "text": "Feels like earthquake weather.",
+   "means": "Hot, still and eerie. Seismologists say there's no such thing.",
+   "example": "No wind, no birds. Feels like earthquake weather.",
+   "regions": [
+    "california"
+   ]
+  },
+  {
+   "id": "eh",
+   "text": "Nice day, eh?",
+   "means": "Nice day, isn't it? “Eh” turns anything into a friendly question.",
+   "example": "Cold one today, eh?",
+   "regions": [
+    "canada"
+   ]
+  },
+  {
+   "id": "double-double",
+   "text": "Grab me a double-double.",
+   "means": "Get me a Tim Hortons coffee with two creams and two sugars.",
+   "example": "Stopping at Timmies. Double-double?",
+   "regions": [
+    "canada"
+   ]
+  },
+  {
+   "id": "toque",
+   "text": "Wear your toque.",
+   "means": "Wear your knit winter hat.",
+   "example": "It's minus twenty, wear your toque.",
+   "say": "toohk",
+   "regions": [
+    "canada"
+   ]
+  },
+  {
+   "id": "loonie-toonie",
+   "text": "Got a toonie for the parking?",
+   "means": "Got a two-dollar coin for the parking? A one-dollar coin is a loonie.",
+   "origin": "The dollar coin, out in 1987, has a loon on it, so the two-dollar coin of 1996 became the toonie.",
+   "example": "It's a loonie for the cart and a toonie for the coffee.",
+   "regions": [
+    "canada"
+   ]
+  },
+  {
+   "id": "give-er",
+   "text": "Just give'r.",
+   "means": "Go all out; give it everything.",
+   "example": "Hill's steep, just give'r.",
+   "regions": [
+    "canada"
+   ]
+  },
+  {
+   "id": "hoser",
+   "text": "Take off, ya hoser.",
+   "means": "Get lost, you oaf. Said affectionately, mostly.",
+   "origin": "Made famous by Bob and Doug McKenzie, the beer-loving brothers of SCTV, around 1980.",
+   "example": "You ate the last butter tart? Take off, ya hoser.",
+   "regions": [
+    "canada"
+   ]
+  },
+  {
+   "id": "two-four",
+   "text": "Pick up a two-four.",
+   "means": "Pick up a case of twenty-four beers.",
+   "example": "Long weekend at the cottage. Pick up a two-four.",
+   "regions": [
+    "canada"
+   ]
+  },
+  {
+   "id": "keener",
+   "text": "Such a keener.",
+   "means": "An eager beaver; the student who does the extra reading.",
+   "example": "She handed in the project a week early. Such a keener.",
+   "regions": [
+    "canada"
+   ]
+  },
+  {
+   "id": "washroom",
+   "text": "Where's the washroom?",
+   "means": "Where's the restroom?",
+   "example": "Excuse me, where's the washroom?",
+   "regions": [
+    "canada"
+   ]
+  },
+  {
    "id": "the-hawk",
    "text": "The Hawk is out.",
    "means": "The bitter winter wind off Lake Michigan is blowing.",
@@ -287,6 +1664,129 @@
    ]
   },
   {
+   "id": "bobs-your-uncle",
+   "text": "...and Bob's your uncle.",
+   "means": "And there you have it. It's that simple.",
+   "origin": "A favourite story ties it to 1887, when Lord Salisbury made his nephew Arthur Balfour a minister. Nobody has proved it.",
+   "example": "Two turns left, one right, and Bob's your uncle.",
+   "regions": [
+    "england"
+   ]
+  },
+  {
+   "id": "chuffed",
+   "text": "I'm well chuffed.",
+   "means": "I'm really pleased.",
+   "example": "Got the job! I'm well chuffed.",
+   "regions": [
+    "england"
+   ]
+  },
+  {
+   "id": "knackered",
+   "text": "I'm absolutely knackered.",
+   "means": "I'm exhausted.",
+   "example": "Double shift and a long drive home. Absolutely knackered.",
+   "regions": [
+    "england"
+   ]
+  },
+  {
+   "id": "fancy-a-cuppa",
+   "text": "Fancy a cuppa?",
+   "means": "Would you like a cup of tea?",
+   "example": "Kettle's on. Fancy a cuppa?",
+   "regions": [
+    "england"
+   ]
+  },
+  {
+   "id": "gutted",
+   "text": "I'm gutted.",
+   "means": "I'm bitterly disappointed.",
+   "example": "They lost in the last minute. Gutted.",
+   "regions": [
+    "england"
+   ]
+  },
+  {
+   "id": "ay-up-me-duck",
+   "text": "Ay up, me duck!",
+   "means": "Hello, love! “Duck” is a friendly name for anybody.",
+   "where": "The East Midlands: Nottingham, Derby, Leicester.",
+   "example": "Ay up, me duck, you alright?",
+   "regions": [
+    "england"
+   ]
+  },
+  {
+   "id": "muck-brass",
+   "text": "Where there's muck, there's brass.",
+   "means": "There's money to be made in dirty work. “Brass” is money.",
+   "where": "Northern England.",
+   "example": "Scrap metal pays. Where there's muck, there's brass.",
+   "regions": [
+    "england"
+   ]
+  },
+  {
+   "id": "apples-and-pears",
+   "text": "Up the apples and pears.",
+   "means": "Up the stairs.",
+   "origin": "Cockney rhyming slang from London's East End: “apples and pears” rhymes with stairs.",
+   "example": "Off to bed, up the apples and pears.",
+   "regions": [
+    "england"
+   ]
+  },
+  {
+   "id": "keep-calm",
+   "text": "Keep calm and carry on.",
+   "means": "Stay steady when things go wrong.",
+   "origin": "A 1939 government poster that was barely used. A bookshop in Alnwick found a copy in 2000 and it went everywhere.",
+   "example": "The train's cancelled again. Keep calm and carry on.",
+   "regions": [
+    "england"
+   ]
+  },
+  {
+   "id": "innit",
+   "text": "Bit cold, innit?",
+   "means": "It's a bit cold, isn't it?",
+   "example": "Bit early for a Monday, innit?",
+   "regions": [
+    "england"
+   ]
+  },
+  {
+   "id": "taking-the-mickey",
+   "text": "Are you taking the mickey?",
+   "means": "Are you making fun of me?",
+   "example": "Ten quid for a sandwich? Are you taking the mickey?",
+   "regions": [
+    "england"
+   ]
+  },
+  {
+   "id": "not-my-cup-of-tea",
+   "text": "It's not my cup of tea.",
+   "means": "It's not to my taste.",
+   "example": "Opera's lovely, but it's not my cup of tea.",
+   "regions": [
+    "england"
+   ]
+  },
+  {
+   "id": "mind-the-gap",
+   "text": "Mind the gap.",
+   "means": "Watch the space between the train and the platform.",
+   "origin": "London Underground announcements have said it since 1968.",
+   "example": "Doors closing. Mind the gap.",
+   "regions": [
+    "england"
+   ]
+  },
+  {
    "id": "snowbirds",
    "text": "The snowbirds are back.",
    "means": "The northerners who winter in Florida have arrived. Expect traffic.",
@@ -332,6 +1832,740 @@
    "say": "konk",
    "regions": [
     "florida"
+   ]
+  },
+  {
+   "id": "avoir-le-cafard",
+   "text": "J'ai le cafard.",
+   "means": "I'm feeling blue.",
+   "origin": "Baudelaire gave the cockroach this gloomy meaning in his poems of the 1850s.",
+   "example": "Rainy Sunday, nothing to do. J'ai le cafard.",
+   "literal": "I have the cockroach.",
+   "regions": [
+    "france"
+   ]
+  },
+  {
+   "id": "poser-un-lapin",
+   "text": "Il m'a posé un lapin.",
+   "means": "He stood me up.",
+   "example": "I waited an hour at the café. Il m'a posé un lapin.",
+   "literal": "He placed a rabbit on me.",
+   "regions": [
+    "france"
+   ]
+  },
+  {
+   "id": "poules-dents",
+   "text": "Quand les poules auront des dents.",
+   "means": "When pigs fly; never.",
+   "example": "He'll pay me back quand les poules auront des dents.",
+   "literal": "When hens have teeth.",
+   "regions": [
+    "france"
+   ]
+  },
+  {
+   "id": "carottes-sont-cuites",
+   "text": "Les carottes sont cuites.",
+   "means": "It's all over; nothing more can be done.",
+   "example": "Down four goals with a minute left. Les carottes sont cuites.",
+   "literal": "The carrots are cooked.",
+   "regions": [
+    "france"
+   ]
+  },
+  {
+   "id": "avoir-la-peche",
+   "text": "J'ai la pêche!",
+   "means": "I'm full of energy!",
+   "example": "Eight hours of sleep and a coffee. J'ai la pêche!",
+   "literal": "I have the peach!",
+   "regions": [
+    "france"
+   ]
+  },
+  {
+   "id": "yeux-de-la-tete",
+   "text": "Ça coûte les yeux de la tête.",
+   "means": "It costs an arm and a leg.",
+   "example": "A flat in Paris? Ça coûte les yeux de la tête.",
+   "literal": "It costs the eyes from your head.",
+   "regions": [
+    "france"
+   ]
+  },
+  {
+   "id": "nur-bahnhof",
+   "text": "Ich verstehe nur Bahnhof.",
+   "means": "It's all Greek to me.",
+   "example": "He explained the tax form twice. Ich verstehe nur Bahnhof.",
+   "literal": "I only understand train station.",
+   "regions": [
+    "germany"
+   ]
+  },
+  {
+   "id": "nicht-mein-bier",
+   "text": "Das ist nicht mein Bier.",
+   "means": "That's not my problem.",
+   "example": "Their argument? Das ist nicht mein Bier.",
+   "literal": "That's not my beer.",
+   "regions": [
+    "germany"
+   ]
+  },
+  {
+   "id": "da-steppt-der-baer",
+   "text": "Da steppt der Bär.",
+   "means": "That's where the party is.",
+   "example": "Saturday at the festival? Da steppt der Bär.",
+   "literal": "The bear tap-dances there.",
+   "regions": [
+    "germany"
+   ]
+  },
+  {
+   "id": "tomaten-auf-den-augen",
+   "text": "Hast du Tomaten auf den Augen?",
+   "means": "Are you blind? It's right in front of you.",
+   "example": "The keys are on the table. Hast du Tomaten auf den Augen?",
+   "literal": "Do you have tomatoes on your eyes?",
+   "regions": [
+    "germany"
+   ]
+  },
+  {
+   "id": "daumen-druecken",
+   "text": "Ich drücke dir die Daumen.",
+   "means": "I'll keep my fingers crossed for you.",
+   "example": "Job interview tomorrow? Ich drücke dir die Daumen.",
+   "literal": "I'm pressing my thumbs for you.",
+   "regions": [
+    "germany"
+   ]
+  },
+  {
+   "id": "wurst-hat-zwei",
+   "text": "Alles hat ein Ende, nur die Wurst hat zwei.",
+   "means": "All good things come to an end.",
+   "example": "Last day of vacation. Alles hat ein Ende, nur die Wurst hat zwei.",
+   "literal": "Everything has an end; only the sausage has two.",
+   "regions": [
+    "germany"
+   ]
+  },
+  {
+   "id": "schwein-gehabt",
+   "text": "Schwein gehabt!",
+   "means": "That was lucky!",
+   "example": "Caught the last train by a second. Schwein gehabt!",
+   "literal": "Had pig!",
+   "regions": [
+    "germany"
+   ]
+  },
+  {
+   "id": "da-kine",
+   "text": "Pass me da kine.",
+   "means": "Pass me the thing. “Da kine” fills in for almost any word you can't think of.",
+   "example": "You know, da kine, the one with the blue cover.",
+   "regions": [
+    "hawaii"
+   ]
+  },
+  {
+   "id": "howzit-brah",
+   "text": "Howzit, brah?",
+   "means": "How's it going, friend?",
+   "example": "Howzit, brah? Long time.",
+   "regions": [
+    "hawaii"
+   ]
+  },
+  {
+   "id": "pau-hana",
+   "text": "Pau hana time!",
+   "means": "Work's done, time to relax. “Pau” is Hawaiian for finished, “hana” for work.",
+   "example": "Pau hana time, let's go beach.",
+   "say": "pow HAH-nah",
+   "regions": [
+    "hawaii"
+   ]
+  },
+  {
+   "id": "ono-grindz",
+   "text": "Ono grindz.",
+   "means": "Delicious food. “Ono” is Hawaiian for delicious.",
+   "example": "That plate lunch spot get ono grindz.",
+   "regions": [
+    "hawaii"
+   ]
+  },
+  {
+   "id": "talk-story",
+   "text": "Let's talk story.",
+   "means": "Let's sit and chat a while.",
+   "example": "Come over tonight, we go talk story.",
+   "regions": [
+    "hawaii"
+   ]
+  },
+  {
+   "id": "shoots",
+   "text": "Shoots!",
+   "means": "Okay! Sounds good.",
+   "example": "Meet at six? Shoots!",
+   "regions": [
+    "hawaii"
+   ]
+  },
+  {
+   "id": "broke-da-mouth",
+   "text": "Broke da mouth!",
+   "means": "So delicious.",
+   "example": "Auntie's kalua pig? Broke da mouth.",
+   "regions": [
+    "hawaii"
+   ]
+  },
+  {
+   "id": "mahalo",
+   "text": "Mahalo.",
+   "means": "Thank you.",
+   "example": "Mahalo for the ride.",
+   "say": "mah-HAH-loh",
+   "regions": [
+    "hawaii"
+   ]
+  },
+  {
+   "id": "ohana",
+   "text": "ʻOhana means family.",
+   "means": "Family, including the friends you choose.",
+   "origin": "A Hawaiian word; Disney's “Lilo & Stitch” (2002) carried it around the world.",
+   "example": "Everybody at the table is ʻohana.",
+   "regions": [
+    "hawaii"
+   ]
+  },
+  {
+   "id": "hana-hou",
+   "text": "Hana hou!",
+   "means": "Encore! One more time!",
+   "example": "The crowd wanted another song: Hana hou!",
+   "say": "HAH-nah HOH",
+   "regions": [
+    "hawaii"
+   ]
+  },
+  {
+   "id": "mauka-makai",
+   "text": "Go mauka, then makai.",
+   "means": "Head toward the mountains, then toward the ocean. Directions in Hawaiʻi go by mountain and sea.",
+   "example": "The house is mauka side of the highway.",
+   "say": "MAU-kah, mah-KAI",
+   "regions": [
+    "hawaii"
+   ]
+  },
+  {
+   "id": "slippahs",
+   "text": "No forget your slippahs.",
+   "means": "Don't forget your flip-flops.",
+   "example": "Leave your slippahs by the door.",
+   "regions": [
+    "hawaii"
+   ]
+  },
+  {
+   "id": "its-grand",
+   "text": "Ah, it's grand.",
+   "means": "It's fine; it's okay.",
+   "example": "Don't worry about it, it's grand.",
+   "regions": [
+    "ireland"
+   ]
+  },
+  {
+   "id": "whats-the-craic",
+   "text": "What's the craic?",
+   "means": "What's new? What's going on?",
+   "origin": "“Craic” is the Irish spelling of an English word, “crack,” meaning fun and news.",
+   "example": "Howya, what's the craic?",
+   "say": "crack",
+   "regions": [
+    "ireland"
+   ]
+  },
+  {
+   "id": "giving-out",
+   "text": "Mam was giving out to me.",
+   "means": "Mam was scolding me.",
+   "example": "I came home late and Mam was giving out to me.",
+   "regions": [
+    "ireland"
+   ]
+  },
+  {
+   "id": "your-man",
+   "text": "Your man over there.",
+   "means": "That fella over there. He's nothing to do with you.",
+   "example": "Your man over there owes me a fiver.",
+   "regions": [
+    "ireland"
+   ]
+  },
+  {
+   "id": "i-will-yeah",
+   "text": "I will, yeah.",
+   "means": "I definitely won't.",
+   "example": "Clean my room on a Saturday? I will, yeah.",
+   "regions": [
+    "ireland"
+   ]
+  },
+  {
+   "id": "sure-look",
+   "text": "Sure look, it'll be grand.",
+   "means": "Oh well, it'll work out.",
+   "example": "Missed the bus? Sure look, it'll be grand.",
+   "regions": [
+    "ireland"
+   ]
+  },
+  {
+   "id": "eejit",
+   "text": "Ya big eejit.",
+   "means": "You big idiot. Fondly, mostly.",
+   "example": "You locked the keys in the car? Ya big eejit.",
+   "regions": [
+    "ireland"
+   ]
+  },
+  {
+   "id": "soft-day",
+   "text": "A soft day, thank God.",
+   "means": "A mild, misty, drizzly day.",
+   "example": "Soft day today, thank God. Good for the garden.",
+   "regions": [
+    "ireland"
+   ]
+  },
+  {
+   "id": "road-rise",
+   "text": "May the road rise to meet you.",
+   "means": "May your way be easy. The opening of a traditional Irish blessing.",
+   "example": "Safe travels, and may the road rise to meet you.",
+   "regions": [
+    "ireland"
+   ]
+  },
+  {
+   "id": "thats-gas",
+   "text": "That's gas.",
+   "means": "That's hilarious.",
+   "example": "He fell in the pond chasing the duck? That's gas.",
+   "regions": [
+    "ireland"
+   ]
+  },
+  {
+   "id": "banjaxed",
+   "text": "The telly's banjaxed.",
+   "means": "The TV's broken.",
+   "example": "Car's banjaxed again.",
+   "regions": [
+    "ireland"
+   ]
+  },
+  {
+   "id": "in-the-press",
+   "text": "It's in the press.",
+   "means": "It's in the cupboard.",
+   "example": "The biscuits are in the press beside the cooker.",
+   "regions": [
+    "ireland"
+   ]
+  },
+  {
+   "id": "in-bocca-al-lupo",
+   "text": "In bocca al lupo!",
+   "means": "Good luck! The reply is “Crepi!” (May it die).",
+   "example": "Exam today? In bocca al lupo! Crepi!",
+   "literal": "Into the wolf's mouth!",
+   "regions": [
+    "italy"
+   ]
+  },
+  {
+   "id": "chi-dorme",
+   "text": "Chi dorme non piglia pesci.",
+   "means": "You have to be awake to the chance; the early bird gets the worm.",
+   "example": "Up at five for the market. Chi dorme non piglia pesci.",
+   "literal": "Who sleeps catches no fish.",
+   "regions": [
+    "italy"
+   ]
+  },
+  {
+   "id": "ciambelle",
+   "text": "Non tutte le ciambelle riescono col buco.",
+   "means": "Things don't always turn out as planned.",
+   "example": "The cake fell. Non tutte le ciambelle riescono col buco.",
+   "literal": "Not every doughnut comes out with a hole.",
+   "regions": [
+    "italy"
+   ]
+  },
+  {
+   "id": "essere-al-verde",
+   "text": "Sono al verde.",
+   "means": "I'm broke.",
+   "origin": "The usual story: the candles that timed auctions were painted green near the bottom, so when the flame reached the green, time (and money) was nearly gone.",
+   "example": "End of the month. Sono al verde.",
+   "literal": "I'm at the green.",
+   "regions": [
+    "italy"
+   ]
+  },
+  {
+   "id": "piove-sul-bagnato",
+   "text": "Piove sul bagnato.",
+   "means": "Bad luck piles up; or, the rich get richer.",
+   "example": "Flat tyre, then a parking ticket. Piove sul bagnato.",
+   "literal": "It rains on what's already wet.",
+   "regions": [
+    "italy"
+   ]
+  },
+  {
+   "id": "mani-in-pasta",
+   "text": "Ha le mani in pasta.",
+   "means": "He's involved; he has a hand in it.",
+   "example": "Ask him, he has his hands in the dough on that project.",
+   "literal": "He has his hands in the dough.",
+   "regions": [
+    "italy"
+   ]
+  },
+  {
+   "id": "saru-mo-ki-kara",
+   "text": "猿も木から落ちる (Saru mo ki kara ochiru)",
+   "means": "Even experts make mistakes.",
+   "example": "The chef burned the rice? Saru mo ki kara ochiru.",
+   "literal": "Even monkeys fall from trees.",
+   "regions": [
+    "japan"
+   ]
+  },
+  {
+   "id": "nanakorobi-yaoki",
+   "text": "七転び八起き (Nanakorobi yaoki)",
+   "means": "Keep getting back up.",
+   "example": "Another rejection letter. Nanakorobi yaoki.",
+   "literal": "Fall down seven times, get up eight.",
+   "regions": [
+    "japan"
+   ]
+  },
+  {
+   "id": "hana-yori-dango",
+   "text": "花より団子 (Hana yori dango)",
+   "means": "Substance over style; practical things over pretty ones.",
+   "example": "At the cherry blossom party he only looked at the food. Hana yori dango.",
+   "literal": "Dumplings rather than flowers.",
+   "regions": [
+    "japan"
+   ]
+  },
+  {
+   "id": "i-no-naka-no-kawazu",
+   "text": "井の中の蛙 (I no naka no kawazu)",
+   "means": "Someone who thinks their small world is the whole world.",
+   "example": "Travel a bit. Don't be i no naka no kawazu.",
+   "literal": "A frog in a well (doesn't know the great ocean).",
+   "regions": [
+    "japan"
+   ]
+  },
+  {
+   "id": "ishi-no-ue-ni-mo",
+   "text": "石の上にも三年 (Ishi no ue ni mo sannen)",
+   "means": "Patience and persistence pay off.",
+   "example": "The first year of any job is hard. Ishi no ue ni mo sannen.",
+   "literal": "Three years even on a stone (and it gets warm).",
+   "regions": [
+    "japan"
+   ]
+  },
+  {
+   "id": "deru-kui",
+   "text": "出る杭は打たれる (Deru kui wa utareru)",
+   "means": "Whoever stands out gets knocked down.",
+   "example": "He spoke up in the meeting and got scolded. Deru kui wa utareru.",
+   "literal": "The stake that sticks up gets hammered down.",
+   "regions": [
+    "japan"
+   ]
+  },
+  {
+   "id": "bons-temps-rouler",
+   "text": "Laissez les bons temps rouler!",
+   "means": "Let the good times roll!",
+   "origin": "A word-for-word Cajun French version of the English phrase. A speaker from Paris wouldn't put it that way.",
+   "example": "It's Mardi Gras, cher. Laissez les bons temps rouler!",
+   "say": "lay-say lay bawn tawn roo-lay",
+   "regions": [
+    "louisiana"
+   ]
+  },
+  {
+   "id": "where-yat",
+   "text": "Where y'at?",
+   "means": "How are you doing? The answer is “Awright!”",
+   "where": "New Orleans, where it gave the local accent its nickname, “Yat.”",
+   "example": "Hey, where y'at, baby? Awright, awright.",
+   "regions": [
+    "louisiana"
+   ]
+  },
+  {
+   "id": "make-groceries",
+   "text": "I gotta make groceries.",
+   "means": "I need to go grocery shopping.",
+   "origin": "Probably a word-for-word take on the French “faire son marché,” to do one's shopping.",
+   "example": "We're out of coffee and rice. I gotta make groceries.",
+   "regions": [
+    "louisiana"
+   ]
+  },
+  {
+   "id": "lagniappe",
+   "text": "A little lagniappe.",
+   "means": "A little something extra, thrown in for free.",
+   "origin": "From Louisiana French, borrowed from Spanish “la ñapa,” which comes from a Quechua word for a gift added to a purchase. Mark Twain called it “a word worth travelling to New Orleans to get.”",
+   "example": "The baker tossed in a praline for lagniappe.",
+   "say": "LAN-yap",
+   "regions": [
+    "louisiana"
+   ]
+  },
+  {
+   "id": "cher",
+   "text": "How you doin', cher?",
+   "means": "How are you, dear? “Cher” is a Cajun term of endearment for anybody.",
+   "example": "Come sit down, cher, I'll fix you a plate.",
+   "say": "sha",
+   "regions": [
+    "louisiana"
+   ]
+  },
+  {
+   "id": "fais-do-do",
+   "text": "We're going to the fais do-do.",
+   "means": "We're going to a Cajun dance party.",
+   "origin": "“Fais do-do” is baby talk for “go to sleep.” Parents put the little ones down in a back room so they could dance.",
+   "example": "Bring your fiddle to the fais do-do Saturday night.",
+   "say": "fay doe-doe",
+   "regions": [
+    "louisiana"
+   ]
+  },
+  {
+   "id": "neutral-ground",
+   "text": "Meet us on the neutral ground.",
+   "means": "Meet us on the grassy median in the middle of the avenue.",
+   "origin": "Canal Street's wide median was the “neutral ground” between the French Creole and American sides of 19th-century New Orleans.",
+   "example": "We set our ladders up on the neutral ground for the parade.",
+   "regions": [
+    "louisiana"
+   ]
+  },
+  {
+   "id": "who-dat",
+   "text": "Who dat?",
+   "means": "The Saints chant: “Who dat say dey gonna beat dem Saints?”",
+   "example": "Who dat! Saints by seven.",
+   "regions": [
+    "louisiana"
+   ]
+  },
+  {
+   "id": "mais-yeah",
+   "text": "Mais, yeah!",
+   "means": "Well, of course! You bet.",
+   "example": "You coming to the crawfish boil? Mais, yeah!",
+   "say": "may yeah",
+   "regions": [
+    "louisiana"
+   ]
+  },
+  {
+   "id": "envie",
+   "text": "I got an envie for some boudin.",
+   "means": "I've got a craving for some boudin, the Cajun pork-and-rice sausage.",
+   "origin": "From the French “avoir envie,” to want or crave.",
+   "example": "I got an envie for a shrimp po'boy.",
+   "say": "ahn-VEE",
+   "regions": [
+    "louisiana"
+   ]
+  },
+  {
+   "id": "pass-a-good-time",
+   "text": "Pass a good time!",
+   "means": "Have a good time!",
+   "origin": "Straight from French “passer un bon temps.”",
+   "example": "Y'all pass a good time at the festival.",
+   "regions": [
+    "louisiana"
+   ]
+  },
+  {
+   "id": "get-down-out-the-car",
+   "text": "Get down out the car.",
+   "means": "Get out of the car.",
+   "origin": "Likely from French “descendre,” which covers both getting down and getting out of a vehicle.",
+   "example": "We're here, get down out the car and help carry.",
+   "regions": [
+    "louisiana"
+   ]
+  },
+  {
+   "id": "make-a-pass",
+   "text": "I'ma make a pass by Mama's.",
+   "means": "I'm going to stop by Mama's for a bit.",
+   "example": "Make a pass by the house after work.",
+   "regions": [
+    "louisiana"
+   ]
+  },
+  {
+   "id": "hon",
+   "text": "How ya doin', hon?",
+   "means": "How are you, dear? In Baltimore everybody is hon.",
+   "example": "What can I get ya, hon?",
+   "regions": [
+    "maryland"
+   ]
+  },
+  {
+   "id": "downy-ocean",
+   "text": "Goin' downy ocean, hon.",
+   "means": "Going down to Ocean City, Maryland, for vacation.",
+   "example": "We're goin' downy ocean for the week.",
+   "regions": [
+    "maryland"
+   ]
+  },
+  {
+   "id": "old-bay",
+   "text": "Put Old Bay on it.",
+   "means": "Season it with Old Bay: crabs, fries, corn, everything.",
+   "origin": "Old Bay seasoning was created in Baltimore in 1939.",
+   "example": "Plain fries? Put Old Bay on it.",
+   "regions": [
+    "maryland"
+   ]
+  },
+  {
+   "id": "natty-boh",
+   "text": "Grab a Natty Boh.",
+   "means": "Grab a National Bohemian, Baltimore's old hometown beer.",
+   "example": "Crabs on the table and a Natty Boh in hand.",
+   "regions": [
+    "maryland"
+   ]
+  },
+  {
+   "id": "inside-the-beltway",
+   "text": "That's an inside-the-Beltway thing.",
+   "means": "That's something only Washington insiders care about.",
+   "where": "Washington, D.C., ringed by the Capital Beltway highway.",
+   "example": "Nobody back home cares about that bill. It's an inside-the-Beltway thing.",
+   "regions": [
+    "maryland"
+   ]
+  },
+  {
+   "id": "camaron-que-se-duerme",
+   "text": "Camarón que se duerme se lo lleva la corriente.",
+   "means": "If you snooze, you lose.",
+   "example": "The tickets sold out in an hour. Camarón que se duerme se lo lleva la corriente.",
+   "literal": "The shrimp that falls asleep gets carried off by the current.",
+   "regions": [
+    "mexico"
+   ]
+  },
+  {
+   "id": "no-hay-mal",
+   "text": "No hay mal que por bien no venga.",
+   "means": "Every cloud has a silver lining.",
+   "example": "Lost the job, found a better one. No hay mal que por bien no venga.",
+   "literal": "There's no bad that doesn't come for some good.",
+   "regions": [
+    "mexico"
+   ]
+  },
+  {
+   "id": "aguas",
+   "text": "¡Aguas!",
+   "means": "Watch out! Heads up!",
+   "example": "¡Aguas! There's a car coming.",
+   "literal": "Waters!",
+   "regions": [
+    "mexico"
+   ]
+  },
+  {
+   "id": "ahorita",
+   "text": "Ahorita.",
+   "means": "Right now. Or in a bit. Or maybe later. Tone and context decide.",
+   "example": "When will dinner be ready? Ahorita.",
+   "literal": "A little now.",
+   "regions": [
+    "mexico"
+   ]
+  },
+  {
+   "id": "que-onda",
+   "text": "¿Qué onda?",
+   "means": "What's up?",
+   "example": "¿Qué onda, güey? Long time no see.",
+   "literal": "What wave?",
+   "regions": [
+    "mexico"
+   ]
+  },
+  {
+   "id": "echale-ganas",
+   "text": "¡Échale ganas!",
+   "means": "Give it your all! You can do it!",
+   "example": "Big exam tomorrow? ¡Échale ganas!",
+   "literal": "Throw desire at it!",
+   "regions": [
+    "mexico"
+   ]
+  },
+  {
+   "id": "dime-con-quien-andas",
+   "text": "Dime con quién andas y te diré quién eres.",
+   "means": "You're judged by the company you keep.",
+   "example": "Your grandmother always said: dime con quién andas y te diré quién eres.",
+   "literal": "Tell me who you walk with and I'll tell you who you are.",
+   "regions": [
+    "mexico"
+   ]
+  },
+  {
+   "id": "al-mal-tiempo",
+   "text": "Al mal tiempo, buena cara.",
+   "means": "Keep smiling through hard times.",
+   "example": "Rain on the wedding day? Al mal tiempo, buena cara.",
+   "literal": "To bad weather, a good face.",
+   "regions": [
+    "mexico"
    ]
   },
   {
@@ -450,6 +2684,738 @@
     "midwest",
     "south",
     "florida"
+   ]
+  },
+  {
+   "id": "wicked-good",
+   "text": "Wicked good.",
+   "means": "Really good. In New England “wicked” just means very.",
+   "example": "That chowder was wicked good.",
+   "regions": [
+    "newengland"
+   ]
+  },
+  {
+   "id": "ayuh",
+   "text": "Ayuh.",
+   "means": "Yes; yep. Pure Maine.",
+   "example": "Cold enough for ya? Ayuh.",
+   "say": "AY-yuh",
+   "regions": [
+    "newengland"
+   ]
+  },
+  {
+   "id": "from-away",
+   "text": "She's from away.",
+   "means": "She's not from Maine, even if she's lived here thirty years.",
+   "example": "Nice enough fella, but he's from away.",
+   "regions": [
+    "newengland"
+   ]
+  },
+  {
+   "id": "cant-get-there",
+   "text": "You can't get there from here.",
+   "means": "The directions are too twisty to explain, or there's just no good road.",
+   "origin": "The punch line of an old Maine joke made famous by the “Bert and I” comedy records of the late 1950s.",
+   "example": "Millinocket? Well now, you can't get there from here.",
+   "regions": [
+    "newengland"
+   ]
+  },
+  {
+   "id": "mud-season",
+   "text": "It's mud season.",
+   "means": "It's the spring thaw, when dirt roads turn to soup.",
+   "where": "Vermont, New Hampshire and Maine, where it's a fifth season.",
+   "example": "Don't take the back road, it's mud season.",
+   "regions": [
+    "newengland"
+   ]
+  },
+  {
+   "id": "the-packie",
+   "text": "Swing by the packie.",
+   "means": "Stop at the liquor store, the package store.",
+   "where": "Massachusetts and Connecticut.",
+   "example": "Swing by the packie on your way over.",
+   "regions": [
+    "newengland"
+   ]
+  },
+  {
+   "id": "frappe",
+   "text": "A coffee frappe, please.",
+   "means": "A coffee milkshake with ice cream. In Rhode Island ask for a “cabinet.”",
+   "example": "Two coffee frappes and a lobster roll.",
+   "say": "frap",
+   "regions": [
+    "newengland"
+   ]
+  },
+  {
+   "id": "jimmies",
+   "text": "Chocolate jimmies on top.",
+   "means": "Chocolate sprinkles on top.",
+   "where": "Boston, and Philadelphia too.",
+   "example": "Vanilla cone with chocolate jimmies, please.",
+   "regions": [
+    "newengland",
+    "philly"
+   ]
+  },
+  {
+   "id": "pahk-the-cah",
+   "text": "Pahk the cah in Hahvahd Yahd.",
+   "means": "Park the car in Harvard Yard: the classic test of a Boston accent, which drops its r's. (You can't actually park there.)",
+   "example": "Say it like a local: pahk the cah in Hahvahd Yahd.",
+   "regions": [
+    "newengland"
+   ]
+  },
+  {
+   "id": "use-it-up",
+   "text": "Use it up, wear it out, make it do, or do without.",
+   "means": "Yankee thrift: waste nothing.",
+   "origin": "An old New England saying that became a home-front slogan during World War II.",
+   "example": "Patch the jacket. Use it up, wear it out, make it do, or do without.",
+   "regions": [
+    "newengland"
+   ]
+  },
+  {
+   "id": "down-cellar",
+   "text": "It's down cellar.",
+   "means": "It's in the basement.",
+   "example": "The canning jars are down cellar.",
+   "regions": [
+    "newengland"
+   ]
+  },
+  {
+   "id": "the-rotary",
+   "text": "Go around the rotary.",
+   "means": "Go around the traffic circle.",
+   "example": "Take the second exit off the rotary.",
+   "regions": [
+    "newengland"
+   ]
+  },
+  {
+   "id": "noreaster",
+   "text": "A nor'easter's coming.",
+   "means": "A big coastal storm is on the way, with wind out of the northeast.",
+   "example": "Buy milk and bread, a nor'easter's coming.",
+   "regions": [
+    "newengland"
+   ]
+  },
+  {
+   "id": "grab-a-dunks",
+   "text": "Grab me a Dunks.",
+   "means": "Get me a Dunkin' coffee.",
+   "origin": "Dunkin' Donuts started in Quincy, Massachusetts, in 1950.",
+   "example": "Medium regular from Dunks, please.",
+   "regions": [
+    "newengland"
+   ]
+  },
+  {
+   "id": "happy-as-a-clam",
+   "text": "Happy as a clam at high tide.",
+   "means": "Content and carefree.",
+   "origin": "Clams are dug at low tide. At high tide they're safe under the water.",
+   "example": "Give him a boat and a free afternoon and he's happy as a clam at high tide.",
+   "regions": [
+    "newengland"
+   ]
+  },
+  {
+   "id": "where-you-to",
+   "text": "Where you to?",
+   "means": "Where are you?",
+   "example": "I'm at the wharf, where you to?",
+   "regions": [
+    "newfoundland"
+   ]
+  },
+  {
+   "id": "stay-where-youre-to",
+   "text": "Stay where you're to 'til I comes where you're at.",
+   "means": "Stay where you are until I get to you.",
+   "example": "Don't move! Stay where you're to 'til I comes where you're at.",
+   "regions": [
+    "newfoundland"
+   ]
+  },
+  {
+   "id": "some-good",
+   "text": "Some good, b'y!",
+   "means": "Very good, my friend!",
+   "example": "That fish and brewis? Some good, b'y!",
+   "regions": [
+    "newfoundland"
+   ]
+  },
+  {
+   "id": "yes-by",
+   "text": "Yes b'y!",
+   "means": "Yes, boy! Agreement, surprise or celebration, depending on how it's said.",
+   "example": "We won the toss? Yes b'y!",
+   "regions": [
+    "newfoundland"
+   ]
+  },
+  {
+   "id": "mauzy",
+   "text": "Some mauzy out today.",
+   "means": "It's foggy, mild and damp today.",
+   "example": "Can't see the harbour, it's some mauzy out.",
+   "regions": [
+    "newfoundland"
+   ]
+  },
+  {
+   "id": "luh",
+   "text": "Luh!",
+   "means": "Look! Here, take it!",
+   "example": "Luh, there's the iceberg.",
+   "regions": [
+    "newfoundland"
+   ]
+  },
+  {
+   "id": "what-exit",
+   "text": "You're from Jersey? What exit?",
+   "means": "The joke that every New Jerseyan gives directions by Turnpike or Parkway exit.",
+   "example": "You're from Jersey? What exit? Exit 9, New Brunswick.",
+   "regions": [
+    "newjersey"
+   ]
+  },
+  {
+   "id": "jughandle",
+   "text": "Take the jughandle.",
+   "means": "To turn left, exit to the right and loop around. It's New Jersey's famous ramp.",
+   "example": "You can't turn left here. Take the jughandle.",
+   "regions": [
+    "newjersey"
+   ]
+  },
+  {
+   "id": "bennies",
+   "text": "Here come the bennies.",
+   "means": "Shore locals' word for the summer crowds driving down from up north.",
+   "example": "Memorial Day weekend. Here come the bennies.",
+   "regions": [
+    "newjersey"
+   ]
+  },
+  {
+   "id": "taylor-ham",
+   "text": "Taylor ham or pork roll?",
+   "means": "New Jersey's great argument: North Jersey says Taylor ham, South Jersey says pork roll.",
+   "example": "Taylor ham, egg and cheese on a hard roll. Fight me.",
+   "regions": [
+    "newjersey"
+   ]
+  },
+  {
+   "id": "the-shore",
+   "text": "Not the beach. The Shore.",
+   "means": "In New Jersey you don't go to the beach, you go down the Shore.",
+   "example": "We rent a place at the Shore every August.",
+   "regions": [
+    "newjersey"
+   ]
+  },
+  {
+   "id": "sweet-as",
+   "text": "Sweet as.",
+   "means": "Great; no problem. (As what? It doesn't matter.)",
+   "example": "Pick you up at nine? Sweet as.",
+   "regions": [
+    "newzealand"
+   ]
+  },
+  {
+   "id": "kia-ora",
+   "text": "Kia ora!",
+   "means": "Hello! Thanks! Literally a Māori wish for good health.",
+   "example": "Kia ora, welcome in.",
+   "say": "kee-ah OH-rah",
+   "regions": [
+    "newzealand"
+   ]
+  },
+  {
+   "id": "chur",
+   "text": "Chur!",
+   "means": "Thanks! Cheers! Nice one!",
+   "example": "You saved me a seat? Chur!",
+   "regions": [
+    "newzealand"
+   ]
+  },
+  {
+   "id": "jandals",
+   "text": "Grab your jandals.",
+   "means": "Grab your flip-flops.",
+   "example": "Grab your jandals, we're off to the beach.",
+   "regions": [
+    "newzealand"
+   ]
+  },
+  {
+   "id": "chilly-bin",
+   "text": "Chuck it in the chilly bin.",
+   "means": "Put it in the cooler.",
+   "example": "Drinks are in the chilly bin.",
+   "regions": [
+    "newzealand"
+   ]
+  },
+  {
+   "id": "tramping",
+   "text": "We're going tramping.",
+   "means": "We're going hiking.",
+   "example": "Long weekend, we're going tramping in the Tararuas.",
+   "regions": [
+    "newzealand"
+   ]
+  },
+  {
+   "id": "yeah-nah",
+   "text": "Yeah, nah.",
+   "means": "No. (While politely acknowledging you.)",
+   "example": "Want to go out in this rain? Yeah, nah.",
+   "regions": [
+    "newzealand"
+   ]
+  },
+  {
+   "id": "the-bach",
+   "text": "Down at the bach.",
+   "means": "At the holiday house. In the South Island it's a “crib.”",
+   "example": "Summer holidays down at the bach.",
+   "say": "batch",
+   "regions": [
+    "newzealand"
+   ]
+  },
+  {
+   "id": "number-8-wire",
+   "text": "Number 8 wire.",
+   "means": "Kiwi ingenuity: fixing anything with whatever's at hand.",
+   "origin": "Named after the gauge of fencing wire found on every farm.",
+   "example": "Held the exhaust on with a coat hanger. Pure number 8 wire.",
+   "regions": [
+    "newzealand"
+   ]
+  },
+  {
+   "id": "kia-kaha",
+   "text": "Kia kaha.",
+   "means": "Stay strong. A Māori encouragement.",
+   "example": "Tough week ahead. Kia kaha.",
+   "regions": [
+    "newzealand"
+   ]
+  },
+  {
+   "id": "what-about-ye",
+   "text": "What about ye?",
+   "means": "How are you? The classic Belfast hello, often just “Bout ye.”",
+   "example": "What about ye, big lad?",
+   "regions": [
+    "northernireland"
+   ]
+  },
+  {
+   "id": "wee-buns",
+   "text": "That's wee buns.",
+   "means": "That's easy.",
+   "example": "Fix the bike? Wee buns.",
+   "regions": [
+    "northernireland"
+   ]
+  },
+  {
+   "id": "catch-yourself-on",
+   "text": "Catch yourself on.",
+   "means": "Wise up; don't be ridiculous.",
+   "example": "You think I'd pay that? Catch yourself on.",
+   "regions": [
+    "northernireland"
+   ]
+  },
+  {
+   "id": "dead-on",
+   "text": "Dead on.",
+   "means": "Great; fine; no bother.",
+   "example": "Meet you at eight? Dead on.",
+   "regions": [
+    "northernireland"
+   ]
+  },
+  {
+   "id": "scundered",
+   "text": "I was scundered.",
+   "means": "I was mortified, embarrassed to bits.",
+   "example": "Tripped up the stairs in front of everyone. Scundered.",
+   "regions": [
+    "northernireland"
+   ]
+  },
+  {
+   "id": "wee",
+   "text": "Do you want a wee cup of tea?",
+   "means": "Do you want a cup of tea? Everything is “wee” here, whatever its size.",
+   "example": "Sit down there and have a wee cup of tea.",
+   "regions": [
+    "northernireland"
+   ]
+  },
+  {
+   "id": "fuhgeddaboudit",
+   "text": "Fuhgeddaboudit.",
+   "means": "Forget about it: no way, never mind, or it's the best, depending on the tone.",
+   "origin": "The movie “Donnie Brasco” (1997) gave a whole speech to its meanings.",
+   "example": "Pizza from that place? Fuhgeddaboudit.",
+   "regions": [
+    "nyc"
+   ]
+  },
+  {
+   "id": "on-line",
+   "text": "We waited on line for an hour.",
+   "means": "We waited in line for an hour.",
+   "example": "The bagel place had everybody on line out the door.",
+   "regions": [
+    "nyc"
+   ]
+  },
+  {
+   "id": "the-city",
+   "text": "Going into the city.",
+   "means": "Going to Manhattan, as anyone from the other four boroughs or the suburbs says.",
+   "example": "I'm from Queens, but I work in the city.",
+   "regions": [
+    "nyc"
+   ]
+  },
+  {
+   "id": "schlep",
+   "text": "I schlepped it up five flights.",
+   "means": "I lugged it up five flights of stairs.",
+   "origin": "From Yiddish, from a German word meaning to drag.",
+   "example": "No elevator, so I schlepped the couch up myself.",
+   "regions": [
+    "nyc"
+   ]
+  },
+  {
+   "id": "bodega",
+   "text": "Grab a sandwich at the bodega.",
+   "means": "Grab a sandwich at the corner store, the one with the cat.",
+   "origin": "Spanish for a storeroom or grocery, brought by Puerto Rican and Dominican New Yorkers.",
+   "example": "Bodega's open all night if you need milk.",
+   "regions": [
+    "nyc"
+   ]
+  },
+  {
+   "id": "regular-coffee",
+   "text": "Regular coffee.",
+   "means": "Coffee with milk and sugar. Not black.",
+   "example": "Two regular coffees and a buttered roll.",
+   "regions": [
+    "nyc"
+   ]
+  },
+  {
+   "id": "mad-cold",
+   "text": "It's mad cold.",
+   "means": "It's really cold.",
+   "example": "Wear the big coat, it's mad cold out.",
+   "regions": [
+    "nyc"
+   ]
+  },
+  {
+   "id": "deadass",
+   "text": "Deadass?",
+   "means": "Seriously? For real?",
+   "example": "You got Knicks tickets? Deadass?",
+   "regions": [
+    "nyc"
+   ]
+  },
+  {
+   "id": "the-stoop",
+   "text": "Sitting on the stoop.",
+   "means": "Sitting on the front steps of the building.",
+   "origin": "From the Dutch “stoep,” a leftover from New Amsterdam.",
+   "example": "Summer nights the whole block's out on the stoop.",
+   "regions": [
+    "nyc"
+   ]
+  },
+  {
+   "id": "im-walkin-here",
+   "text": "Hey, I'm walkin' here!",
+   "means": "Watch where you're driving.",
+   "origin": "Dustin Hoffman's line, banging on a taxi, in “Midnight Cowboy” (1969).",
+   "example": "The cab ran the light and the guy yells, “Hey, I'm walkin' here!”",
+   "regions": [
+    "nyc"
+   ]
+  },
+  {
+   "id": "schmear",
+   "text": "A bagel with a schmear.",
+   "means": "A bagel with a smear of cream cheese.",
+   "origin": "Yiddish for a smear or spread.",
+   "example": "Everything bagel with a schmear, please.",
+   "regions": [
+    "nyc"
+   ]
+  },
+  {
+   "id": "kvetch",
+   "text": "Stop kvetching.",
+   "means": "Stop complaining.",
+   "origin": "From Yiddish.",
+   "example": "The train's late, it's always late. Stop kvetching.",
+   "regions": [
+    "nyc"
+   ]
+  },
+  {
+   "id": "the-big-apple",
+   "text": "The Big Apple.",
+   "means": "New York City.",
+   "origin": "A sportswriter, John J. Fitz Gerald, made it popular in the 1920s; a 1970s tourism campaign made it stick.",
+   "example": "First time in the Big Apple?",
+   "regions": [
+    "nyc"
+   ]
+  },
+  {
+   "id": "make-it-there",
+   "text": "If you can make it there, you'll make it anywhere.",
+   "means": "Succeed in New York and you can succeed anywhere.",
+   "origin": "From “Theme from New York, New York” (1977); Frank Sinatra's 1980 recording made it the city's anthem.",
+   "example": "Tiny apartment, big dreams. If you can make it there, you'll make it anywhere.",
+   "regions": [
+    "nyc"
+   ]
+  },
+  {
+   "id": "outen-the-light",
+   "text": "Outen the light.",
+   "means": "Turn off the light.",
+   "origin": "Pennsylvania Dutch English, shaped by Pennsylvania German, the dialect of the area's German-speaking settlers.",
+   "example": "Outen the light when you come up to bed.",
+   "regions": [
+    "padutch"
+   ]
+  },
+  {
+   "id": "the-pie-is-all",
+   "text": "The pie is all.",
+   "means": "The pie is all gone.",
+   "example": "Sorry, the shoofly pie is all.",
+   "regions": [
+    "padutch"
+   ]
+  },
+  {
+   "id": "wonderful-good",
+   "text": "It's wonderful good.",
+   "means": "It's very good.",
+   "example": "Your chow-chow is wonderful good.",
+   "regions": [
+    "padutch"
+   ]
+  },
+  {
+   "id": "ferhoodled",
+   "text": "I'm all ferhoodled.",
+   "means": "I'm confused and mixed up.",
+   "origin": "From the Pennsylvania German word for muddled.",
+   "example": "Too many detours, I'm all ferhoodled.",
+   "regions": [
+    "padutch"
+   ]
+  },
+  {
+   "id": "throw-the-cow",
+   "text": "Throw the cow over the fence some hay.",
+   "means": "The old joke about Pennsylvania Dutch word order. It means give the cow some hay over the fence.",
+   "example": "Go throw the cow over the fence some hay, then come eat.",
+   "regions": [
+    "padutch"
+   ]
+  },
+  {
+   "id": "kissin-wears-out",
+   "text": "Kissin' wears out, cookin' don't.",
+   "means": "Romance fades; a good cook is forever.",
+   "example": "Marry the one who can bake. Kissin' wears out, cookin' don't.",
+   "regions": [
+    "padutch"
+   ]
+  },
+  {
+   "id": "too-soon-old",
+   "text": "We grow too soon old and too late smart.",
+   "means": "By the time we've learned our lessons, we're old.",
+   "example": "If I'd only known that at twenty. We grow too soon old and too late smart.",
+   "regions": [
+    "padutch"
+   ]
+  },
+  {
+   "id": "jawn",
+   "text": "Pass me that jawn.",
+   "means": "Pass me that thing. “Jawn” can stand for almost anything: an object, a place, an event.",
+   "origin": "Philadelphia slang, probably from “joint.”",
+   "example": "That new taco jawn on Passyunk is good.",
+   "regions": [
+    "philly"
+   ]
+  },
+  {
+   "id": "wooder-ice",
+   "text": "Get a wooder ice.",
+   "means": "Get a water ice, Philly's Italian ice, said the Philly way.",
+   "example": "Hot out. Let's get a cherry wooder ice.",
+   "regions": [
+    "philly"
+   ]
+  },
+  {
+   "id": "hoagie",
+   "text": "Grab a hoagie.",
+   "means": "Grab a sub sandwich. In Philly it's a hoagie, period.",
+   "example": "Grab an Italian hoagie for the game.",
+   "regions": [
+    "philly"
+   ]
+  },
+  {
+   "id": "down-the-shore",
+   "text": "Goin' down the shore.",
+   "means": "Heading to the Jersey Shore for the weekend.",
+   "example": "Can't come Saturday, we're goin' down the shore.",
+   "regions": [
+    "philly",
+    "newjersey"
+   ]
+  },
+  {
+   "id": "youse",
+   "text": "Youse want anything?",
+   "means": "Do you all want anything?",
+   "example": "I'm getting coffee. Youse want anything?",
+   "regions": [
+    "philly",
+    "newjersey"
+   ]
+  },
+  {
+   "id": "whiz-wit",
+   "text": "Whiz wit.",
+   "means": "A cheesesteak with Cheez Whiz and fried onions.",
+   "where": "At the big steak shops: name the cheese, then “wit” or “wit-out” onions, and keep the line moving.",
+   "example": "Two whiz wit and a provolone wit-out.",
+   "regions": [
+    "philly"
+   ]
+  },
+  {
+   "id": "go-birds",
+   "text": "Go Birds!",
+   "means": "Go Eagles. In Philadelphia it also works as hello, goodbye and sometimes amen.",
+   "example": "See you Sunday. Go Birds!",
+   "regions": [
+    "philly"
+   ]
+  },
+  {
+   "id": "yinz",
+   "text": "Yinz goin' dahntahn?",
+   "means": "Are you all going downtown?",
+   "origin": "“Yinz” comes from “you ones,” brought by Scots-Irish settlers.",
+   "example": "Yinz goin' dahntahn for the game?",
+   "regions": [
+    "pittsburgh"
+   ]
+  },
+  {
+   "id": "n-at",
+   "text": "...and stuff n'at.",
+   "means": "...and so on, and that.",
+   "example": "We got pierogies, chipped ham, cookies n'at.",
+   "regions": [
+    "pittsburgh"
+   ]
+  },
+  {
+   "id": "redd-up",
+   "text": "Redd up your room.",
+   "means": "Tidy up your room.",
+   "origin": "From Scots and northern English “redd,” to clear or put in order.",
+   "example": "Company's coming, so redd up the living room.",
+   "regions": [
+    "pittsburgh"
+   ]
+  },
+  {
+   "id": "slippy",
+   "text": "It's slippy out.",
+   "means": "It's slippery out.",
+   "example": "Watch the steps, it's slippy out.",
+   "regions": [
+    "pittsburgh"
+   ]
+  },
+  {
+   "id": "needs-washed",
+   "text": "The car needs washed.",
+   "means": "The car needs washing. Pittsburgh skips the “to be.”",
+   "example": "The dog needs walked and the car needs washed.",
+   "regions": [
+    "pittsburgh"
+   ]
+  },
+  {
+   "id": "nebby",
+   "text": "Don't be so nebby.",
+   "means": "Don't be so nosy.",
+   "example": "The neighbor's peeking through the blinds again. So nebby.",
+   "regions": [
+    "pittsburgh"
+   ]
+  },
+  {
+   "id": "gumband",
+   "text": "Hand me a gumband.",
+   "means": "Hand me a rubber band.",
+   "example": "Put a gumband around those cards.",
+   "regions": [
+    "pittsburgh"
+   ]
+  },
+  {
+   "id": "jagoff",
+   "text": "Some jagoff cut me off.",
+   "means": "Some jerk cut me off. (Mildly rude.)",
+   "example": "Some jagoff took my parking chair.",
+   "regions": [
+    "pittsburgh"
    ]
   },
   {
@@ -598,6 +3564,157 @@
    "example": "Put that umbrella away, it's only drizzling.",
    "regions": [
     "pnw"
+   ]
+  },
+  {
+   "id": "bonjour-hi",
+   "text": "Bonjour-hi!",
+   "means": "Hello in both languages at once, so the customer can answer in either.",
+   "where": "Montreal shops and cafés.",
+   "example": "Bonjour-hi! Table for two?",
+   "regions": [
+    "quebec"
+   ]
+  },
+  {
+   "id": "je-me-souviens",
+   "text": "Je me souviens.",
+   "means": "I remember. Québec's motto, on every licence plate.",
+   "example": "It's right there on the plate: Je me souviens.",
+   "regions": [
+    "quebec"
+   ]
+  },
+  {
+   "id": "tiguidou",
+   "text": "C'est tiguidou!",
+   "means": "That's great! All good!",
+   "example": "On se voit à huit heures? C'est tiguidou!",
+   "say": "tee-gee-doo",
+   "regions": [
+    "quebec"
+   ]
+  },
+  {
+   "id": "attache-ta-tuque",
+   "text": "Attache ta tuque avec de la broche.",
+   "means": "Hold on tight, it's going to be wild.",
+   "example": "Big storm tonight. Attache ta tuque avec de la broche.",
+   "literal": "Tie your toque on with wire.",
+   "regions": [
+    "quebec"
+   ]
+  },
+  {
+   "id": "eau-dans-la-cave",
+   "text": "T'as de l'eau dans la cave.",
+   "means": "Your pants are too short.",
+   "example": "Those jeans shrank. T'as de l'eau dans la cave!",
+   "literal": "You've got water in the basement.",
+   "regions": [
+    "quebec"
+   ]
+  },
+  {
+   "id": "il-fait-frette",
+   "text": "Il fait frette!",
+   "means": "It's freezing!",
+   "where": "“Frette” is the Québécois way of saying “froid,” cold.",
+   "example": "Moins trente ce matin. Il fait frette!",
+   "regions": [
+    "quebec"
+   ]
+  },
+  {
+   "id": "lang-may-yer-lum-reek",
+   "text": "Lang may yer lum reek.",
+   "means": "Long may your chimney smoke: may you live long and well.",
+   "example": "Happy New Year, and lang may yer lum reek!",
+   "regions": [
+    "scotland"
+   ]
+  },
+  {
+   "id": "haud-yer-wheesht",
+   "text": "Haud yer wheesht.",
+   "means": "Be quiet.",
+   "example": "Haud yer wheesht, the match is on.",
+   "regions": [
+    "scotland"
+   ]
+  },
+  {
+   "id": "dinnae-fash",
+   "text": "Dinnae fash yersel.",
+   "means": "Don't worry yourself.",
+   "example": "You missed the bus? Dinnae fash yersel, I'll drive you.",
+   "regions": [
+    "scotland"
+   ]
+  },
+  {
+   "id": "whits-fur-ye",
+   "text": "Whit's fur ye'll no go by ye.",
+   "means": "What's meant for you won't pass you by.",
+   "example": "Didn't get the flat? Whit's fur ye'll no go by ye.",
+   "regions": [
+    "scotland"
+   ]
+  },
+  {
+   "id": "dreich",
+   "text": "It's awfy dreich the day.",
+   "means": "The weather's awfully dreary and wet today.",
+   "example": "Grey sky, drizzle, wind. Awfy dreich the day.",
+   "regions": [
+    "scotland"
+   ]
+  },
+  {
+   "id": "gie-it-laldy",
+   "text": "Gie it laldy!",
+   "means": "Give it everything you've got!",
+   "example": "Last chorus, everybody gie it laldy!",
+   "regions": [
+    "scotland"
+   ]
+  },
+  {
+   "id": "slainte-mhath",
+   "text": "Slàinte mhath!",
+   "means": "Good health! Cheers, in Scottish Gaelic.",
+   "example": "Raise your glasses. Slàinte mhath!",
+   "say": "SLAN-juh vah",
+   "regions": [
+    "scotland"
+   ]
+  },
+  {
+   "id": "glaikit",
+   "text": "Don't look so glaikit.",
+   "means": "Don't look so gormless and foolish.",
+   "example": "Stop standing there looking glaikit and help me.",
+   "regions": [
+    "scotland"
+   ]
+  },
+  {
+   "id": "peely-wally",
+   "text": "You're looking peely-wally.",
+   "means": "You look pale and poorly.",
+   "example": "You're looking peely-wally, have you eaten?",
+   "regions": [
+    "scotland"
+   ]
+  },
+  {
+   "id": "many-a-mickle",
+   "text": "Mony a mickle maks a muckle.",
+   "means": "Little bits add up to a lot.",
+   "origin": "The older form is “mony a pickle maks a mickle”: a pickle is a little, a mickle is a lot.",
+   "example": "Put your change in the jar. Mony a mickle maks a muckle.",
+   "regions": [
+    "scotland"
    ]
   },
   {
@@ -782,6 +3899,66 @@
     "south",
     "west",
     "texas"
+   ]
+  },
+  {
+   "id": "estar-en-las-nubes",
+   "text": "Estar en las nubes.",
+   "means": "To be daydreaming.",
+   "example": "Sorry, what did you say? Estaba en las nubes.",
+   "literal": "To be in the clouds.",
+   "regions": [
+    "spain"
+   ]
+  },
+  {
+   "id": "pan-comido",
+   "text": "Es pan comido.",
+   "means": "It's a piece of cake; really easy.",
+   "example": "The exam? Pan comido.",
+   "literal": "It's eaten bread.",
+   "regions": [
+    "spain"
+   ]
+  },
+  {
+   "id": "tirar-la-casa",
+   "text": "Tirar la casa por la ventana.",
+   "means": "To splash out; spend lavishly.",
+   "example": "For their anniversary they threw the house out the window.",
+   "literal": "To throw the house out the window.",
+   "regions": [
+    "spain"
+   ]
+  },
+  {
+   "id": "mas-vale-tarde",
+   "text": "Más vale tarde que nunca.",
+   "means": "Better late than never.",
+   "example": "You finally called! Más vale tarde que nunca.",
+   "literal": "Late is worth more than never.",
+   "regions": [
+    "spain"
+   ]
+  },
+  {
+   "id": "dar-calabazas",
+   "text": "Dar calabazas.",
+   "means": "To turn someone down romantically; also to fail someone in an exam.",
+   "example": "He asked her out and she gave him pumpkins.",
+   "literal": "To give pumpkins.",
+   "regions": [
+    "spain"
+   ]
+  },
+  {
+   "id": "no-hay-tu-tia",
+   "text": "No hay tu tía.",
+   "means": "There's no way around it; nothing to be done.",
+   "example": "The car won't start, no hay tu tía. We're walking.",
+   "literal": "There's no your aunt.",
+   "regions": [
+    "spain"
    ]
   },
   {
@@ -995,6 +4172,209 @@
    "example": "Where in Michigan? Right about here, by my thumb.",
    "regions": [
     "uppermidwest"
+   ]
+  },
+  {
+   "id": "lake-effect",
+   "text": "Lake-effect snow's coming.",
+   "means": "Cold wind across the Great Lakes is about to dump a lot of snow, fast.",
+   "where": "Buffalo, Rochester, Syracuse and the snow belts east of the lakes.",
+   "example": "Two feet by morning. Lake-effect snow's coming.",
+   "regions": [
+    "upstate"
+   ]
+  },
+  {
+   "id": "just-wings",
+   "text": "In Buffalo, they're just wings.",
+   "means": "Nobody in Buffalo calls them Buffalo wings.",
+   "origin": "The Anchor Bar in Buffalo is famous for serving them first in 1964.",
+   "example": "Medium wings, blue cheese, extra celery. Just wings.",
+   "regions": [
+    "upstate"
+   ]
+  },
+  {
+   "id": "beef-on-weck",
+   "text": "Get a beef on weck.",
+   "means": "Get a roast beef sandwich on a salty, caraway-topped kummelweck roll.",
+   "where": "Buffalo.",
+   "example": "Beef on weck with horseradish, please.",
+   "regions": [
+    "upstate"
+   ]
+  },
+  {
+   "id": "garbage-plate",
+   "text": "Let's get a garbage plate.",
+   "means": "Let's get Rochester's late-night pile of meat, mac salad, home fries and hot sauce.",
+   "where": "Rochester.",
+   "example": "Two a.m. after the show? Let's get a garbage plate.",
+   "regions": [
+    "upstate"
+   ]
+  },
+  {
+   "id": "the-city-upstate",
+   "text": "Not the city. Upstate.",
+   "means": "Upstaters correcting everyone who thinks all of New York is New York City.",
+   "example": "Yes, I'm from New York. Not the city. Upstate.",
+   "regions": [
+    "upstate"
+   ]
+  },
+  {
+   "id": "wait-five-minutes",
+   "text": "Don't like the weather? Wait five minutes.",
+   "means": "The weather here changes fast.",
+   "origin": "Nearly every state claims it. It's often pinned on Mark Twain, with no evidence that he said it.",
+   "example": "Sun, hail, then sun again. Don't like the weather? Wait five minutes.",
+   "regions": [
+    "us"
+   ]
+  },
+  {
+   "id": "early-bird",
+   "text": "The early bird gets the worm.",
+   "means": "Whoever starts first gets the best of it.",
+   "origin": "An English proverb, in John Ray's collection of 1670.",
+   "example": "Yard sale opens at seven. The early bird gets the worm.",
+   "regions": [
+    "us"
+   ]
+  },
+  {
+   "id": "close-no-cigar",
+   "text": "Close, but no cigar.",
+   "means": "Almost, but not quite.",
+   "origin": "Probably from fairground games that gave cigars as prizes.",
+   "example": "You guessed 40 and it was 42. Close, but no cigar.",
+   "regions": [
+    "us"
+   ]
+  },
+  {
+   "id": "knee-high-grasshopper",
+   "text": "Since I was knee-high to a grasshopper.",
+   "means": "Since I was very small.",
+   "origin": "American, from the 1800s.",
+   "example": "I've been fishing this creek since I was knee-high to a grasshopper.",
+   "regions": [
+    "us"
+   ]
+  },
+  {
+   "id": "hold-your-horses",
+   "text": "Hold your horses.",
+   "means": "Wait; be patient.",
+   "example": "Hold your horses, I'm still tying my shoes.",
+   "regions": [
+    "us"
+   ]
+  },
+  {
+   "id": "heavens-to-betsy",
+   "text": "Heavens to Betsy!",
+   "means": "Goodness gracious!",
+   "origin": "American since the 1800s. Nobody knows who Betsy was.",
+   "example": "Heavens to Betsy, look at all this snow!",
+   "regions": [
+    "us"
+   ]
+  },
+  {
+   "id": "wooden-nickels",
+   "text": "Don't take any wooden nickels.",
+   "means": "Take care; don't let anybody cheat you.",
+   "example": "Have fun at the fair, and don't take any wooden nickels.",
+   "regions": [
+    "us"
+   ]
+  },
+  {
+   "id": "aint-broke",
+   "text": "If it ain't broke, don't fix it.",
+   "means": "Leave well enough alone.",
+   "origin": "Bert Lance, a budget director for President Carter, made it popular in 1977.",
+   "example": "The old truck still runs. If it ain't broke, don't fix it.",
+   "regions": [
+    "us"
+   ]
+  },
+  {
+   "id": "not-my-circus",
+   "text": "Not my circus, not my monkeys.",
+   "means": "Not my problem, and not mine to fix.",
+   "origin": "A Polish proverb: “Nie mój cyrk, nie moje małpy.”",
+   "example": "The neighbors are arguing about the fence again. Not my circus, not my monkeys.",
+   "regions": [
+    "us"
+   ]
+  },
+  {
+   "id": "cows-come-home",
+   "text": "Till the cows come home.",
+   "means": "For a very long time.",
+   "example": "You can argue till the cows come home, I'm not changing my mind.",
+   "regions": [
+    "us"
+   ]
+  },
+  {
+   "id": "tidy",
+   "text": "Tidy!",
+   "means": "Great; lovely; just right.",
+   "example": "Chips and a pint? Tidy.",
+   "regions": [
+    "wales"
+   ]
+  },
+  {
+   "id": "now-in-a-minute",
+   "text": "I'll do it now in a minute.",
+   "means": "I'll do it soon. Eventually.",
+   "example": "I'll put the kettle on now in a minute.",
+   "regions": [
+    "wales"
+   ]
+  },
+  {
+   "id": "cwtch",
+   "text": "Give us a cwtch.",
+   "means": "Give me a cuddle.",
+   "example": "Come here and give your nan a cwtch.",
+   "say": "cutch",
+   "regions": [
+    "wales"
+   ]
+  },
+  {
+   "id": "iechyd-da",
+   "text": "Iechyd da!",
+   "means": "Good health! Cheers, in Welsh.",
+   "example": "Glasses up. Iechyd da!",
+   "say": "YEH-chid dah, with the ch of “loch”",
+   "regions": [
+    "wales"
+   ]
+  },
+  {
+   "id": "lush",
+   "text": "That's lush.",
+   "means": "That's lovely.",
+   "example": "The view from the top is lush.",
+   "regions": [
+    "wales"
+   ]
+  },
+  {
+   "id": "diolch",
+   "text": "Diolch.",
+   "means": "Thank you, in Welsh.",
+   "example": "Diolch, see you next week.",
+   "say": "DEE-olch",
+   "regions": [
+    "wales"
    ]
   },
   {

@@ -1,0 +1,51 @@
+{
+  "id": "japan",
+  "name": "Japan",
+  "country": "JP",
+  "lang": "ja-JP",
+  "blurb": "Kotowaza, Japanese proverbs, many of them older than the cities they're said in.",
+  "sayings": [
+    {
+      "id": "saru-mo-ki-kara",
+      "text": "猿も木から落ちる (Saru mo ki kara ochiru)",
+      "means": "Even experts make mistakes.",
+      "literal": "Even monkeys fall from trees.",
+      "example": "The chef burned the rice? Saru mo ki kara ochiru."
+    },
+    {
+      "id": "nanakorobi-yaoki",
+      "text": "七転び八起き (Nanakorobi yaoki)",
+      "means": "Keep getting back up.",
+      "literal": "Fall down seven times, get up eight.",
+      "example": "Another rejection letter. Nanakorobi yaoki."
+    },
+    {
+      "id": "hana-yori-dango",
+      "text": "花より団子 (Hana yori dango)",
+      "means": "Substance over style; practical things over pretty ones.",
+      "literal": "Dumplings rather than flowers.",
+      "example": "At the cherry blossom party he only looked at the food. Hana yori dango."
+    },
+    {
+      "id": "i-no-naka-no-kawazu",
+      "text": "井の中の蛙 (I no naka no kawazu)",
+      "means": "Someone who thinks their small world is the whole world.",
+      "literal": "A frog in a well (doesn't know the great ocean).",
+      "example": "Travel a bit. Don't be i no naka no kawazu."
+    },
+    {
+      "id": "ishi-no-ue-ni-mo",
+      "text": "石の上にも三年 (Ishi no ue ni mo sannen)",
+      "means": "Patience and persistence pay off.",
+      "literal": "Three years even on a stone (and it gets warm).",
+      "example": "The first year of any job is hard. Ishi no ue ni mo sannen."
+    },
+    {
+      "id": "deru-kui",
+      "text": "出る杭は打たれる (Deru kui wa utareru)",
+      "means": "Whoever stands out gets knocked down.",
+      "literal": "The stake that sticks up gets hammered down.",
+      "example": "He spoke up in the meeting and got scolded. Deru kui wa utareru."
+    }
+  ]
+}

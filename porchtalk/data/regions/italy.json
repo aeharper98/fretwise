@@ -1,0 +1,52 @@
+{
+  "id": "italy",
+  "name": "Italy",
+  "country": "IT",
+  "lang": "it-IT",
+  "blurb": "Italian sayings, many of them from the kitchen and the countryside.",
+  "sayings": [
+    {
+      "id": "in-bocca-al-lupo",
+      "text": "In bocca al lupo!",
+      "means": "Good luck! The reply is “Crepi!” (May it die).",
+      "literal": "Into the wolf's mouth!",
+      "example": "Exam today? In bocca al lupo! Crepi!"
+    },
+    {
+      "id": "chi-dorme",
+      "text": "Chi dorme non piglia pesci.",
+      "means": "You have to be awake to the chance; the early bird gets the worm.",
+      "literal": "Who sleeps catches no fish.",
+      "example": "Up at five for the market. Chi dorme non piglia pesci."
+    },
+    {
+      "id": "ciambelle",
+      "text": "Non tutte le ciambelle riescono col buco.",
+      "means": "Things don't always turn out as planned.",
+      "literal": "Not every doughnut comes out with a hole.",
+      "example": "The cake fell. Non tutte le ciambelle riescono col buco."
+    },
+    {
+      "id": "essere-al-verde",
+      "text": "Sono al verde.",
+      "means": "I'm broke.",
+      "literal": "I'm at the green.",
+      "origin": "The usual story: the candles that timed auctions were painted green near the bottom, so when the flame reached the green, time (and money) was nearly gone.",
+      "example": "End of the month. Sono al verde."
+    },
+    {
+      "id": "piove-sul-bagnato",
+      "text": "Piove sul bagnato.",
+      "means": "Bad luck piles up; or, the rich get richer.",
+      "literal": "It rains on what's already wet.",
+      "example": "Flat tyre, then a parking ticket. Piove sul bagnato."
+    },
+    {
+      "id": "mani-in-pasta",
+      "text": "Ha le mani in pasta.",
+      "means": "He's involved; he has a hand in it.",
+      "literal": "He has his hands in the dough.",
+      "example": "Ask him, he has his hands in the dough on that project."
+    }
+  ]
+}

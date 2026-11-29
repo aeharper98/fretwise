@@ -1,0 +1,43 @@
+{
+  "id": "upstate",
+  "name": "Upstate New York",
+  "country": "US",
+  "lang": "en-US",
+  "blurb": "Everything in New York that isn't the city: Great Lakes snow, small towns and food you can only get there.",
+  "sayings": [
+    {
+      "id": "lake-effect",
+      "text": "Lake-effect snow's coming.",
+      "means": "Cold wind across the Great Lakes is about to dump a lot of snow, fast.",
+      "where": "Buffalo, Rochester, Syracuse and the snow belts east of the lakes.",
+      "example": "Two feet by morning. Lake-effect snow's coming."
+    },
+    {
+      "id": "just-wings",
+      "text": "In Buffalo, they're just wings.",
+      "means": "Nobody in Buffalo calls them Buffalo wings.",
+      "origin": "The Anchor Bar in Buffalo is famous for serving them first in 1964.",
+      "example": "Medium wings, blue cheese, extra celery. Just wings."
+    },
+    {
+      "id": "beef-on-weck",
+      "text": "Get a beef on weck.",
+      "means": "Get a roast beef sandwich on a salty, caraway-topped kummelweck roll.",
+      "where": "Buffalo.",
+      "example": "Beef on weck with horseradish, please."
+    },
+    {
+      "id": "garbage-plate",
+      "text": "Let's get a garbage plate.",
+      "means": "Let's get Rochester's late-night pile of meat, mac salad, home fries and hot sauce.",
+      "where": "Rochester.",
+      "example": "Two a.m. after the show? Let's get a garbage plate."
+    },
+    {
+      "id": "the-city-upstate",
+      "text": "Not the city. Upstate.",
+      "means": "Upstaters correcting everyone who thinks all of New York is New York City.",
+      "example": "Yes, I'm from New York. Not the city. Upstate."
+    }
+  ]
+}

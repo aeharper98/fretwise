@@ -1,0 +1,51 @@
+{
+  "id": "spain",
+  "name": "Spain",
+  "country": "ES",
+  "lang": "es-ES",
+  "blurb": "Castilian Spanish expressions, many of them about food, which tells you what matters.",
+  "sayings": [
+    {
+      "id": "estar-en-las-nubes",
+      "text": "Estar en las nubes.",
+      "means": "To be daydreaming.",
+      "literal": "To be in the clouds.",
+      "example": "Sorry, what did you say? Estaba en las nubes."
+    },
+    {
+      "id": "pan-comido",
+      "text": "Es pan comido.",
+      "means": "It's a piece of cake; really easy.",
+      "literal": "It's eaten bread.",
+      "example": "The exam? Pan comido."
+    },
+    {
+      "id": "tirar-la-casa",
+      "text": "Tirar la casa por la ventana.",
+      "means": "To splash out; spend lavishly.",
+      "literal": "To throw the house out the window.",
+      "example": "For their anniversary they threw the house out the window."
+    },
+    {
+      "id": "mas-vale-tarde",
+      "text": "Más vale tarde que nunca.",
+      "means": "Better late than never.",
+      "literal": "Late is worth more than never.",
+      "example": "You finally called! Más vale tarde que nunca."
+    },
+    {
+      "id": "dar-calabazas",
+      "text": "Dar calabazas.",
+      "means": "To turn someone down romantically; also to fail someone in an exam.",
+      "literal": "To give pumpkins.",
+      "example": "He asked her out and she gave him pumpkins."
+    },
+    {
+      "id": "no-hay-tu-tia",
+      "text": "No hay tu tía.",
+      "means": "There's no way around it; nothing to be done.",
+      "literal": "There's no your aunt.",
+      "example": "The car won't start, no hay tu tía. We're walking."
+    }
+  ]
+}
