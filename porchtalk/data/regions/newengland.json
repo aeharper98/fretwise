@@ -39,13 +39,6 @@
       "example": "Don't take the back road, it's mud season."
     },
     {
-      "id": "the-packie",
-      "text": "Swing by the packie.",
-      "means": "Stop at the liquor store, the package store.",
-      "where": "Massachusetts and Connecticut.",
-      "example": "Swing by the packie on your way over."
-    },
-    {
       "id": "frappe",
       "text": "A coffee frappe, please.",
       "means": "A coffee milkshake with ice cream. In Rhode Island ask for a “cabinet.”",
@@ -58,7 +51,9 @@
       "means": "Chocolate sprinkles on top.",
       "where": "Boston, and Philadelphia too.",
       "example": "Vanilla cone with chocolate jimmies, please.",
-      "also": ["philly"]
+      "also": [
+        "philly"
+      ]
     },
     {
       "id": "pahk-the-cah",
@@ -104,6 +99,133 @@
       "means": "Content and carefree.",
       "origin": "Clams are dug at low tide. At high tide they're safe under the water.",
       "example": "Give him a boat and a free afternoon and he's happy as a clam at high tide."
+    },
+    {
+      "id": "finest-kind",
+      "text": "Finest kind.",
+      "means": "First-rate; the very best. Sometimes said with a wink about something that isn't.",
+      "where": "Maine, especially along the coast.",
+      "example": "How's the haddock today? Finest kind."
+    },
+    {
+      "id": "rising-tide-lifts-all-boats",
+      "text": "A rising tide lifts all boats.",
+      "means": "When times get better, everybody does better.",
+      "origin": "It was a slogan of the New England Council, a regional business group, by the 1950s. John F. Kennedy borrowed it for his speeches.",
+      "example": "New plant means work for the whole town. A rising tide lifts all boats."
+    },
+    {
+      "id": "good-fences",
+      "text": "Good fences make good neighbors.",
+      "means": "Clear boundaries keep the peace.",
+      "origin": "An old proverb, in print by the 1830s. Robert Frost made it famous in “Mending Wall” (1914), a poem about two farmers fixing the stone wall between them.",
+      "example": "Help me rebuild the stone wall Saturday. Good fences make good neighbors."
+    },
+    {
+      "id": "hub-of-the-universe",
+      "text": "Welcome to the Hub.",
+      "means": "Welcome to Boston, the Hub, short for the Hub of the Universe.",
+      "origin": "In 1858 Oliver Wendell Holmes joked that the Boston State House was “the hub of the solar system.” Bostonians took it as a compliment and stretched it to the whole universe.",
+      "example": "Flying into Logan? Welcome to the Hub."
+    }
+  ],
+  "words": [
+    {
+      "id": "w-grinder",
+      "word": "grinder",
+      "means": "A sub sandwich on a long roll, hot or cold.",
+      "example": "Meatball grinder, extra cheese, to go.",
+      "where": "Rhode Island, Connecticut and much of Massachusetts. In Maine, ask for an Italian."
+    },
+    {
+      "id": "w-tonic",
+      "word": "tonic",
+      "means": "Soda pop, in old-time Boston talk. You'll hear it mostly from the grandparents.",
+      "example": "Want a tonic with your sandwich?",
+      "where": "Boston and eastern Massachusetts."
+    },
+    {
+      "id": "w-spa",
+      "word": "spa",
+      "means": "A corner convenience store, the kind that once had a soda fountain.",
+      "example": "Run down to the spa and get a gallon of milk.",
+      "where": "Boston and the towns around it."
+    },
+    {
+      "id": "w-carriage",
+      "word": "carriage",
+      "means": "A shopping cart.",
+      "example": "Grab a carriage, we've got a long list.",
+      "where": "Around Boston and southern New England."
+    },
+    {
+      "id": "w-bang-a-uey",
+      "word": "bang a uey",
+      "means": "Make a U-turn, usually a quick one.",
+      "say": "bang a YOO-ee",
+      "example": "Missed the exit. Bang a uey at the lights.",
+      "where": "Massachusetts and Rhode Island."
+    },
+    {
+      "id": "w-dooryard",
+      "word": "dooryard",
+      "means": "The yard by the door you actually use, where the truck, the woodpile and the sleds end up.",
+      "example": "Pull right up in the dooryard.",
+      "where": "Maine."
+    },
+    {
+      "id": "w-down-east",
+      "word": "Down East",
+      "means": "The coast of Maine, especially the far stretch toward Canada.",
+      "example": "Her family's been lobstering Down East for five generations.",
+      "origin": "A sailing term. Ships out of Boston sailed downwind to go east to Maine, so Maine was “down east.” That's why Mainers still go “up to Boston.”"
+    },
+    {
+      "id": "w-notch",
+      "word": "notch",
+      "means": "A narrow pass between mountains. Down South it would be a gap.",
+      "example": "The drive through the notch is gorgeous in October.",
+      "where": "New Hampshire, Vermont and the Adirondacks.",
+      "also": [
+        "upstate"
+      ]
+    },
+    {
+      "id": "w-quahog",
+      "word": "quahog",
+      "means": "A big hard-shell clam, chopped up for chowder or baked as a stuffie.",
+      "say": "KO-hog",
+      "example": "We dug a bucket of quahogs at low tide.",
+      "where": "Rhode Island above all.",
+      "origin": "From the Narragansett word “poquauhock.”"
+    },
+    {
+      "id": "w-coffee-milk",
+      "word": "coffee milk",
+      "means": "Milk stirred with sweet coffee syrup, like chocolate milk but coffee.",
+      "example": "A grinder and a coffee milk, please.",
+      "where": "Rhode Island.",
+      "origin": "Rhode Island made it the official state drink in 1993."
+    },
+    {
+      "id": "w-creemee",
+      "word": "creemee",
+      "means": "Soft-serve ice cream. Get it maple.",
+      "example": "First warm day, there's a line at every creemee stand.",
+      "where": "Vermont."
+    },
+    {
+      "id": "w-leaf-peeper",
+      "word": "leaf peeper",
+      "means": "A visitor who comes to see the fall colors, usually driving slowly.",
+      "example": "Back roads are full of leaf peepers this weekend.",
+      "origin": "Vermont newspapers were printing it by the mid-1960s."
+    },
+    {
+      "id": "w-yankee-swap",
+      "word": "Yankee swap",
+      "means": "A gift exchange where you can steal someone's present instead of opening a new one. Elsewhere it's a white elephant.",
+      "example": "Bring a ten-dollar gift for the Yankee swap."
     }
   ]
 }

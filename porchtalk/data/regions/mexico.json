@@ -60,6 +60,160 @@
       "means": "Keep smiling through hard times.",
       "literal": "To bad weather, a good face.",
       "example": "Rain on the wedding day? Al mal tiempo, buena cara."
+    },
+    {
+      "id": "el-que-es-perico",
+      "text": "El que es perico, dondequiera es verde.",
+      "means": "Real talent shows wherever you go.",
+      "literal": "Whoever is a parrot is green anywhere.",
+      "example": "She moved cities and was promoted within a year. El que es perico, dondequiera es verde."
+    },
+    {
+      "id": "cada-chango",
+      "text": "Cada chango a su mecate.",
+      "means": "Everyone to their own business; also, time for everyone to head home.",
+      "literal": "Each monkey to its own rope.",
+      "example": "Party's over, everyone. Cada chango a su mecate."
+    },
+    {
+      "id": "mole-de-olla",
+      "text": "¡A darle, que es mole de olla!",
+      "means": "Let's get to work! No more waiting around.",
+      "literal": "Let's go at it, it's mole de olla (a slow-cooked stew)!",
+      "example": "Paint's here and the brushes are out. ¡A darle, que es mole de olla!"
+    },
+    {
+      "id": "vela-en-este-entierro",
+      "text": "¿Quién te dio vela en este entierro?",
+      "means": "Who asked you? Mind your own business.",
+      "literal": "Who gave you a candle at this funeral?",
+      "example": "We were planning our trip, not yours. ¿Quién te dio vela en este entierro?",
+      "also": [
+        "spain"
+      ]
+    },
+    {
+      "id": "cayo-el-veinte",
+      "text": "Ya me cayó el veinte.",
+      "means": "Now I get it. The penny's finally dropped.",
+      "literal": "Now the twenty has dropped.",
+      "example": "Oh, it's a surprise party! Ya me cayó el veinte."
+    },
+    {
+      "id": "barriga-llena",
+      "text": "Barriga llena, corazón contento.",
+      "means": "A full belly makes a happy heart.",
+      "literal": "Full belly, happy heart.",
+      "example": "Second helping of pozole? Barriga llena, corazón contento."
+    }
+  ],
+  "words": [
+    {
+      "id": "w-chido",
+      "word": "chido",
+      "means": "Cool; great. “¡Qué chido!” means “How cool!”",
+      "say": "CHEE-doh",
+      "example": "Front-row seats? ¡Qué chido!"
+    },
+    {
+      "id": "w-que-padre",
+      "word": "¡Qué padre!",
+      "means": "How cool! How great!",
+      "say": "keh PAH-dreh",
+      "literal": "How father!",
+      "example": "You're coming to the party? ¡Qué padre!"
+    },
+    {
+      "id": "w-neta",
+      "word": "neta",
+      "means": "The truth. “¿Neta?” means “Really? Seriously?”",
+      "say": "NEH-tah",
+      "example": "¿Neta? You've never tried tamales?"
+    },
+    {
+      "id": "w-chamba",
+      "word": "chamba",
+      "means": "Work; a job.",
+      "say": "CHAHM-bah",
+      "example": "Can't go out tonight, tengo mucha chamba."
+    },
+    {
+      "id": "w-lana",
+      "word": "lana",
+      "means": "Money; cash.",
+      "say": "LAH-nah",
+      "literal": "Wool.",
+      "example": "I'd love to come, but no tengo lana this week."
+    },
+    {
+      "id": "w-cuate",
+      "word": "cuate",
+      "means": "Buddy; pal; a close friend.",
+      "say": "KWAH-teh",
+      "origin": "From Nahuatl, the Aztec language, where it meant “twin.” In Mexico “cuates” can still mean twins.",
+      "example": "This is Beto, mi cuate from school."
+    },
+    {
+      "id": "w-mande",
+      "word": "¿Mande?",
+      "means": "Pardon? Yes? The polite answer when someone calls your name or you didn't catch what they said.",
+      "say": "MAHN-deh",
+      "literal": "(What do you) command?",
+      "example": "When Mom calls your name, you answer “¿Mande?”, not “What?”"
+    },
+    {
+      "id": "w-orale",
+      "word": "¡Órale!",
+      "means": "Come on! Wow! OK, deal! The tone tells you which.",
+      "say": "OH-rah-leh",
+      "example": "¡Órale! Let's go before the traffic gets bad."
+    },
+    {
+      "id": "w-hijole",
+      "word": "¡Híjole!",
+      "means": "Oh boy! Yikes! For when something goes wrong or takes you by surprise.",
+      "say": "EE-hoh-leh",
+      "example": "¡Híjole! I left my wallet at home."
+    },
+    {
+      "id": "w-que-oso",
+      "word": "¡Qué oso!",
+      "means": "How embarrassing!",
+      "say": "keh OH-soh",
+      "literal": "What a bear!",
+      "example": "I waved back at someone who was waving at somebody else. ¡Qué oso!"
+    },
+    {
+      "id": "w-aventon",
+      "word": "aventón",
+      "means": "A ride; a lift. “¿Me das un aventón?” means “Can you give me a ride?”",
+      "say": "ah-ven-TOHN",
+      "literal": "A big shove.",
+      "example": "My car's in the shop. ¿Me das un aventón?"
+    },
+    {
+      "id": "w-popote",
+      "word": "popote",
+      "means": "A drinking straw. Most Spanish speakers call it something else; in Mexico it's a popote.",
+      "say": "poh-POH-teh",
+      "origin": "From Nahuatl, the Aztec language.",
+      "example": "Can I get a popote for my agua fresca?"
+    },
+    {
+      "id": "w-tianguis",
+      "word": "tianguis",
+      "means": "An open-air street market that sets up on the same day each week.",
+      "say": "tee-AHN-gees",
+      "origin": "From Nahuatl, the Aztec language, where it meant “market.”",
+      "example": "Sunday mornings we buy our fruit at the tianguis."
+    },
+    {
+      "id": "w-ni-modo",
+      "word": "ni modo",
+      "means": "Oh well. Nothing to be done about it.",
+      "say": "nee MOH-doh",
+      "literal": "Not even a way.",
+      "example": "Rain on picnic day? Ni modo, we'll eat inside."
     }
   ]
 }

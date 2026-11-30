@@ -78,6 +78,132 @@
       "text": "It's in the press.",
       "means": "It's in the cupboard.",
       "example": "The biscuits are in the press beside the cooker."
+    },
+    {
+      "id": "grand-stretch",
+      "text": "There's a grand stretch in the evenings.",
+      "means": "The days are getting longer. Said with real joy every spring.",
+      "example": "Still bright at six! There's a grand stretch in the evenings."
+    },
+    {
+      "id": "only-after-getting-in",
+      "text": "I'm only after getting in.",
+      "means": "I've just this minute got home. In Irish English, “after” means you've just done it.",
+      "example": "Can I ring you back? I'm only after getting in."
+    },
+    {
+      "id": "mind-yourself",
+      "text": "Mind yourself.",
+      "means": "Take care of yourself. A warm goodbye.",
+      "example": "Safe home now, and mind yourself."
+    },
+    {
+      "id": "ar-scath-a-cheile",
+      "text": "Ar scáth a chéile a mhaireann na daoine.",
+      "means": "People live in each other's shelter: we all need one another. An Irish-language proverb.",
+      "literal": "It is in each other's shadow that people live.",
+      "example": "Sure we'll all pitch in. Ar scáth a chéile a mhaireann na daoine."
+    },
+    {
+      "id": "day-thats-in-it",
+      "text": "With the day that's in it.",
+      "means": "Seeing what kind of day it is: the weather, or the occasion.",
+      "example": "We'll eat outside, with the day that's in it."
+    }
+  ],
+  "words": [
+    {
+      "id": "w-yoke",
+      "word": "yoke",
+      "means": "A thing; any thing at all, when the right word won't come.",
+      "example": "Pass me that yoke for opening the tins."
+    },
+    {
+      "id": "w-the-jacks",
+      "word": "the jacks",
+      "means": "The toilet.",
+      "example": "Back in a minute, I'm off to the jacks."
+    },
+    {
+      "id": "w-runners",
+      "word": "runners",
+      "means": "Sneakers; trainers.",
+      "example": "Wear your runners, we're walking the whole way."
+    },
+    {
+      "id": "w-deadly",
+      "word": "deadly",
+      "means": "Brilliant; excellent.",
+      "example": "The gig last night was deadly.",
+      "where": "Dublin especially."
+    },
+    {
+      "id": "w-bold",
+      "word": "bold",
+      "means": "Naughty, of a child.",
+      "example": "Don't be bold or there'll be no ice cream."
+    },
+    {
+      "id": "w-fierce",
+      "word": "fierce",
+      "means": "Very; really.",
+      "example": "It's fierce cold out there this morning."
+    },
+    {
+      "id": "w-plamas",
+      "word": "plámás",
+      "means": "Flattery; sweet talk, usually to get something.",
+      "say": "PLAW-mawss",
+      "example": "Don't be giving me plámás. What are you after?"
+    },
+    {
+      "id": "w-meitheal",
+      "word": "meitheal",
+      "means": "Neighbours gathering to help with a big job, like saving the hay, and being helped in turn.",
+      "say": "MEH-hal",
+      "example": "Half the parish came to help. A proper meitheal."
+    },
+    {
+      "id": "w-gra",
+      "word": "grá",
+      "means": "Love; a fondness. Having “a grá for” something means you're fond of it.",
+      "say": "graw",
+      "example": "She always had a grá for the sea."
+    },
+    {
+      "id": "w-bockety",
+      "word": "bockety",
+      "means": "Wobbly; rickety.",
+      "example": "Don't sit on that bockety old chair.",
+      "origin": "From the Irish bacach, lame."
+    },
+    {
+      "id": "w-cop-on",
+      "word": "cop on",
+      "means": "Common sense. Telling someone to cop on means wise up.",
+      "example": "Ah, have a bit of cop on."
+    },
+    {
+      "id": "w-fair-play",
+      "word": "fair play",
+      "means": "Well done! Good for you!",
+      "example": "You ran the whole marathon? Fair play to you.",
+      "also": [
+        "wales"
+      ]
+    },
+    {
+      "id": "w-dote",
+      "word": "dote",
+      "means": "A sweetheart; someone, often a small child, who's just adorable.",
+      "example": "Look at the baby in her little hat. She's a dote."
+    },
+    {
+      "id": "w-garda",
+      "word": "garda",
+      "means": "A police officer. The force is An Garda Síochána, the Guardians of the Peace, and most people just say “the guards.”",
+      "say": "GAR-da",
+      "example": "Ask the garda on the corner, he'll know the way."
     }
   ]
 }

@@ -56,16 +56,25 @@ def call(method, path, body=None, api=None):
     req = urllib.request.Request((api or API) + path, method=method,
                                  data=json.dumps(body).encode() if body is not None else None,
                                  headers={'Authorization': 'Bearer ' + TOKEN, 'Content-Type': 'application/json'})
-    try:
-        with urllib.request.urlopen(req, timeout=60) as r:
-            raw = r.read()
-            return r.status, json.loads(raw) if raw else {}
-    except urllib.error.HTTPError as e:
-        raw = e.read()
+    for attempt in range(4):   # App Store Connect is sometimes slow to answer; try again rather than fail
         try:
-            return e.code, json.loads(raw)
-        except ValueError:
-            return e.code, {'raw': raw.decode(errors='replace')}
+            with urllib.request.urlopen(req, timeout=180) as r:
+                raw = r.read()
+                return r.status, json.loads(raw) if raw else {}
+        except urllib.error.HTTPError as e:
+            raw = e.read()
+            if e.code in (500, 502, 503, 504) and attempt < 3:
+                time.sleep(10 * (attempt + 1))
+                continue
+            try:
+                return e.code, json.loads(raw)
+            except ValueError:
+                return e.code, {'raw': raw.decode(errors='replace')}
+        except (TimeoutError, urllib.error.URLError) as e:
+            if attempt == 3:
+                return 599, {'errors': [{'title': 'No answer from App Store Connect', 'detail': str(e)}]}
+            print(f'(App Store Connect is slow: {e}; trying again)', flush=True)
+            time.sleep(10 * (attempt + 1))
 
 
 def errors(r):

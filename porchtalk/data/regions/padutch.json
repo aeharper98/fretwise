@@ -48,6 +48,126 @@
       "text": "We grow too soon old and too late smart.",
       "means": "By the time we've learned our lessons, we're old.",
       "example": "If I'd only known that at twenty. We grow too soon old and too late smart."
+    },
+    {
+      "id": "it-wonders-me",
+      "text": "It wonders me.",
+      "means": "I wonder.",
+      "example": "It wonders me where he got that hat."
+    },
+    {
+      "id": "come-here-once",
+      "text": "Come here once.",
+      "means": "Come here a minute. The “once” just makes it friendlier.",
+      "example": "Come here once and look at this."
+    },
+    {
+      "id": "make-the-door-shut",
+      "text": "Make the door shut.",
+      "means": "Shut the door. It's the German way of saying it, put into English word for word.",
+      "example": "Make the door shut, you're letting the flies in."
+    },
+    {
+      "id": "hurrieder-behinder",
+      "text": "The hurrieder I go, the behinder I get.",
+      "means": "The more I rush, the further behind I fall.",
+      "example": "Three errands and I'm late for all of them. The hurrieder I go, the behinder I get."
+    },
+    {
+      "id": "eat-yourself-full",
+      "text": "Eat yourself full.",
+      "means": "Eat all you want; there's plenty.",
+      "example": "There's more in the kitchen, so eat yourself full."
+    },
+    {
+      "id": "pork-and-sauerkraut",
+      "text": "Pork and sauerkraut on New Year's, for luck.",
+      "means": "Start the year with pork and sauerkraut. The old saying goes that a pig roots forward, while a chicken scratches backward.",
+      "where": "Pennsylvania Dutch Country and much of Pennsylvania.",
+      "example": "Don't make plans for dinner on the first. Pork and sauerkraut, for luck."
+    }
+  ],
+  "words": [
+    {
+      "id": "w-shoofly-pie",
+      "word": "shoofly pie",
+      "means": "A sticky molasses pie with a crumb topping. Wet-bottom or dry-bottom, and folks take sides.",
+      "example": "A slice of shoofly pie with my coffee, please."
+    },
+    {
+      "id": "w-whoopie-pie",
+      "word": "whoopie pie",
+      "means": "Two soft, round chocolate cakes with a sweet white filling in between.",
+      "example": "Grab a whoopie pie for the road.",
+      "origin": "Pennsylvania Dutch Country and Maine both say it's theirs. Maine made it the official state treat in 2011.",
+      "also": [
+        "newengland"
+      ]
+    },
+    {
+      "id": "w-scrapple",
+      "word": "scrapple",
+      "means": "Pork scraps and cornmeal cooked into a loaf, then sliced and fried crisp.",
+      "example": "Scrapple, two eggs and toast.",
+      "where": "Breakfast tables across Pennsylvania, Delaware and Maryland.",
+      "origin": "A Pennsylvania Dutch dish, called “Panhaas” in Deitsch.",
+      "also": [
+        "philly",
+        "maryland"
+      ]
+    },
+    {
+      "id": "w-fastnacht",
+      "word": "fastnacht",
+      "means": "A potato doughnut eaten on Fastnacht Day, the Tuesday before Lent.",
+      "say": "FOSS-nockt",
+      "example": "Get to the bakery early on Fastnacht Day.",
+      "origin": "German for the night before the fast."
+    },
+    {
+      "id": "w-smearcase",
+      "word": "smearcase",
+      "means": "Cottage cheese or a soft cheese spread, often eaten with apple butter.",
+      "example": "Smearcase and apple butter on fresh bread.",
+      "origin": "From Pennsylvania German “Schmierkees,” spreading cheese."
+    },
+    {
+      "id": "w-pot-pie",
+      "word": "pot pie",
+      "means": "No crust here: a stew of chicken or ham with big squares of homemade noodle and potatoes.",
+      "example": "Chicken pot pie Thursday, the real kind with noodles."
+    },
+    {
+      "id": "w-schnitz",
+      "word": "schnitz",
+      "means": "Dried apple slices. Cook them with ham and dumplings and you've got schnitz un knepp.",
+      "example": "Grandma's soaking the schnitz for supper."
+    },
+    {
+      "id": "w-hex-sign",
+      "word": "hex sign",
+      "means": "A bright round star or flower design painted on a barn. People still argue over whether they were ever meant to ward off hexes.",
+      "example": "Count the hex signs on the drive to Kutztown.",
+      "where": "Berks County and the farms around it."
+    },
+    {
+      "id": "w-mud-sale",
+      "word": "mud sale",
+      "means": "A spring auction that raises money for the volunteer fire company, held in fields gone soft with the thaw.",
+      "example": "Bought a quilt and a wagon wheel at the mud sale.",
+      "where": "Lancaster County."
+    },
+    {
+      "id": "w-deitsch",
+      "word": "Deitsch",
+      "means": "Pennsylvania Dutch, the language. The “Dutch” comes from Deitsch, meaning German, not from Holland.",
+      "example": "Grandpa still talks Deitsch with the neighbors."
+    },
+    {
+      "id": "w-chow-chow",
+      "word": "chow-chow",
+      "means": "A sweet-and-sour relish of pickled beans, corn, cauliflower and peppers.",
+      "example": "Pass the chow-chow, please."
     }
   ]
 }

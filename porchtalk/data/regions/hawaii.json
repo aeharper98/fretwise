@@ -81,6 +81,138 @@
       "text": "No forget your slippahs.",
       "means": "Don't forget your flip-flops.",
       "example": "Leave your slippahs by the door."
+    },
+    {
+      "id": "lucky-we-live-hawaii",
+      "text": "Lucky we live Hawaiʻi.",
+      "means": "We're lucky to live here. Said over a perfect sunset, a good wave or a beach day in December.",
+      "example": "Seventy-eight degrees on Christmas. Lucky we live Hawaiʻi."
+    },
+    {
+      "id": "e-komo-mai",
+      "text": "E komo mai!",
+      "means": "Welcome! Come in.",
+      "say": "eh KOH-moh MAI",
+      "example": "E komo mai! Take off your slippahs and come eat."
+    },
+    {
+      "id": "a-hui-hou",
+      "text": "A hui hou!",
+      "means": "Until we meet again. A warm goodbye.",
+      "say": "ah HOO-ee HOH",
+      "example": "Mahalo for coming. A hui hou!"
+    },
+    {
+      "id": "you-like-go-beach",
+      "text": "You like go beach?",
+      "means": "Do you want to go to the beach? In Pidgin, “like” means want to.",
+      "example": "So hot today. You like go beach after work?"
+    },
+    {
+      "id": "where-you-wen-grad",
+      "text": "Where you wen grad?",
+      "means": "Where did you go to high school? Locals ask it first, because the answer says where you grew up.",
+      "example": "You from Hilo? Where you wen grad?"
+    },
+    {
+      "id": "aloha-friday",
+      "text": "It's Aloha Friday!",
+      "means": "It's Friday: aloha shirts at work, and the weekend's almost here.",
+      "example": "It's Aloha Friday, so wear your good aloha shirt."
+    }
+  ],
+  "words": [
+    {
+      "id": "w-kuleana",
+      "word": "kuleana",
+      "means": "Your responsibility, and your privilege. “Not my kuleana” means it's not my business.",
+      "say": "koo-leh-AH-nah",
+      "example": "Taking care of this beach is everybody's kuleana."
+    },
+    {
+      "id": "w-keiki",
+      "word": "keiki",
+      "means": "A child, or children.",
+      "say": "KAY-kee",
+      "example": "Keiki eat free on Sundays."
+    },
+    {
+      "id": "w-kupuna",
+      "word": "kūpuna",
+      "means": "Elders and grandparents, honored for what they know.",
+      "say": "koo-POO-nah",
+      "example": "Listen to the kūpuna, they remember how it used to be."
+    },
+    {
+      "id": "w-pupu",
+      "word": "pūpū",
+      "means": "Appetizers and snacks, the finger food at any party.",
+      "say": "POO-poo",
+      "example": "Bring some pūpū to the party, maybe a little poke."
+    },
+    {
+      "id": "w-wikiwiki",
+      "word": "wikiwiki",
+      "means": "Quick! Hurry up!",
+      "origin": "Ward Cunningham named the first wiki website, in 1995, after the Wiki Wiki Shuttle buses at Honolulu's airport.",
+      "example": "Wikiwiki, the bus is coming!"
+    },
+    {
+      "id": "w-kokua",
+      "word": "kōkua",
+      "means": "Help and cooperation. A sign saying “Mahalo for your kōkua” means thanks for helping out.",
+      "say": "koh-KOO-ah",
+      "example": "Need kōkua moving the couch? I'll come by."
+    },
+    {
+      "id": "w-pono",
+      "word": "pono",
+      "means": "Right, fair and in balance; doing things the proper way.",
+      "example": "Make sure the deal is pono for everybody."
+    },
+    {
+      "id": "w-kamaaina",
+      "word": "kamaʻāina",
+      "means": "A longtime resident, literally “child of the land.” Many businesses give kamaʻāina discounts to locals.",
+      "say": "kah-mah-AI-nah",
+      "example": "Do you have a kamaʻāina rate?"
+    },
+    {
+      "id": "w-shaka",
+      "word": "shaka",
+      "means": "The hang-loose sign: thumb and pinky out, middle fingers curled. It means hello, thanks, all good.",
+      "origin": "Nobody knows for sure. A popular story credits Hamana Kalili of Lāʻie, who lost fingers in a sugar mill, but it's unproven.",
+      "example": "He let me merge, so I threw him a shaka."
+    },
+    {
+      "id": "w-stink-eye",
+      "word": "stink eye",
+      "means": "A dirty look.",
+      "example": "Auntie gave me stink eye for walking in with my slippahs on."
+    },
+    {
+      "id": "w-chicken-skin",
+      "word": "chicken skin",
+      "means": "Goosebumps, from a chill, a beautiful song or a ghost story.",
+      "example": "When she sang that last song, I got chicken skin."
+    },
+    {
+      "id": "w-bumbye",
+      "word": "bumbye",
+      "means": "Later, eventually. Sometimes it means “or else.”",
+      "example": "Eat your food, bumbye going get cold."
+    },
+    {
+      "id": "w-choke",
+      "word": "choke",
+      "means": "Lots, plenty.",
+      "example": "Get choke people at the beach today."
+    },
+    {
+      "id": "w-shave-ice",
+      "word": "shave ice",
+      "means": "Ice shaved fine as snow and soaked in sweet syrup, sometimes with ice cream or sweet azuki beans underneath. Locals never say “shaved ice.”",
+      "example": "Rainbow shave ice with ice cream on the bottom, please."
     }
   ]
 }

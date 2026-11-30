@@ -62,6 +62,150 @@
       "text": "Feels like earthquake weather.",
       "means": "Hot, still and eerie. Seismologists say there's no such thing.",
       "example": "No wind, no birds. Feels like earthquake weather."
+    },
+    {
+      "id": "coldest-winter",
+      "text": "The coldest winter I ever spent was a summer in San Francisco.",
+      "means": "San Francisco summers are foggy, windy and chilly. Bring a jacket.",
+      "origin": "Usually credited to Mark Twain, but no one has found it in anything he wrote.",
+      "example": "Shorts in July? The coldest winter I ever spent was a summer in San Francisco."
+    },
+    {
+      "id": "dont-call-it-frisco",
+      "text": "Don't call it Frisco.",
+      "means": "Many San Franciscans bristle at “Frisco.” Say “San Francisco,” “SF” or “the City.”",
+      "origin": "Columnist Herb Caen titled a 1953 book “Don't Call It Frisco.”",
+      "example": "We're going to Frisco? Please, don't call it Frisco."
+    },
+    {
+      "id": "eureka",
+      "text": "Eureka!",
+      "means": "“I have found it!” California's state motto.",
+      "origin": "Greek, and on the state seal since 1849, the year of the gold rush.",
+      "example": "Found a parking spot right out front. Eureka!"
+    },
+    {
+      "id": "mountains-are-calling",
+      "text": "The mountains are calling and I must go.",
+      "means": "I need to get out to the high country.",
+      "origin": "John Muir, the Sierra's great champion, wrote it in an 1873 letter to his sister.",
+      "example": "Packing the car for Yosemite, because the mountains are calling and I must go."
+    },
+    {
+      "id": "nobody-walks-in-la",
+      "text": "Nobody walks in L.A.",
+      "means": "Los Angeles is built for cars, and everybody drives everywhere.",
+      "origin": "From Missing Persons' 1982 song “Walking in L.A.”",
+      "example": "Three blocks? Just drive. Nobody walks in L.A."
+    },
+    {
+      "id": "surfs-up",
+      "text": "Surf's up!",
+      "means": "The waves are good. Grab your board.",
+      "example": "There's a south swell coming in. Surf's up!"
+    },
+    {
+      "id": "the-big-one",
+      "text": "Ready for the Big One?",
+      "means": "The huge earthquake everyone expects someday, on the San Andreas Fault or, up north, the Cascadia fault off the coast.",
+      "example": "Keep water and a flashlight in the trunk, in case of the Big One.",
+      "also": [
+        "pnw"
+      ]
+    },
+    {
+      "id": "golden-state",
+      "text": "Welcome to the Golden State.",
+      "means": "Welcome to California, a nickname that fits its gold rush, its poppies and its hills that turn gold every summer.",
+      "example": "Sunshine, poppies and traffic: welcome to the Golden State."
+    }
+  ],
+  "words": [
+    {
+      "id": "w-santa-anas",
+      "word": "Santa Anas",
+      "means": "Hot, dry winds that blow from the desert toward the coast in fall and winter, fanning wildfires and frayed nerves.",
+      "where": "Southern California.",
+      "example": "The Santa Anas are blowing and everybody's on edge."
+    },
+    {
+      "id": "w-tule-fog",
+      "word": "tule fog",
+      "means": "Thick, low winter fog in the Central Valley, so dense you can't see the car ahead.",
+      "origin": "Named for the tules, the tall marsh reeds that once covered the valley.",
+      "say": "TOO-lee fog",
+      "example": "Tule fog on 99 this morning, so drive slow."
+    },
+    {
+      "id": "w-marine-layer",
+      "word": "marine layer",
+      "means": "The blanket of low cloud that rolls in off the ocean overnight and may or may not burn off by afternoon.",
+      "example": "Gray at the beach and sunny ten miles inland: that's the marine layer."
+    },
+    {
+      "id": "w-sig-alert",
+      "word": "Sig Alert",
+      "means": "A warning that a crash or other trouble will block freeway lanes for a good while. Find another way.",
+      "origin": "Named for Loyd “Sig” Sigmon, a Los Angeles radio executive who set up the alerts in the 1950s.",
+      "example": "There's a Sig Alert on the 5, so take surface streets."
+    },
+    {
+      "id": "w-the-southland",
+      "word": "the Southland",
+      "means": "Southern California, especially Los Angeles and the sprawl around it, in local news talk.",
+      "example": "Rain is finally headed for the Southland."
+    },
+    {
+      "id": "w-inland-empire",
+      "word": "the Inland Empire",
+      "means": "Riverside, San Bernardino and the towns east of Los Angeles. Locals call it “the IE.”",
+      "example": "We moved out to the Inland Empire for a bigger yard."
+    },
+    {
+      "id": "w-california-burrito",
+      "word": "California burrito",
+      "means": "A burrito stuffed with carne asada, cheese and French fries.",
+      "where": "San Diego.",
+      "example": "Nothing beats a California burrito after a day at the beach."
+    },
+    {
+      "id": "w-tri-tip",
+      "word": "tri-tip",
+      "means": "A triangle-shaped cut of beef grilled over red oak, the heart of Santa Maria-style barbecue.",
+      "where": "The Central Coast, around Santa Maria.",
+      "example": "Dad's grilling tri-tip for the game."
+    },
+    {
+      "id": "w-dutch-crunch",
+      "word": "Dutch crunch",
+      "means": "Sandwich bread with a crackly, mottled crust made from a rice-flour topping.",
+      "where": "The San Francisco Bay Area.",
+      "example": "Turkey and avocado on Dutch crunch, please."
+    },
+    {
+      "id": "w-boba",
+      "word": "boba",
+      "means": "Bubble tea: sweet milk tea with chewy tapioca pearls you drink through a fat straw.",
+      "where": "California and the West Coast. Back East it's often “bubble tea.”",
+      "example": "Want to grab boba after class?"
+    },
+    {
+      "id": "w-hang-ten",
+      "word": "hang ten",
+      "means": "To ride a longboard with all ten toes curled over the front edge.",
+      "example": "He walked up to the nose and hung ten all the way in."
+    },
+    {
+      "id": "w-norcal-socal",
+      "word": "NorCal and SoCal",
+      "means": "Northern and Southern California, two halves with their own slang, teams and friendly rivalry.",
+      "example": "He grew up in SoCal, but he's lived in NorCal so long he says hella now."
+    },
+    {
+      "id": "w-the-sierra",
+      "word": "the Sierra",
+      "means": "The Sierra Nevada mountains. Purists say “the Sierra,” never “the Sierras.”",
+      "example": "We're heading up to the Sierra for the weekend."
     }
   ]
 }

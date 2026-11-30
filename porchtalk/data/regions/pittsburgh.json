@@ -50,10 +50,107 @@
       "example": "Put a gumband around those cards."
     },
     {
-      "id": "jagoff",
-      "text": "Some jagoff cut me off.",
-      "means": "Some jerk cut me off. (Mildly rude.)",
-      "example": "Some jagoff took my parking chair."
+      "id": "kennywoods-open",
+      "text": "Kennywood's open!",
+      "means": "Your zipper's down.",
+      "where": "Kennywood is the old amusement park just outside Pittsburgh.",
+      "example": "Psst, check your pants. Kennywood's open."
+    },
+    {
+      "id": "jeet-jet",
+      "text": "Jeet jet?",
+      "means": "Did you eat yet?",
+      "example": "Jeet jet? There's chipped ham in the fridge."
+    },
+    {
+      "id": "positive-anymore",
+      "text": "Anymore, I take the bus.",
+      "means": "These days I take the bus. Here “anymore” works without a “not.”",
+      "where": "Western Pennsylvania and much of the Midland, out into Ohio and beyond.",
+      "example": "Anymore, everything costs twice as much."
+    },
+    {
+      "id": "yoi-double-yoi",
+      "text": "Yoi and double yoi!",
+      "means": "Wow! Hooray!",
+      "origin": "The trademark cry of Myron Cope, the Steelers' longtime radio voice.",
+      "example": "Touchdown Steelers! Yoi and double yoi!"
+    },
+    {
+      "id": "here-we-go-steelers",
+      "text": "Here we go, Steelers, here we go!",
+      "means": "The Steelers fans' chant.",
+      "example": "The whole stadium's chanting: Here we go, Steelers, here we go!"
+    },
+    {
+      "id": "city-of-bridges",
+      "text": "Pittsburgh, the City of Bridges.",
+      "means": "With three rivers and steep hollows, Pittsburgh has more than 400 bridges.",
+      "example": "Three bridges just to get to work. City of Bridges."
+    }
+  ],
+  "words": [
+    {
+      "id": "w-jumbo",
+      "word": "jumbo",
+      "means": "Bologna, the lunch meat.",
+      "example": "Fried jumbo sandwich on white bread, please."
+    },
+    {
+      "id": "w-chipped-chopped-ham",
+      "word": "chipped chopped ham",
+      "means": "Chopped ham sliced so thin it falls apart, piled high on a sandwich.",
+      "example": "A pound of chipped chopped ham, please."
+    },
+    {
+      "id": "w-dippy-eggs",
+      "word": "dippy eggs",
+      "means": "Eggs fried over easy, runny enough to dip your toast in.",
+      "example": "Dippy eggs and toast for breakfast?"
+    },
+    {
+      "id": "w-spicket",
+      "word": "spicket",
+      "means": "A spigot or faucet, especially the one outside for the hose.",
+      "example": "Shut off the spicket before it freezes."
+    },
+    {
+      "id": "w-babushka",
+      "word": "babushka",
+      "means": "A headscarf tied under the chin.",
+      "example": "Wear your babushka, it's windy out.",
+      "origin": "From Russian, where it means grandmother."
+    },
+    {
+      "id": "w-jagger-bush",
+      "word": "jagger bush",
+      "means": "A thorny bush or bramble. Its thorns are jaggers.",
+      "example": "Got my sleeve caught on a jagger bush."
+    },
+    {
+      "id": "w-stillers",
+      "word": "Stillers",
+      "means": "The Steelers, said the Pittsburgh way.",
+      "example": "Stillers are on at one."
+    },
+    {
+      "id": "w-terrible-towel",
+      "word": "Terrible Towel",
+      "means": "The gold towel Steelers fans wave at games.",
+      "example": "Bring your Terrible Towel to the party.",
+      "origin": "Broadcaster Myron Cope dreamed it up for a 1975 playoff game."
+    },
+    {
+      "id": "w-pittsburgh-left",
+      "word": "Pittsburgh left",
+      "means": "Letting the first oncoming car turn left in front of you when the light turns green.",
+      "example": "Light changed and he gave me the Pittsburgh left. Nice guy."
+    },
+    {
+      "id": "w-incline",
+      "word": "the incline",
+      "means": "One of the old cable cars that carry riders up the steep face of Mount Washington.",
+      "example": "Take the incline up for the view of the city."
     }
   ]
 }

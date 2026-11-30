@@ -66,6 +66,124 @@
       "means": "Little bits add up to a lot.",
       "origin": "The older form is “mony a pickle maks a mickle”: a pickle is a little, a mickle is a lot.",
       "example": "Put your change in the jar. Mony a mickle maks a muckle."
+    },
+    {
+      "id": "haste-ye-back",
+      "text": "Haste ye back!",
+      "means": "Come back soon! A warm farewell to visitors.",
+      "example": "Thanks for coming. Haste ye back!"
+    },
+    {
+      "id": "jock-tamsons-bairns",
+      "text": "We're a' Jock Tamson's bairns.",
+      "means": "We're all the same under the skin; nobody's better than anybody else.",
+      "example": "Duke or dustman, we're a' Jock Tamson's bairns."
+    },
+    {
+      "id": "keep-the-heid",
+      "text": "Keep the heid.",
+      "means": "Keep calm; don't lose your head.",
+      "example": "Penalty to win it. Keep the heid, son."
+    },
+    {
+      "id": "sair-fecht",
+      "text": "It's a sair fecht.",
+      "means": "Life's a hard struggle. Often said with a sigh about something small.",
+      "example": "Rain again and the bus is late. It's a sair fecht."
+    }
+  ],
+  "words": [
+    {
+      "id": "w-bairn",
+      "word": "bairn",
+      "means": "A child.",
+      "example": "Mind the bairn, she's just learning to walk.",
+      "where": "Scotland, especially the east, and the North East of England."
+    },
+    {
+      "id": "w-ken",
+      "word": "ken",
+      "means": "To know. “D'ye ken?” is “Do you know?”",
+      "example": "I dinnae ken where he's got to."
+    },
+    {
+      "id": "w-braw",
+      "word": "braw",
+      "means": "Fine; lovely; first-rate.",
+      "example": "It's a braw day for a walk up the hill."
+    },
+    {
+      "id": "w-blether",
+      "word": "blether",
+      "means": "A good long chat, or to chatter away. A blether is also a chatterbox.",
+      "example": "Come in for a cuppa and a blether."
+    },
+    {
+      "id": "w-haar",
+      "word": "haar",
+      "means": "A cold sea fog that rolls in off the North Sea.",
+      "example": "Sunny inland, but the haar's in at the beach.",
+      "where": "The east coast."
+    },
+    {
+      "id": "w-crabbit",
+      "word": "crabbit",
+      "means": "Grumpy; bad-tempered.",
+      "example": "Don't talk to him before his porridge, he's awfy crabbit."
+    },
+    {
+      "id": "w-messages",
+      "word": "the messages",
+      "means": "The shopping, especially the groceries.",
+      "example": "I'm away for the messages, do you need anything?",
+      "also": [
+        "ireland"
+      ]
+    },
+    {
+      "id": "w-piece",
+      "word": "piece",
+      "means": "A sandwich, or a packed lunch. A jeely piece is a jam sandwich.",
+      "example": "Have you got your piece for school?"
+    },
+    {
+      "id": "w-drookit",
+      "word": "drookit",
+      "means": "Soaked through; drenched.",
+      "example": "Forgot my brolly and got absolutely drookit."
+    },
+    {
+      "id": "w-coorie",
+      "word": "coorie in",
+      "means": "To snuggle up somewhere warm and cosy.",
+      "say": "KOO-ree",
+      "example": "Cold night. Let's coorie in by the fire."
+    },
+    {
+      "id": "w-stooshie",
+      "word": "stooshie",
+      "means": "A row, a fuss, a commotion.",
+      "example": "There was a right stooshie at the council meeting."
+    },
+    {
+      "id": "w-munro",
+      "word": "Munro",
+      "means": "A Scottish mountain over 3,000 feet. Climbing them all is “Munro bagging.”",
+      "example": "Three Munros in one day? My legs are done.",
+      "origin": "Named after Sir Hugh Munro, who published the first list of them in 1891."
+    },
+    {
+      "id": "w-ceilidh",
+      "word": "ceilidh",
+      "means": "A party with traditional music and group dancing, where everybody gets up.",
+      "say": "KAY-lee",
+      "example": "There's a ceilidh at the village hall on Saturday."
+    },
+    {
+      "id": "w-outwith",
+      "word": "outwith",
+      "means": "Outside of; beyond. Scots use it even in formal writing.",
+      "example": "The office is closed outwith business hours."
     }
   ]
 }

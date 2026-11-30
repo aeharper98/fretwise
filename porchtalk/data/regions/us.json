@@ -71,6 +71,107 @@
       "text": "Till the cows come home.",
       "means": "For a very long time.",
       "example": "You can argue till the cows come home, I'm not changing my mind."
+    },
+    {
+      "id": "see-you-later-alligator",
+      "text": "See you later, alligator.",
+      "means": "Goodbye! The answer is “After a while, crocodile.”",
+      "origin": "Bill Haley and His Comets made it a hit song in 1956.",
+      "example": "Bus is here. See you later, alligator!"
+    },
+    {
+      "id": "barking-up-wrong-tree",
+      "text": "You're barking up the wrong tree.",
+      "means": "You're after the wrong person, or the wrong idea.",
+      "origin": "From hunting with dogs: a dog can keep barking at the tree it chased a raccoon up, long after the raccoon has slipped away. It was in print in America by the 1830s.",
+      "example": "I didn't eat your cookies. You're barking up the wrong tree."
+    },
+    {
+      "id": "bigger-than-a-breadbox",
+      "text": "Is it bigger than a breadbox?",
+      "means": "Give me a hint. The classic first question when you're guessing what something is.",
+      "origin": "Steve Allen made it famous by asking it on the TV panel show “What's My Line?” in the 1950s.",
+      "example": "A present for me? Is it bigger than a breadbox?"
+    },
+    {
+      "id": "pie-in-the-sky",
+      "text": "That's pie in the sky.",
+      "means": "A nice idea that will never happen.",
+      "origin": "From Joe Hill's 1911 song “The Preacher and the Slave,” which promised “pie in the sky when you die.”",
+      "example": "A four-day work week? That's pie in the sky."
+    },
+    {
+      "id": "sleep-tight",
+      "text": "Good night, sleep tight, don't let the bedbugs bite.",
+      "means": "Sleep well. A bedtime rhyme for kids.",
+      "example": "Lights out. Good night, sleep tight, don't let the bedbugs bite."
+    }
+  ],
+  "words": [
+    {
+      "id": "w-skedaddle",
+      "word": "skedaddle",
+      "means": "To leave in a hurry.",
+      "example": "Supper's over. Now skedaddle and do your homework.",
+      "origin": "Soldiers' slang from the Civil War. Where they got it, nobody knows."
+    },
+    {
+      "id": "w-hornswoggle",
+      "word": "hornswoggle",
+      "means": "To cheat or bamboozle.",
+      "example": "That salesman hornswoggled me out of fifty dollars.",
+      "origin": "American, from the early 1800s. Nobody knows where it came from."
+    },
+    {
+      "id": "w-lollygag",
+      "word": "lollygag",
+      "means": "To dawdle and waste time.",
+      "example": "Quit lollygagging and help me carry the groceries."
+    },
+    {
+      "id": "w-bunkum",
+      "word": "bunkum",
+      "means": "Nonsense; empty talk. Shortened, it's just “bunk.”",
+      "example": "Those promises on the flyer are pure bunkum.",
+      "origin": "In 1820 Felix Walker, a congressman from Buncombe County, North Carolina, gave a long, pointless speech and said he was speaking “for Buncombe,” to please the folks back home."
+    },
+    {
+      "id": "w-shindig",
+      "word": "shindig",
+      "means": "A lively party, often with music and dancing.",
+      "example": "Big shindig at the fire hall Saturday night."
+    },
+    {
+      "id": "w-boondocks",
+      "word": "boondocks",
+      "means": "The back country, way out where nobody goes. Also just “the boonies.”",
+      "example": "They bought a cabin way out in the boondocks.",
+      "origin": "Brought home by American soldiers who served in the Philippines: in Tagalog, “bundok” means mountain."
+    },
+    {
+      "id": "w-lickety-split",
+      "word": "lickety-split",
+      "means": "Very fast.",
+      "example": "The dog heard the can opener and came running lickety-split."
+    },
+    {
+      "id": "w-persnickety",
+      "word": "persnickety",
+      "means": "Fussy about small details.",
+      "example": "He's persnickety about how the dishwasher gets loaded.",
+      "origin": "An American take on the Scots word “pernickety.”"
+    },
+    {
+      "id": "w-tuckered-out",
+      "word": "tuckered out",
+      "means": "Worn out; exhausted.",
+      "example": "The kids swam all day and they're tuckered out."
+    },
+    {
+      "id": "w-highfalutin",
+      "word": "highfalutin",
+      "means": "Fancy and full of itself.",
+      "example": "Don't get highfalutin, it's just a backyard barbecue."
     }
   ]
 }

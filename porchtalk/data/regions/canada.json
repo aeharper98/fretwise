@@ -41,14 +41,8 @@
       "id": "hoser",
       "text": "Take off, ya hoser.",
       "means": "Get lost, you oaf. Said affectionately, mostly.",
-      "origin": "Made famous by Bob and Doug McKenzie, the beer-loving brothers of SCTV, around 1980.",
+      "origin": "Made famous by Bob and Doug McKenzie, the toque-wearing brothers of SCTV, around 1980.",
       "example": "You ate the last butter tart? Take off, ya hoser."
-    },
-    {
-      "id": "two-four",
-      "text": "Pick up a two-four.",
-      "means": "Pick up a case of twenty-four beers.",
-      "example": "Long weekend at the cottage. Pick up a two-four."
     },
     {
       "id": "keener",
@@ -61,6 +55,135 @@
       "text": "Where's the washroom?",
       "means": "Where's the restroom?",
       "example": "Excuse me, where's the washroom?"
+    },
+    {
+      "id": "gong-show",
+      "text": "What a gong show.",
+      "means": "What a chaotic mess.",
+      "example": "Snowstorm, no plows, everybody late. What a gong show."
+    },
+    {
+      "id": "stick-on-the-ice",
+      "text": "Keep your stick on the ice.",
+      "means": "Stay steady and keep at it. Take care.",
+      "origin": "Basic hockey advice, which Red Green made his sign-off on The Red Green Show.",
+      "example": "Good luck with the exam. Keep your stick on the ice."
+    },
+    {
+      "id": "he-shoots-he-scores",
+      "text": "He shoots, he scores!",
+      "means": "Success! Said about any goal, in hockey or in life.",
+      "origin": "Made famous by Foster Hewitt, the play-by-play voice of Hockey Night in Canada.",
+      "example": "Got the job? She shoots, she scores!"
+    },
+    {
+      "id": "up-to-the-cottage",
+      "text": "We're going up to the cottage.",
+      "means": "We're heading to the summer place on a lake. Out west it's more often “the cabin.”",
+      "where": "Ontario.",
+      "example": "No cell service this weekend, we're going up to the cottage."
+    },
+    {
+      "id": "got-a-soaker",
+      "text": "Ugh, I got a soaker.",
+      "means": "I stepped in slush or a puddle deeper than my boot, and now my sock's soaked.",
+      "example": "Watch that puddle by the curb or you'll get a soaker."
+    },
+    {
+      "id": "quit-chirping",
+      "text": "Quit chirping me.",
+      "means": "Stop teasing me. In hockey, chirping is trash talk.",
+      "example": "I fell on the ice one time. Quit chirping me."
+    },
+    {
+      "id": "grade-two",
+      "text": "She's in grade two.",
+      "means": "She's in second grade. Canadians put the number after the grade.",
+      "example": "My youngest just started grade one."
+    }
+  ],
+  "words": [
+    {
+      "id": "w-chesterfield",
+      "word": "chesterfield",
+      "means": "A sofa or couch. You'll mostly hear it from older Canadians now.",
+      "example": "Grandpa's asleep on the chesterfield again."
+    },
+    {
+      "id": "w-serviette",
+      "word": "serviette",
+      "means": "A napkin, paper or cloth.",
+      "example": "Can you grab some serviettes for the table?"
+    },
+    {
+      "id": "w-eavestrough",
+      "word": "eavestrough",
+      "means": "The rain gutter along the edge of a roof.",
+      "example": "Leaves are clogging the eavestrough again."
+    },
+    {
+      "id": "w-garburator",
+      "word": "garburator",
+      "means": "The garbage disposal in the kitchen sink.",
+      "example": "Don't put potato peels down the garburator."
+    },
+    {
+      "id": "w-pencil-crayon",
+      "word": "pencil crayon",
+      "means": "A coloured pencil.",
+      "example": "The kids need a new box of pencil crayons for school."
+    },
+    {
+      "id": "w-hydro",
+      "word": "hydro",
+      "means": "Electricity, or the power bill. Much of Canada's power comes from hydroelectric dams.",
+      "example": "Is hydro included in the rent?"
+    },
+    {
+      "id": "w-parkade",
+      "word": "parkade",
+      "means": "A parking garage.",
+      "example": "I'm on the third level of the parkade.",
+      "where": "Western Canada."
+    },
+    {
+      "id": "w-bunnyhug",
+      "word": "bunnyhug",
+      "means": "A hooded sweatshirt; a hoodie.",
+      "example": "Grab your bunnyhug, it gets chilly at the lake.",
+      "where": "Saskatchewan."
+    },
+    {
+      "id": "w-chinook",
+      "word": "chinook",
+      "means": "A warm, dry wind that sweeps down off the Rockies in winter and can melt the snow in hours.",
+      "example": "Minus twenty yesterday, plus ten today. Chinook's in.",
+      "where": "Southern Alberta, especially Calgary."
+    },
+    {
+      "id": "w-muskeg",
+      "word": "muskeg",
+      "means": "Boggy ground of moss and peat, across much of the North.",
+      "example": "The truck sank to its axles in the muskeg.",
+      "origin": "From Cree."
+    },
+    {
+      "id": "w-deke",
+      "word": "deke",
+      "means": "To fake out an opponent, especially in hockey. Short for “decoy.”",
+      "example": "She deked out the goalie and scored."
+    },
+    {
+      "id": "w-all-dressed",
+      "word": "all-dressed",
+      "means": "With everything on it: a pizza, a hot dog, or a potato chip flavour with a bit of every flavour in it.",
+      "example": "A large pizza, all-dressed, please."
+    },
+    {
+      "id": "w-freezies",
+      "word": "freezies",
+      "means": "Frozen tubes of flavoured ice: the summer treat.",
+      "example": "It's thirty degrees out, grab the freezies."
     }
   ]
 }

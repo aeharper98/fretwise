@@ -88,6 +88,138 @@
       "means": "Watch the space between the train and the platform.",
       "origin": "London Underground announcements have said it since 1968.",
       "example": "Doors closing. Mind the gap."
+    },
+    {
+      "id": "hear-all-see-all",
+      "text": "Hear all, see all, say nowt.",
+      "means": "Listen, watch, and keep your thoughts to yourself. “Nowt” is nothing.",
+      "where": "Yorkshire.",
+      "origin": "The first line of an old rhyme known as the Yorkshireman's motto.",
+      "example": "New neighbours? Hear all, see all, say nowt."
+    },
+    {
+      "id": "wood-in-the-hole",
+      "text": "Put the wood in the 'ole!",
+      "means": "Shut the door! The wood is the door; the 'ole is the doorway.",
+      "where": "Yorkshire and Lancashire.",
+      "example": "You're letting the heat out. Put the wood in the 'ole!"
+    },
+    {
+      "id": "black-over-bills-mothers",
+      "text": "It's black over Bill's mother's.",
+      "means": "Dark clouds over that way: rain's coming.",
+      "where": "The Midlands, especially the East Midlands.",
+      "origin": "Nobody knows who Bill was. A popular story says Shakespeare, but it's unproven.",
+      "example": "Fetch the washing in, it's black over Bill's mother's."
+    },
+    {
+      "id": "mustnt-grumble",
+      "text": "Mustn't grumble.",
+      "means": "I'm fine, thanks. Things could be better, but there's no point complaining.",
+      "example": "“How are you keeping?” “Oh, mustn't grumble.”"
+    }
+  ],
+  "words": [
+    {
+      "id": "w-mardy",
+      "word": "mardy",
+      "means": "Sulky, moody, in a huff.",
+      "example": "Don't be mardy just because you lost at cards.",
+      "where": "The Midlands and the North, from Nottingham to Yorkshire."
+    },
+    {
+      "id": "w-nesh",
+      "word": "nesh",
+      "means": "Feeling the cold easily; a bit soft about chilly weather.",
+      "example": "Coat on in May? You're nesh, you.",
+      "where": "The North and the Midlands."
+    },
+    {
+      "id": "w-mither",
+      "word": "mither",
+      "means": "To pester or bother someone; or to fuss and moan.",
+      "say": "MY-thuh",
+      "example": "Stop mithering me, I'll do it after tea.",
+      "where": "The North West, especially Manchester and Lancashire."
+    },
+    {
+      "id": "w-ginnel",
+      "word": "ginnel",
+      "means": "A narrow passage between houses. Yorkshire also says snicket, the East Midlands jitty, Sussex twitten.",
+      "say": "GIN-ul, with a hard g",
+      "example": "Cut through the ginnel, it's quicker to the shops.",
+      "where": "The North of England."
+    },
+    {
+      "id": "w-barm-cake",
+      "word": "barm cake",
+      "means": "A soft, round bread roll. Fill it with chips and it's a chip barm.",
+      "example": "Two barm cakes with bacon, please.",
+      "where": "Manchester and Lancashire.",
+      "origin": "Named after barm, the yeasty froth once used to raise the dough."
+    },
+    {
+      "id": "w-dreckly",
+      "word": "dreckly",
+      "means": "Later; some time; when I get round to it. Never “right away.”",
+      "example": "I'll fix the gate dreckly.",
+      "where": "Cornwall."
+    },
+    {
+      "id": "w-proper-job",
+      "word": "proper job",
+      "means": "Well done! Just right.",
+      "example": "You've mended the boat already? Proper job!",
+      "where": "Cornwall and Devon."
+    },
+    {
+      "id": "w-gert",
+      "word": "gert",
+      "means": "Very, or big. Something really good in Bristol is “gert lush.”",
+      "example": "There's a gert big seagull on the car.",
+      "where": "Bristol."
+    },
+    {
+      "id": "w-howay",
+      "word": "howay",
+      "means": "Come on! It can hurry you up, cheer a team on, or mean “give over.”",
+      "example": "Howay, man, we'll miss the bus!",
+      "where": "Newcastle and the North East."
+    },
+    {
+      "id": "w-canny",
+      "word": "canny",
+      "means": "Nice; good; decent.",
+      "example": "He's a canny lad, that one.",
+      "where": "Newcastle and the North East."
+    },
+    {
+      "id": "w-bostin",
+      "word": "bostin",
+      "means": "Brilliant; wonderful.",
+      "example": "Sun's out, kids are happy. Bostin'!",
+      "where": "The Black Country, west of Birmingham."
+    },
+    {
+      "id": "w-made-up",
+      "word": "made up",
+      "means": "Delighted; really pleased.",
+      "example": "Our Sophie passed her driving test. I'm made up for her.",
+      "where": "Liverpool."
+    },
+    {
+      "id": "w-our-kid",
+      "word": "our kid",
+      "means": "My brother or sister. Sometimes a close mate, too.",
+      "example": "Our kid's coming round for tea later.",
+      "where": "Manchester and the North West."
+    },
+    {
+      "id": "w-bab",
+      "word": "bab",
+      "means": "Love; dear. A friendly name for anybody.",
+      "example": "Alright, bab? What can I get you?",
+      "where": "Birmingham."
     }
   ]
 }

@@ -130,6 +130,124 @@
       "origin": "A horse that's been ridden hard should be walked till it's cool and dry. Stabling it wet was a sign of neglect.",
       "example": "After that double shift she looked rode hard and put up wet.",
       "also": ["west", "texas"]
+    },
+    {
+      "id": "toad-strangler",
+      "text": "It's a real toad strangler.",
+      "means": "It's pouring: a rain so heavy it could drown a toad.",
+      "where": "The Gulf states and the South. Some say “frog strangler.”",
+      "example": "Pull over till it passes, it's a real toad strangler."
+    },
+    {
+      "id": "finer-than-frog-hair",
+      "text": "Finer than frog hair.",
+      "means": "Doing just fine, thank you. Frogs don't have hair, so that's mighty fine.",
+      "example": "How am I? Finer than frog hair, split four ways."
+    },
+    {
+      "id": "duck-on-a-june-bug",
+      "text": "On it like a duck on a June bug.",
+      "means": "Jumping on something fast and eager.",
+      "example": "When the pie came out, Daddy was on it like a duck on a June bug."
+    },
+    {
+      "id": "mama-and-em",
+      "text": "How's your mama and 'em?",
+      "means": "How's your family? “And 'em” takes in everybody at the house, and then some.",
+      "where": "All over the South, New Orleans included.",
+      "example": "Good to see you! How's your mama and 'em?",
+      "also": ["louisiana"]
+    },
+    {
+      "id": "down-the-road-a-piece",
+      "text": "Just down the road a piece.",
+      "means": "A little way down the road. Exactly how far a piece is, nobody can say.",
+      "where": "The South, the Midland and Texas. A “far piece” is a good bit farther.",
+      "example": "The church? It's just down the road a piece, on the left.",
+      "also": ["appalachia", "texas"]
+    }
+  ],
+  "words": [
+    {
+      "id": "w-buggy",
+      "word": "buggy",
+      "means": "A shopping cart.",
+      "where": "Across the South, from Georgia to East Texas.",
+      "example": "Grab a buggy, we've got a long list."
+    },
+    {
+      "id": "w-directly",
+      "word": "directly",
+      "means": "In a little while; soon, or whenever I get to it. Not necessarily right now.",
+      "example": "Go on ahead, I'll be there directly.",
+      "also": ["appalachia"]
+    },
+    {
+      "id": "w-yonder",
+      "word": "yonder",
+      "means": "Over there, a good ways off. It usually comes with a point of the finger.",
+      "example": "The bait shop's just over yonder, past the bridge.",
+      "also": ["appalachia"]
+    },
+    {
+      "id": "w-haint",
+      "word": "haint",
+      "means": "A ghost or a spirit.",
+      "where": "In the Lowcountry, porch ceilings are painted “haint blue,” a Gullah tradition said to fool haints into thinking it's water, which they can't cross.",
+      "origin": "An old way of saying “haunt.”",
+      "example": "Granny swore there was a haint in the old barn."
+    },
+    {
+      "id": "w-hissy-fit",
+      "word": "hissy fit",
+      "means": "A tantrum, a fit of temper. You “pitch” one.",
+      "example": "He pitched a hissy fit when they ran out of peach cobbler."
+    },
+    {
+      "id": "w-ugly",
+      "word": "ugly",
+      "means": "Rude or mean. “Don't be ugly” is about manners, not looks.",
+      "example": "Apologize to your sister and quit being ugly."
+    },
+    {
+      "id": "w-light-bread",
+      "word": "light bread",
+      "means": "Store-bought white sandwich bread, as opposed to cornbread or biscuits.",
+      "example": "Pick up a loaf of light bread for the sandwiches.",
+      "also": ["appalachia"]
+    },
+    {
+      "id": "w-goober",
+      "word": "goober",
+      "means": "A peanut. It can also mean a goofy person, but the peanut came first.",
+      "origin": "Probably from nguba, a word for peanut in Kikongo and Kimbundu, brought by enslaved Central Africans.",
+      "example": "Grandpa always kept a jar of goobers on the porch."
+    },
+    {
+      "id": "w-dinner-on-the-grounds",
+      "word": "dinner on the grounds",
+      "means": "A covered-dish meal spread on tables outside the church after Sunday service, especially at homecoming.",
+      "example": "Homecoming's Sunday: preaching in the morning, then dinner on the grounds.",
+      "also": ["appalachia"]
+    },
+    {
+      "id": "w-dressing",
+      "word": "dressing",
+      "means": "What the South calls stuffing, usually made with cornbread and baked in a pan instead of inside the bird.",
+      "example": "Save me a corner piece of the dressing."
+    },
+    {
+      "id": "w-pig-pickin",
+      "word": "pig pickin'",
+      "means": "A party built around a whole hog slow-cooked over coals, with folks pulling the meat right off the pig.",
+      "where": "North Carolina, especially down east.",
+      "example": "They're throwing a pig pickin' for the graduation."
+    },
+    {
+      "id": "w-sweet-tea",
+      "word": "sweet tea",
+      "means": "Iced tea sweetened while it's still hot. Across much of the South, ask for tea and that's what you'll get.",
+      "example": "Large sweet tea, extra ice, please."
     }
   ]
 }

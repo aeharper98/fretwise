@@ -67,6 +67,142 @@
       "text": "Kia kaha.",
       "means": "Stay strong. A Māori encouragement.",
       "example": "Tough week ahead. Kia kaha."
+    },
+    {
+      "id": "box-of-birds",
+      "text": "I'm a box of birds.",
+      "means": "I'm feeling great: happy, lively and chirpy.",
+      "example": "Slept like a log and the sun's out. I'm a box of birds."
+    },
+    {
+      "id": "rattle-your-dags",
+      "text": "Rattle your dags!",
+      "means": "Hurry up! Get a move on!",
+      "origin": "From sheep farming: dags are the dirty clumps of wool on a sheep's back end, and they rattle when it runs.",
+      "example": "The bus leaves in five minutes. Rattle your dags!",
+      "also": [
+        "australia"
+      ]
+    },
+    {
+      "id": "pack-a-sad",
+      "text": "Don't pack a sad.",
+      "means": "Don't sulk. A car or a fridge can pack a sad too, when it breaks down.",
+      "example": "You'll get your turn next. Don't pack a sad."
+    },
+    {
+      "id": "hard-case",
+      "text": "She's a real hard case.",
+      "means": "She's a real character: funny, a bit outrageous and great company.",
+      "example": "Your aunty had us in stitches all night. What a hard case."
+    },
+    {
+      "id": "he-tangata",
+      "text": "He aha te mea nui o te ao? He tangata, he tangata, he tangata.",
+      "means": "People are what matter most. A much-loved Māori proverb.",
+      "literal": "What is the greatest thing in the world? It is people, it is people, it is people.",
+      "example": "Forget the fancy venue. It's who turns up that counts: he tangata, he tangata, he tangata."
+    }
+  ],
+  "words": [
+    {
+      "id": "w-dairy",
+      "word": "dairy",
+      "means": "The corner shop, for milk, bread, an ice cream or the paper.",
+      "origin": "Early in the 1900s small shops sold milk, butter and eggs. By the late 1930s any small corner grocery was a dairy.",
+      "example": "Pop down the dairy and grab some milk."
+    },
+    {
+      "id": "w-togs",
+      "word": "togs",
+      "means": "A swimsuit.",
+      "where": "All over New Zealand, and in Queensland. Most of southern Australia says “bathers”; New South Wales says “cossie” or “swimmers.”",
+      "example": "Grab your togs, we're going for a swim.",
+      "also": [
+        "australia"
+      ]
+    },
+    {
+      "id": "w-tiki-tour",
+      "word": "tiki tour",
+      "means": "A roundabout trip that takes the long way and sees the sights, sometimes by accident.",
+      "example": "The GPS took us on a tiki tour of every back road in Northland."
+    },
+    {
+      "id": "w-wop-wops",
+      "word": "the wop-wops",
+      "means": "The middle of nowhere; the back of beyond.",
+      "example": "Their bach is way out in the wop-wops, with no phone signal at all."
+    },
+    {
+      "id": "w-hokey-pokey",
+      "word": "hokey pokey",
+      "means": "Honeycomb toffee, and the vanilla ice cream studded with crunchy chunks of it. A Kiwi favourite.",
+      "example": "Double scoop of hokey pokey in a cone, please."
+    },
+    {
+      "id": "w-pav",
+      "word": "pav",
+      "means": "Pavlova: a big meringue topped with whipped cream and fruit, the classic summer dessert.",
+      "origin": "Named after the ballerina Anna Pavlova, who toured both countries in 1926. Which country made it first is still argued over.",
+      "example": "Nana's bringing the pav for Christmas lunch.",
+      "also": [
+        "australia"
+      ]
+    },
+    {
+      "id": "w-scroggin",
+      "word": "scroggin",
+      "means": "Trail mix: nuts, raisins and chocolate to keep you going on a tramp.",
+      "example": "Pack plenty of scroggin, it's a long climb to the hut."
+    },
+    {
+      "id": "w-kai",
+      "word": "kai",
+      "means": "Food. One of many te reo Māori words in everyday Kiwi English.",
+      "say": "kye",
+      "example": "Come in, there's plenty of kai."
+    },
+    {
+      "id": "w-whanau",
+      "word": "whānau",
+      "means": "Family, and the wider family too: aunties, uncles, cousins, grandparents. From te reo Māori.",
+      "say": "FAH-noh",
+      "example": "The whole whānau is coming for Christmas."
+    },
+    {
+      "id": "w-puku",
+      "word": "puku",
+      "means": "Tummy; belly. From te reo Māori.",
+      "say": "POO-koo",
+      "example": "My puku's full after that roast."
+    },
+    {
+      "id": "w-ka-pai",
+      "word": "ka pai",
+      "means": "Good! Well done! From te reo Māori.",
+      "say": "kah PIE",
+      "example": "You finished the whole fence? Ka pai!"
+    },
+    {
+      "id": "w-morena",
+      "word": "mōrena",
+      "means": "Good morning! From te reo Māori.",
+      "say": "MAW-reh-nah",
+      "example": "Mōrena, everyone. The kettle's on."
+    },
+    {
+      "id": "w-ka-kite",
+      "word": "ka kite",
+      "means": "See you! The fuller form is “ka kite anō,” see you again. From te reo Māori.",
+      "say": "kah KEE-teh",
+      "example": "Ka kite, see you next week."
+    },
+    {
+      "id": "w-hard-out",
+      "word": "hard out",
+      "means": "Definitely! Totally! It can also mean with full effort.",
+      "example": "Keen for a swim? Hard out!"
     }
   ]
 }

@@ -37,6 +37,144 @@
       "means": "Sit in the front room, the living room.",
       "where": "Old-school Chicago, especially the South Side.",
       "example": "Company's here, everybody into the frunchroom."
+    },
+    {
+      "id": "sears-tower",
+      "text": "It's still the Sears Tower.",
+      "means": "Chicagoans still call the Willis Tower by its old name. It was renamed in 2009.",
+      "example": "Meet me at the Sears Tower, I don't care what the sign says."
+    },
+    {
+      "id": "north-side-south-side",
+      "text": "North Side or South Side?",
+      "means": "Cubs or White Sox? Which side of town you're from usually settles it.",
+      "example": "North Side or South Side? Sox fan? We can still be friends."
+    },
+    {
+      "id": "fly-the-w",
+      "text": "Fly the W!",
+      "means": "The Cubs won! After a home win, a white flag with a blue W goes up over Wrigley Field.",
+      "origin": "Wrigley has flown a W flag for wins since the late 1930s.",
+      "example": "Walk-off homer in the ninth. Fly the W!"
+    },
+    {
+      "id": "kennedy-to-the-ryan",
+      "text": "Take the Kennedy to the Dan Ryan.",
+      "means": "Chicagoans call the expressways by name, not number: the Kennedy, the Dan Ryan, the Eisenhower (the Ike), the Stevenson, the Edens.",
+      "example": "The Ike's a parking lot, so take the train."
+    },
+    {
+      "id": "windy-city",
+      "text": "Welcome to the Windy City.",
+      "means": "Welcome to Chicago.",
+      "origin": "A popular story credits a New York editor, Charles Dana, mocking Chicago's windbags in the 1890s, but nobody has found his article, and the name was in print by 1876.",
+      "example": "Hold onto your hat, and welcome to the Windy City."
+    },
+    {
+      "id": "cooler-by-the-lake",
+      "text": "Cooler by the lake.",
+      "means": "In spring and summer the lakefront stays cooler than the rest of town, thanks to the breeze off Lake Michigan.",
+      "where": "Chicago weather forecasts. Milwaukee says it too.",
+      "example": "Eighty-five at O'Hare and sixty-two at the beach: cooler by the lake.",
+      "also": [
+        "uppermidwest"
+      ]
+    },
+    {
+      "id": "nobody-nobody-sent",
+      "text": "We don't want nobody nobody sent.",
+      "means": "In the old political machine, you needed somebody with pull to vouch for you.",
+      "origin": "Abner Mikva, later a congressman and federal judge, said a ward official told him this when he offered to volunteer in 1948.",
+      "example": "Want a city job? Better know somebody, because we don't want nobody nobody sent."
+    },
+    {
+      "id": "big-shoulders",
+      "text": "City of the Big Shoulders.",
+      "means": "Chicago: big, brawling and hardworking.",
+      "origin": "From Carl Sandburg's 1914 poem “Chicago.”",
+      "example": "Cranes on every block downtown. City of the Big Shoulders."
+    }
+  ],
+  "words": [
+    {
+      "id": "w-the-loop",
+      "word": "the Loop",
+      "means": "Downtown Chicago, the business district ringed by the elevated train tracks.",
+      "example": "I work in the Loop, so I'm on the train by seven."
+    },
+    {
+      "id": "w-gapers-block",
+      "word": "gapers' block",
+      "means": "A traffic jam caused by drivers slowing down to stare at an accident.",
+      "example": "The crash is on the other side, but there's still a gapers' block on ours."
+    },
+    {
+      "id": "w-the-jewels",
+      "word": "the Jewels",
+      "means": "Jewel-Osco, the grocery store, with an extra s that Chicagoans just add.",
+      "example": "I'm running to the Jewels, need anything?"
+    },
+    {
+      "id": "w-italian-beef",
+      "word": "Italian beef",
+      "means": "Thin-sliced roast beef soaked in its juices on a long roll, topped with hot giardiniera or sweet peppers.",
+      "example": "Italian beef, hot and dipped."
+    },
+    {
+      "id": "w-dragged-through-the-garden",
+      "word": "dragged through the garden",
+      "means": "A hot dog with everything: mustard, relish, onion, tomato, a pickle spear, sport peppers and celery salt. Never ketchup.",
+      "example": "One dog, dragged through the garden."
+    },
+    {
+      "id": "w-party-cut",
+      "word": "party cut",
+      "means": "Thin-crust pizza cut into little squares instead of wedges.",
+      "example": "Large sausage, party cut, so the kids can fight over the corner pieces."
+    },
+    {
+      "id": "w-two-flat",
+      "word": "two-flat",
+      "means": "A two-story building with one apartment on each floor.",
+      "example": "Grandma lived upstairs in the two-flat and rented out the first floor."
+    },
+    {
+      "id": "w-gangway",
+      "word": "gangway",
+      "means": "The narrow walkway between two houses, from the sidewalk back to the yard.",
+      "example": "Wheel your bike back through the gangway."
+    },
+    {
+      "id": "w-greystone",
+      "word": "greystone",
+      "means": "An old Chicago house or two-flat with a front of pale gray limestone.",
+      "example": "They bought a greystone and they're fixing it up one floor at a time."
+    },
+    {
+      "id": "w-chicagoland",
+      "word": "Chicagoland",
+      "means": "Chicago and its suburbs, and sometimes everything within a few hours' drive.",
+      "origin": "The Chicago Tribune was using it by 1926, and its publisher, Col. Robert McCormick, gets credit for spreading it.",
+      "example": "Rain is moving across Chicagoland this afternoon."
+    },
+    {
+      "id": "w-the-bean",
+      "word": "the Bean",
+      "means": "“Cloud Gate,” the giant mirror-polished sculpture in Millennium Park. Hardly anyone calls it Cloud Gate.",
+      "example": "Meet us by the Bean."
+    },
+    {
+      "id": "w-polish",
+      "word": "Polish",
+      "means": "A grilled Polish sausage on a bun with grilled onions, mustard and sport peppers.",
+      "where": "Chicago, where the Maxwell Street Polish is a classic.",
+      "example": "Gimme a Polish with everything."
+    },
+    {
+      "id": "w-mag-mile",
+      "word": "the Mag Mile",
+      "means": "The Magnificent Mile, the stretch of North Michigan Avenue lined with stores and hotels.",
+      "example": "We walked the Mag Mile to see the Christmas lights."
     }
   ]
 }

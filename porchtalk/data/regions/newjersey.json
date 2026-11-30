@@ -34,6 +34,121 @@
       "text": "Not the beach. The Shore.",
       "means": "In New Jersey you don't go to the beach, you go down the Shore.",
       "example": "We rent a place at the Shore every August."
+    },
+    {
+      "id": "trenton-makes",
+      "text": "Trenton Makes, the World Takes.",
+      "means": "Trenton's old boast from its days as a factory town, spelled out in big letters on the bridge across the Delaware.",
+      "example": "Cross the river and you'll see it: Trenton Makes, the World Takes."
+    },
+    {
+      "id": "dont-pump-your-own-gas",
+      "text": "Don't pump your own gas.",
+      "means": "In New Jersey you can't: an attendant fills the tank for you.",
+      "origin": "State law has banned self-serve gas since 1949.",
+      "example": "Stay in the car, they pump it for you here."
+    },
+    {
+      "id": "jersey-strong",
+      "text": "Jersey Strong.",
+      "means": "Tough, and standing back up.",
+      "origin": "The rallying cry after Hurricane Sandy wrecked much of the Shore in 2012.",
+      "example": "The boardwalk's rebuilt and busier than ever. Jersey Strong."
+    },
+    {
+      "id": "jersey-fresh",
+      "text": "Jersey Fresh.",
+      "means": "Grown in New Jersey: the state's label for its own tomatoes, corn and blueberries, and a point of pride.",
+      "example": "Get the corn at the farm stand. Jersey Fresh."
+    },
+    {
+      "id": "meet-at-the-diner",
+      "text": "Meet you at the diner.",
+      "means": "Let's meet up at the diner. New Jersey has hundreds of them, many open all night.",
+      "example": "After the game, meet you at the diner."
+    },
+    {
+      "id": "perfect-together",
+      "text": "New Jersey and you: perfect together.",
+      "means": "The state's old tourism slogan, still quoted with a grin.",
+      "origin": "From the state's tourism ads of the 1980s, in Governor Tom Kean's day.",
+      "example": "Shore, diners, Pine Barrens. New Jersey and you: perfect together."
+    }
+  ],
+  "words": [
+    {
+      "id": "w-disco-fries",
+      "word": "disco fries",
+      "means": "French fries smothered in brown gravy and melted mozzarella. A late-night diner classic.",
+      "example": "Coffee and disco fries after the movie."
+    },
+    {
+      "id": "w-gabagool",
+      "word": "gabagool",
+      "means": "Capicola, the cured pork cold cut, said the North Jersey Italian way.",
+      "example": "A pound of gabagool, sliced thin.",
+      "origin": "From the way Southern Italian dialects say “capocollo.”"
+    },
+    {
+      "id": "w-sloppy-joe",
+      "word": "sloppy joe",
+      "means": "Not the ground beef kind: a triple-decker deli sandwich of cold cuts, coleslaw and Russian dressing on thin rye.",
+      "example": "Order a sloppy joe platter for the party.",
+      "where": "North Jersey delis, especially around South Orange and Maplewood."
+    },
+    {
+      "id": "w-italian-hot-dog",
+      "word": "Italian hot dog",
+      "means": "Hot dogs stuffed into round pizza bread with fried potatoes, peppers and onions.",
+      "example": "Double Italian hot dog, everything on it.",
+      "where": "Newark and the towns around it."
+    },
+    {
+      "id": "w-pine-barrens",
+      "word": "the Pine Barrens",
+      "means": "A huge, sandy pine forest across South Jersey, also called the Pinelands.",
+      "example": "We canoed the cedar creeks in the Pine Barrens."
+    },
+    {
+      "id": "w-jersey-devil",
+      "word": "the Jersey Devil",
+      "means": "The winged creature said to haunt the Pine Barrens. The state's hockey team is named for it.",
+      "example": "Heard something screech in the woods last night. The Jersey Devil!",
+      "origin": "Legend says it was born in 1735, Mother Leeds's thirteenth child, and flew off up the chimney."
+    },
+    {
+      "id": "w-garden-state",
+      "word": "the Garden State",
+      "means": "New Jersey's nickname, right on the license plates. It has the farms to back it up.",
+      "example": "Jersey tomatoes, Jersey corn. That's why we're the Garden State."
+    },
+    {
+      "id": "w-jersey-barrier",
+      "word": "Jersey barrier",
+      "means": "The low concrete wall that divides highway lanes.",
+      "example": "They put Jersey barriers up all along the work zone.",
+      "origin": "Named for New Jersey, where it was developed for the state's highways in the 1950s."
+    },
+    {
+      "id": "w-the-boss",
+      "word": "the Boss",
+      "means": "Bruce Springsteen, New Jersey's own.",
+      "example": "The Boss is playing the Meadowlands this summer."
+    },
+    {
+      "id": "w-mischief-night",
+      "word": "Mischief Night",
+      "means": "The night before Halloween, when kids get up to pranks like toilet-papering trees.",
+      "example": "Bring the pumpkins in. It's Mischief Night.",
+      "also": [
+        "philly"
+      ]
+    },
+    {
+      "id": "w-central-jersey",
+      "word": "Central Jersey",
+      "means": "The middle of the state, which North and South Jersey love to argue doesn't exist.",
+      "example": "I'm from Central Jersey, and yes, it's real."
     }
   ]
 }

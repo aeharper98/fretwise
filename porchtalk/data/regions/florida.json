@@ -16,7 +16,7 @@
       "text": "Classic Florida Man.",
       "means": "That's a wild news story with a Florida headline.",
       "origin": "“Florida Man” headlines became an internet joke around 2013.",
-      "example": "He tried to pay for the beer with an alligator? Classic Florida Man."
+      "example": "He tried to pay for gas with an alligator? Classic Florida Man."
     },
     {
       "id": "further-north",
@@ -37,6 +37,132 @@
       "origin": "In 1982 Key West “seceded” from the United States to protest a Border Patrol roadblock, then surrendered a minute later.",
       "say": "konk",
       "example": "You've crossed the Seven Mile Bridge. Welcome to the Conch Republic."
+    },
+    {
+      "id": "stingray-shuffle",
+      "text": "Do the stingray shuffle.",
+      "means": "Slide your feet along the sand as you wade, so a stingray resting on the bottom swims off instead of getting stepped on.",
+      "example": "Water's calm today, but do the stingray shuffle going in."
+    },
+    {
+      "id": "falling-iguanas",
+      "text": "Look out for falling iguanas.",
+      "means": "It's cold for South Florida. When it gets chilly enough, iguanas stiffen up and drop out of the trees; most warm up and walk away.",
+      "origin": "In January 2020 the National Weather Service in Miami told people not to be surprised to see iguanas falling from the trees.",
+      "example": "Forty degrees tonight. Look out for falling iguanas."
+    },
+    {
+      "id": "old-florida",
+      "text": "That's real Old Florida.",
+      "means": "That's Florida from before the theme parks and high-rises: fish camps, springs, citrus stands and tin roofs under the live oaks.",
+      "example": "No chain stores, just a bait shop and a diner. That's real Old Florida."
+    },
+    {
+      "id": "in-the-cone",
+      "text": "We're in the cone.",
+      "means": "We're inside the hurricane forecast cone, the map of where the storm's center might go. Time to buy water and batteries.",
+      "example": "We're in the cone again. Fill up the car and get some water."
+    },
+    {
+      "id": "que-bola",
+      "text": "¿Qué bolá?",
+      "means": "What's up? A Cuban hello you'll hear all over Miami.",
+      "say": "keh boh-LAH",
+      "example": "Hey, ¿qué bolá? You coming to the game?"
+    },
+    {
+      "id": "dale-miami",
+      "text": "¡Dale!",
+      "means": "Go for it! Let's go! Okay! Miami's all-purpose yes.",
+      "say": "DAH-leh",
+      "example": "Lunch at one? ¡Dale!"
+    },
+    {
+      "id": "pub-sub",
+      "text": "Grab me a Pub Sub.",
+      "means": "Pick me up a sub from the Publix deli. Publix is the grocery chain that started in Florida, and its chicken tender sub is legendary.",
+      "example": "Beach day? Grab a couple of Pub Subs on the way."
+    }
+  ],
+  "words": [
+    {
+      "id": "w-lanai",
+      "word": "lanai",
+      "means": "A covered porch or patio, usually screened in against the bugs.",
+      "origin": "Borrowed from Hawaiian, where lānai means a porch or veranda.",
+      "say": "luh-NY",
+      "example": "Let's have our coffee out on the lanai before it gets hot."
+    },
+    {
+      "id": "w-florida-room",
+      "word": "Florida room",
+      "means": "A sunroom: a bright room with walls of windows, half house and half porch.",
+      "example": "Grandma's in the Florida room doing her crossword."
+    },
+    {
+      "id": "w-palmetto-bug",
+      "word": "palmetto bug",
+      "means": "A big cockroach, the kind that can fly. The nicer name doesn't make it any smaller.",
+      "example": "Don't scream, it's just a palmetto bug.",
+      "also": [
+        "south"
+      ]
+    },
+    {
+      "id": "w-no-see-ums",
+      "word": "no-see-ums",
+      "means": "Tiny biting midges, almost too small to see, that swarm at dusk by the marsh and the beach.",
+      "example": "Get inside before sunset or the no-see-ums will eat you alive."
+    },
+    {
+      "id": "w-hammock",
+      "word": "hammock",
+      "means": "A patch of higher ground thick with hardwood trees, like an island in a marsh or the Everglades.",
+      "example": "The trail runs through a hammock of live oaks and cabbage palms."
+    },
+    {
+      "id": "w-swamp-cabbage",
+      "word": "swamp cabbage",
+      "means": "The tender heart of the cabbage palm, Florida's state tree, cooked up in old Florida kitchens.",
+      "example": "Grandpa used to cook swamp cabbage with a little salt pork."
+    },
+    {
+      "id": "w-halfback",
+      "word": "halfback",
+      "means": "A northerner who retired to Florida, then moved halfway back, usually to the Carolinas, Georgia or Tennessee.",
+      "example": "They're halfbacks now: Ohio to Naples, then up to the Carolina mountains."
+    },
+    {
+      "id": "w-cafecito",
+      "word": "cafecito",
+      "means": "A little cup of strong, sweet Cuban espresso, the fuel that runs Miami.",
+      "example": "It's three o'clock. Cafecito time."
+    },
+    {
+      "id": "w-ventanita",
+      "word": "ventanita",
+      "means": "The walk-up window at a Cuban café, where you order coffee and pastries without going inside.",
+      "example": "Meet me at the ventanita, I'll get the cafecitos."
+    },
+    {
+      "id": "w-chickee",
+      "word": "chickee",
+      "means": "An open-sided shelter on posts with a thatched palmetto roof, built by the Seminole and Miccosukee.",
+      "origin": "The word means “house” in Mikasuki and Creek, the languages of the Miccosukee and Seminole.",
+      "example": "We ate lunch in the shade of the chickee by the canal."
+    },
+    {
+      "id": "w-red-tide",
+      "word": "red tide",
+      "means": "A bloom of algae in the Gulf that kills fish and leaves beachgoers coughing.",
+      "example": "Skip the beach this week, red tide's in."
+    },
+    {
+      "id": "w-conch",
+      "word": "conch",
+      "means": "Someone born and raised in Key West. Move there and stay long enough, and you might be called a freshwater conch.",
+      "say": "konk",
+      "example": "She's a real conch: fourth generation on the island."
     }
   ]
 }

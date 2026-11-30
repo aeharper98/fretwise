@@ -25,13 +25,6 @@
       "example": "Crossing the Johnsons' pasture? Leave the gate the way you found it."
     },
     {
-      "id": "whiskey-water",
-      "text": "Whiskey's for drinking; water's for fighting over.",
-      "means": "In the dry West, water rights are worth a feud.",
-      "origin": "It's often credited to Mark Twain, but no one has found it in anything he wrote.",
-      "example": "The ditch company meeting got loud. Whiskey's for drinking; water's for fighting over."
-    },
-    {
       "id": "dry-heat",
       "text": "But it's a dry heat.",
       "means": "Arizona's answer to 115 degrees: at least it isn't humid.",
@@ -84,6 +77,142 @@
       "text": "We bagged a fourteener.",
       "means": "We climbed one of Colorado's peaks over 14,000 feet.",
       "example": "Up at three, on top by nine. We bagged a fourteener."
+    },
+    {
+      "id": "water-uphill-money",
+      "text": "Water flows uphill toward money.",
+      "means": "In the dry West, water goes wherever the money is, even if it takes pumps and canals to get it there.",
+      "origin": "A Western water saying that Marc Reisner's 1986 book “Cadillac Desert” made famous.",
+      "example": "They're piping it two hundred miles to the new subdivisions, because water flows uphill toward money."
+    },
+    {
+      "id": "cowboy-christmas",
+      "text": "It's Cowboy Christmas.",
+      "means": "The rodeo rush around the Fourth of July, when cowboys can hit a rodeo nearly every day and win a big share of the year's prize money.",
+      "example": "Prescott, Greeley, Cody, then Livingston: it's Cowboy Christmas."
+    },
+    {
+      "id": "size-of-his-spread",
+      "text": "Never ask a man the size of his spread.",
+      "means": "Ranch manners: how much land or cattle someone has is as private as their bank account.",
+      "example": "Don't ask him how many head he runs. Never ask a man the size of his spread."
+    },
+    {
+      "id": "greatest-snow",
+      "text": "The Greatest Snow on Earth.",
+      "means": "Utah's boast about its light, dry powder, right there on its license plates.",
+      "origin": "A Utah ski slogan since about 1960. The state trademarked it and won a fight over it with the circus, home of “The Greatest Show on Earth.”",
+      "example": "Two feet of fresh powder in Little Cottonwood. The Greatest Snow on Earth."
+    },
+    {
+      "id": "happy-trails",
+      "text": "Happy trails!",
+      "means": "Goodbye, and good luck on the road ahead.",
+      "origin": "Roy Rogers' sign-off, and the theme song Dale Evans wrote for their show.",
+      "example": "Thanks for stopping by, and happy trails!"
+    },
+    {
+      "id": "land-of-enchantment",
+      "text": "Welcome to the Land of Enchantment.",
+      "means": "Welcome to New Mexico. The nickname is on every license plate.",
+      "example": "Red rock, blue sky and green chile: welcome to the Land of Enchantment."
+    }
+  ],
+  "words": [
+    {
+      "id": "w-wash",
+      "word": "wash",
+      "means": "A dry streambed that can turn into a raging river in minutes when it storms.",
+      "where": "Arizona and the desert Southwest. In New Mexico it's an arroyo.",
+      "example": "Don't try to cross the wash when it's running."
+    },
+    {
+      "id": "w-monsoon",
+      "word": "monsoon",
+      "means": "The summer storm season, when afternoon thunderstorms, dust and flash floods break the desert heat.",
+      "where": "Arizona and New Mexico, from about mid-June through September.",
+      "example": "Smell that wet creosote? Monsoon's here."
+    },
+    {
+      "id": "w-haboob",
+      "word": "haboob",
+      "means": "A towering wall of dust pushed ahead of a summer thunderstorm.",
+      "where": "Phoenix and the Arizona desert.",
+      "origin": "An Arabic word for the dust storms of Sudan.",
+      "example": "Pull off the road and turn off your lights, there's a haboob coming."
+    },
+    {
+      "id": "w-javelina",
+      "word": "javelina",
+      "means": "A wild, pig-like animal of the desert. It looks like a pig, but it isn't one.",
+      "where": "Southern Arizona, New Mexico and West Texas.",
+      "say": "hah-vuh-LEE-nuh",
+      "example": "The javelinas got into the trash again."
+    },
+    {
+      "id": "w-farolito",
+      "word": "farolito",
+      "means": "A small paper bag lantern, weighted with sand and lit by a candle, set out by the hundreds on Christmas Eve.",
+      "where": "Northern New Mexico. Around Albuquerque many call them luminarias, and the argument never ends.",
+      "example": "Let's walk Canyon Road and see the farolitos."
+    },
+    {
+      "id": "w-sopaipilla",
+      "word": "sopaipilla",
+      "means": "A puffy pillow of fried dough, torn open and drizzled with honey.",
+      "where": "New Mexico, where it often comes with the meal.",
+      "say": "soh-pie-PEE-yah",
+      "example": "Save room for the sopaipillas."
+    },
+    {
+      "id": "w-fry-sauce",
+      "word": "fry sauce",
+      "means": "Ketchup and mayonnaise stirred into a pink dip for French fries.",
+      "where": "Utah, and over into Idaho.",
+      "example": "Extra fry sauce, please."
+    },
+    {
+      "id": "w-funeral-potatoes",
+      "word": "funeral potatoes",
+      "means": "A cheesy potato casserole with a crunchy cornflake top, served after funerals and at every big family dinner.",
+      "where": "Utah.",
+      "example": "Who's bringing the funeral potatoes to the reunion?"
+    },
+    {
+      "id": "w-utah-scone",
+      "word": "scone",
+      "means": "Fried dough, puffy and golden, served with honey butter. Nothing like an English scone.",
+      "where": "Utah.",
+      "example": "Let's pick up scones and honey butter on the way home."
+    },
+    {
+      "id": "w-borrow-pit",
+      "word": "borrow pit",
+      "means": "The ditch along a country road, where dirt was dug out, or “borrowed,” to build up the road. Plenty of folks say “bar pit.”",
+      "where": "The Rocky Mountain West.",
+      "example": "Hit a patch of ice and ended up in the borrow pit."
+    },
+    {
+      "id": "w-swamp-cooler",
+      "word": "swamp cooler",
+      "means": "An evaporative cooler: a fan blowing through wet pads. It works wonders where the air is dry.",
+      "where": "The dry West.",
+      "example": "Turn on the swamp cooler and open a window."
+    },
+    {
+      "id": "w-front-range",
+      "word": "the Front Range",
+      "means": "The first wall of the Rockies rising from the plains, and the string of cities along its foot, from Fort Collins to Colorado Springs.",
+      "where": "Colorado.",
+      "example": "Half the Front Range is on I-70 every Saturday morning in ski season."
+    },
+    {
+      "id": "w-buckaroo",
+      "word": "buckaroo",
+      "means": "A cowboy, especially one who works the big open ranges of the Great Basin.",
+      "where": "Nevada, eastern Oregon and southern Idaho.",
+      "origin": "From Spanish “vaquero,” cowboy.",
+      "example": "He's been a buckaroo for the same outfit for thirty years."
     }
   ]
 }

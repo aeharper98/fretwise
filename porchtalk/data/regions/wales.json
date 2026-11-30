@@ -9,7 +9,7 @@
       "id": "tidy",
       "text": "Tidy!",
       "means": "Great; lovely; just right.",
-      "example": "Chips and a pint? Tidy."
+      "example": "Chips and gravy? Tidy."
     },
     {
       "id": "now-in-a-minute",
@@ -43,6 +43,164 @@
       "means": "Thank you, in Welsh.",
       "say": "DEE-olch",
       "example": "Diolch, see you next week."
+    },
+    {
+      "id": "shwmae",
+      "text": "Shwmae!",
+      "means": "Hi! How's it going? In North Wales it's “Su'mae.”",
+      "say": "shoo-MY",
+      "example": "Shwmae! Long time no see."
+    },
+    {
+      "id": "bore-da",
+      "text": "Bore da!",
+      "means": "Good morning! In Welsh.",
+      "say": "BOR-eh dah",
+      "example": "Bore da! Lovely morning for it."
+    },
+    {
+      "id": "nos-da",
+      "text": "Nos da.",
+      "means": "Good night. In Welsh.",
+      "say": "nohs dah",
+      "example": "Nos da, cariad. Sleep well."
+    },
+    {
+      "id": "hwyl-fawr",
+      "text": "Hwyl fawr!",
+      "means": "Goodbye! All the best! “Hwyl” means fun and good spirits, and even a boat's sail.",
+      "say": "HOO-il vowr",
+      "example": "Hwyl fawr! Safe home."
+    },
+    {
+      "id": "croeso-i-gymru",
+      "text": "Croeso i Gymru.",
+      "means": "Welcome to Wales.",
+      "say": "CROY-so ee GUM-ree",
+      "where": "On the signs as you cross the border.",
+      "example": "There's the sign, kids: Croeso i Gymru!"
+    },
+    {
+      "id": "cymru-am-byth",
+      "text": "Cymru am byth!",
+      "means": "Wales forever!",
+      "say": "KUM-ree am bith",
+      "example": "Kick-off in five minutes. Cymru am byth!"
+    },
+    {
+      "id": "cenedl-heb-iaith",
+      "text": "Cenedl heb iaith, cenedl heb galon.",
+      "means": "A people that loses its language loses its heart. A much-loved Welsh proverb.",
+      "literal": "A nation without a language, a nation without a heart.",
+      "example": "We send the kids to the Welsh school. Cenedl heb iaith, cenedl heb galon."
+    },
+    {
+      "id": "theres-lovely",
+      "text": "There's lovely!",
+      "means": "How lovely! Welsh English often starts its compliments with “there's.”",
+      "example": "You brought a cake? There's lovely."
+    }
+  ],
+  "words": [
+    {
+      "id": "w-cariad",
+      "word": "cariad",
+      "means": "Love; darling. Said to sweethearts, children and friends alike.",
+      "say": "KAR-yad",
+      "example": "Come on, cariad, time for bed."
+    },
+    {
+      "id": "w-bach",
+      "word": "bach",
+      "means": "Little; said with love after a name, like “Dai bach.” After a girl's name it becomes “fach.”",
+      "say": "bahch, with the ch of “loch”",
+      "example": "Don't cry, Huw bach, it's only a scratch."
+    },
+    {
+      "id": "w-hiraeth",
+      "word": "hiraeth",
+      "means": "A deep longing for home, for Wales, or for a time and place you can't go back to.",
+      "say": "HEER-eyeth",
+      "example": "Every time I hear a male voice choir, the hiraeth gets me."
+    },
+    {
+      "id": "w-twp",
+      "word": "twp",
+      "means": "Daft; a bit silly.",
+      "say": "toop, with the short oo of “book”",
+      "example": "Don't be twp, you can't go out in this rain without a coat."
+    },
+    {
+      "id": "w-daps",
+      "word": "daps",
+      "means": "Trainers, or canvas plimsolls.",
+      "example": "Don't forget your daps for PE.",
+      "where": "South Wales, and the West Country of England."
+    },
+    {
+      "id": "w-tamping",
+      "word": "tamping",
+      "means": "Furious; hopping mad.",
+      "example": "He was tamping when they called the match off.",
+      "where": "South Wales."
+    },
+    {
+      "id": "w-chopsy",
+      "word": "chopsy",
+      "means": "Mouthy; full of back-chat.",
+      "example": "Don't you get chopsy with me, young lady.",
+      "where": "South Wales."
+    },
+    {
+      "id": "w-butt",
+      "word": "butt",
+      "means": "Mate; pal; friend. Usually in “Alright, butt?”",
+      "example": "Alright, butt? Haven't seen you in ages.",
+      "where": "The South Wales Valleys and Swansea."
+    },
+    {
+      "id": "w-ych-a-fi",
+      "word": "ych a fi",
+      "means": "Yuck! Ugh! That's disgusting.",
+      "say": "UCH-a-vee, with the ch of “loch”",
+      "example": "Ych a fi, there's a slug in the lettuce."
+    },
+    {
+      "id": "w-bara-brith",
+      "word": "bara brith",
+      "means": "A fruit loaf made with dried fruit soaked in tea, sliced and buttered.",
+      "say": "BAH-ra breeth",
+      "example": "Have another slice of bara brith with your tea.",
+      "literal": "speckled bread"
+    },
+    {
+      "id": "w-araf",
+      "word": "araf",
+      "means": "Slow. It's painted in big letters on Welsh roads, next to SLOW.",
+      "say": "AH-rav",
+      "example": "See ARAF on the road? Slow down, there's a school."
+    },
+    {
+      "id": "w-paned",
+      "word": "paned",
+      "means": "A cuppa. It's short for cwpanaid, a cupful; in the far north it's panad.",
+      "say": "PAN-ed",
+      "example": "Kettle's just boiled. Paned?"
+    },
+    {
+      "id": "w-popty-ping",
+      "word": "popty ping",
+      "means": "A microwave, jokingly: the oven that goes ping. The proper Welsh word is meicrodon.",
+      "say": "POP-tee ping",
+      "example": "Stick your dinner in the popty ping for two minutes.",
+      "literal": "ping oven"
+    },
+    {
+      "id": "w-eisteddfod",
+      "word": "eisteddfod",
+      "means": "A festival of Welsh music, poetry and competition. The National Eisteddfod moves around Wales each August.",
+      "say": "eye-STETH-vod",
+      "example": "Our Cerys is singing at the Eisteddfod this year."
     }
   ]
 }

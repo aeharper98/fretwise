@@ -79,6 +79,124 @@
       "text": "Everything's bigger in Texas.",
       "means": "Texas does it larger: portions, trucks, belt buckles, sky.",
       "example": "That steak hangs off the plate. Everything's bigger in Texas."
+    },
+    {
+      "id": "boots-in-the-oven",
+      "text": "You can put your boots in the oven, but that don't make 'em biscuits.",
+      "means": "Calling a thing something else doesn't change what it is.",
+      "example": "Call that truck a classic all you want. You can put your boots in the oven, but that don't make 'em biscuits.",
+      "also": ["south"]
+    },
+    {
+      "id": "north-pole-barbed-wire",
+      "text": "Nothing between us and the North Pole but a barbed-wire fence.",
+      "means": "When a norther blows in, there's nothing on the open plains to stop it.",
+      "example": "Feel that wind? Nothing between us and the North Pole but a barbed-wire fence."
+    },
+    {
+      "id": "stars-at-night",
+      "text": "The stars at night are big and bright...",
+      "means": "The start of a Texas singalong. Everybody claps four times, then sings “deep in the heart of Texas.”",
+      "origin": "From “Deep in the Heart of Texas,” a 1941 song by June Hershey and Don Swander.",
+      "example": "Somebody started “The stars at night” and the whole stadium clapped along."
+    },
+    {
+      "id": "dance-with-who-brung-you",
+      "text": "Dance with the one that brung you.",
+      "means": "Stay loyal to the people, and the plan, that got you this far.",
+      "example": "Don't change the recipe now. Dance with the one that brung you.",
+      "also": ["south"]
+    },
+    {
+      "id": "whole-other-country",
+      "text": "It's like a whole other country.",
+      "means": "Texas is big enough, and different enough, to feel like its own nation. From 1836 to 1845, it was one.",
+      "origin": "An old state tourism slogan.",
+      "example": "Twelve hours of driving and we're still in Texas. It's like a whole other country."
+    }
+  ],
+  "words": [
+    {
+      "id": "w-feeder-road",
+      "word": "feeder road",
+      "means": "The frontage road that runs alongside a freeway.",
+      "where": "Houston. In the rest of Texas it's more often the access road or service road.",
+      "example": "Freeway's jammed, just take the feeder road."
+    },
+    {
+      "id": "w-blue-norther",
+      "word": "blue norther",
+      "means": "A fast cold front that barrels down from the north under a blue-black sky. Shirtsleeves at lunch, coats by supper.",
+      "example": "It was eighty degrees at noon, then a blue norther blew in."
+    },
+    {
+      "id": "w-howdy",
+      "word": "howdy",
+      "means": "Hello. It started out as “how d'ye do?”",
+      "where": "Texas and the West. It's the official greeting at Texas A&M.",
+      "example": "Howdy, y'all, come on in."
+    },
+    {
+      "id": "w-bar-ditch",
+      "word": "bar ditch",
+      "means": "The ditch along the side of a country road. It's a “borrow ditch”: the dirt was borrowed from it to build up the road.",
+      "example": "He missed the turn and slid into the bar ditch."
+    },
+    {
+      "id": "w-tank",
+      "word": "tank",
+      "means": "A stock pond, dug or dammed for cattle to drink from.",
+      "example": "Catch anything in the tank this morning?"
+    },
+    {
+      "id": "w-kolache",
+      "word": "kolache",
+      "means": "A soft, sweet Czech pastry with fruit or cream cheese in the middle. Texans call the sausage-filled kind a kolache too, though Czech Texans call that one a klobasnek.",
+      "where": "Brought by Czech settlers to Central Texas, and now sold at doughnut shops across the state.",
+      "say": "koh-LAH-chee",
+      "example": "Grab a dozen kolaches for the road."
+    },
+    {
+      "id": "w-breakfast-taco",
+      "word": "breakfast taco",
+      "means": "A warm flour tortilla wrapped around eggs, potatoes, bacon, chorizo or beans. It's how much of Texas eats breakfast.",
+      "where": "Austin and San Antonio both claim they do it best.",
+      "example": "Two bean-and-cheese breakfast tacos and a coffee, please."
+    },
+    {
+      "id": "w-caliche",
+      "word": "caliche",
+      "means": "A hard, chalky layer just under the soil in South and West Texas, dug up to surface country roads.",
+      "say": "kuh-LEE-chee",
+      "example": "The ranch road's just caliche, so take it slow."
+    },
+    {
+      "id": "w-farm-to-market-road",
+      "word": "farm-to-market road",
+      "means": "One of the numbered country highways that crisscross rural Texas, signed “FM.” They were built to get crops from the farm to town.",
+      "example": "Take the farm-to-market road past the water tower."
+    },
+    {
+      "id": "w-chicken-fried-steak",
+      "word": "chicken-fried steak",
+      "means": "A thin beef steak breaded and fried like chicken, then smothered in cream gravy.",
+      "where": "Texas and Oklahoma. It's part of Oklahoma's official state meal.",
+      "example": "That chicken-fried steak hangs off both sides of the plate.",
+      "also": ["plains"]
+    },
+    {
+      "id": "w-tex-mex",
+      "word": "Tex-Mex",
+      "means": "Texas's own Mexican American cooking: enchiladas in chili gravy, crispy tacos, fajitas, chips and salsa.",
+      "example": "Friday night means Tex-Mex and a big basket of chips."
+    },
+    {
+      "id": "w-mijo",
+      "word": "mijo",
+      "means": "“My son,” from Spanish “mi hijo.” Said fondly to any boy or young man; for a girl it's mija.",
+      "where": "South and West Texas, and Mexican American families across the Southwest.",
+      "say": "MEE-ho",
+      "example": "Mijo, come eat before it gets cold."
     }
   ]
 }

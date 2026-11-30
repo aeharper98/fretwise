@@ -55,6 +55,141 @@
       "text": "He lives out in the Bush.",
       "means": "He lives in rural Alaska, off the road system.",
       "example": "Groceries go out to the Bush by small plane."
+    },
+    {
+      "id": "north-to-the-future",
+      "text": "North to the Future.",
+      "means": "Alaska's state motto.",
+      "origin": "Chosen in 1967, a hundred years after the United States bought Alaska from Russia.",
+      "example": "Grandpa came up to work on the pipeline and never left. North to the Future."
+    },
+    {
+      "id": "last-frontier",
+      "text": "Welcome to the Last Frontier.",
+      "means": "Alaska's nickname, on its license plates: big, wild and mostly roadless.",
+      "example": "No road to the next town, just planes and boats. Welcome to the Last Frontier."
+    },
+    {
+      "id": "mosquito-state-bird",
+      "text": "The mosquito is the state bird.",
+      "means": "An Alaska summer joke: there are that many, and they're that big. The real state bird is the willow ptarmigan.",
+      "example": "Bring the bug spray, the mosquito is the state bird."
+    },
+    {
+      "id": "plug-in-the-car",
+      "text": "Don't forget to plug in the car.",
+      "means": "In deep cold, cars get plugged into an outlet overnight so an engine heater keeps them able to start.",
+      "example": "It's going to thirty below tonight, so don't forget to plug in the car.",
+      "also": [
+        "uppermidwest",
+        "canada"
+      ]
+    },
+    {
+      "id": "gaining-daylight",
+      "text": "We're gaining daylight!",
+      "means": "After the winter solstice, Alaskans count every minute of light coming back.",
+      "example": "Five more minutes of light than yesterday. We're gaining daylight!"
+    },
+    {
+      "id": "midnight-sun",
+      "text": "Land of the Midnight Sun.",
+      "means": "Alaska in summer, when the sun barely sets, and up north it doesn't set at all.",
+      "example": "It's eleven at night and we're still mowing the lawn. Land of the Midnight Sun."
+    },
+    {
+      "id": "sewards-folly",
+      "text": "Seward's Folly.",
+      "means": "What some critics called the 1867 purchase of Alaska from Russia, for $7.2 million, about two cents an acre.",
+      "example": "Two cents an acre for all this? Some Seward's Folly."
+    }
+  ],
+  "words": [
+    {
+      "id": "w-cache",
+      "word": "cache",
+      "means": "A little storage shed up on tall poles, out of reach of bears and other hungry animals.",
+      "say": "cash",
+      "example": "Put the moose meat up in the cache."
+    },
+    {
+      "id": "w-mukluks",
+      "word": "mukluks",
+      "means": "Soft, warm winter boots of sealskin or caribou hide, made in the Alaska Native tradition.",
+      "origin": "From the Yup'ik word for the bearded seal.",
+      "example": "She sewed these mukluks herself, beadwork and all."
+    },
+    {
+      "id": "w-qiviut",
+      "word": "qiviut",
+      "means": "The soft underwool of the muskox, warmer than sheep's wool and knitted into treasured hats and scarves.",
+      "say": "KIV-ee-oot",
+      "example": "That qiviut scarf cost a fortune, but I'm never cold."
+    },
+    {
+      "id": "w-ulu",
+      "word": "ulu",
+      "means": "A knife with a curved, half-moon blade and a handle on top, made for cutting fish, meat and most everything else.",
+      "say": "OO-loo",
+      "example": "Hand me the ulu and I'll cut up the salmon."
+    },
+    {
+      "id": "w-kuspuk",
+      "word": "kuspuk",
+      "means": "A hooded overshirt with a big front pocket, often sewn from bright calico, from the Yup'ik tradition.",
+      "example": "Grandma sewed me a new kuspuk for the holidays."
+    },
+    {
+      "id": "w-musher",
+      "word": "musher",
+      "means": "A dog-sled driver. Mushers mostly shout “Hike!” to get the team going, not “Mush!”",
+      "example": "She's run the Iditarod twice, so she's a real musher."
+    },
+    {
+      "id": "w-ice-fog",
+      "word": "ice fog",
+      "means": "A fog of tiny ice crystals that hangs over town when it's colder than about thirty below.",
+      "where": "Fairbanks and the Interior.",
+      "example": "The ice fog's so thick downtown you can barely see the stoplights."
+    },
+    {
+      "id": "w-dipnetting",
+      "word": "dipnetting",
+      "means": "Scooping salmon out of the river with a big net on a long pole. Only Alaska residents can do it.",
+      "where": "The Kenai and Kasilof rivers, every summer.",
+      "example": "We went dipnetting and filled the freezer for winter."
+    },
+    {
+      "id": "w-combat-fishing",
+      "word": "combat fishing",
+      "means": "Fishing shoulder to shoulder with a crowd when the salmon are running, every cast a near miss.",
+      "where": "The Russian and Kenai rivers on the Kenai Peninsula.",
+      "example": "The reds are in, so it's combat fishing on the Russian this weekend."
+    },
+    {
+      "id": "w-the-slope",
+      "word": "the Slope",
+      "means": "The North Slope, the oil fields up by the Arctic Ocean around Prudhoe Bay.",
+      "example": "He works on the Slope, two weeks on and two weeks off."
+    },
+    {
+      "id": "w-pfd",
+      "word": "PFD",
+      "means": "The Permanent Fund Dividend, the yearly check most Alaskans get from the state's oil savings.",
+      "origin": "Paid out every year since 1982.",
+      "example": "We'll fix the truck when the PFD comes in."
+    },
+    {
+      "id": "w-freeze-up",
+      "word": "freeze-up",
+      "means": "The time in fall when the rivers and lakes ice over. The opposite of breakup.",
+      "example": "We can't get out to the cabin till after freeze-up."
+    },
+    {
+      "id": "w-bunny-boots",
+      "word": "bunny boots",
+      "means": "Big, white, puffy rubber boots from the military, about the warmest thing you can wear in deep cold.",
+      "example": "Forty below? Get your bunny boots on."
     }
   ]
 }

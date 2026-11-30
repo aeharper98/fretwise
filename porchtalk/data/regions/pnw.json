@@ -30,7 +30,9 @@
       "text": "Kinda spendy.",
       "means": "Expensive.",
       "example": "Twelve dollars for toast? Kinda spendy.",
-      "also": ["uppermidwest"]
+      "also": [
+        "uppermidwest"
+      ]
     },
     {
       "id": "seattle-freeze",
@@ -57,6 +59,143 @@
       "text": "Nobody here uses an umbrella.",
       "means": "Locals just pull up a hood; umbrellas mark you as a visitor.",
       "example": "Put that umbrella away, it's only drizzling."
+    },
+    {
+      "id": "or-uh-gun",
+      "text": "It's Or-uh-gun, not Or-ee-gone.",
+      "means": "How to say Oregon, as any Oregonian will gladly tell you.",
+      "example": "You're not from here, huh? It's Or-uh-gun."
+    },
+    {
+      "id": "rip-city",
+      "text": "Rip City!",
+      "means": "Portland! The Trail Blazers' cheer, and now a nickname for the whole city.",
+      "origin": "Blazers announcer Bill Schonely shouted it after a long shot in the team's first season, 1970–71.",
+      "example": "Blazers by twenty. Rip City!"
+    },
+    {
+      "id": "dont-tan-rust",
+      "text": "Oregonians don't tan. We rust.",
+      "means": "A joke about how much it rains west of the Cascades.",
+      "example": "Pale in August? Oregonians don't tan. We rust."
+    },
+    {
+      "id": "see-the-mountain",
+      "text": "If you can see the mountain, it's going to rain.",
+      "means": "And if you can't see it, it's already raining. A Seattle joke about Mount Rainier.",
+      "example": "Look, Rainier's out, and if you can see the mountain, it's going to rain."
+    },
+    {
+      "id": "spo-kan",
+      "text": "It's Spo-KAN, not Spo-KANE.",
+      "means": "How to say Spokane: it rhymes with “can.”",
+      "example": "Welcome to Spokane, which rhymes with “can,” not “cane.”"
+    },
+    {
+      "id": "evergreen-state",
+      "text": "Welcome to the Evergreen State.",
+      "means": "Welcome to Washington, green all year with fir, cedar and hemlock.",
+      "example": "Rain all winter and green all year: welcome to the Evergreen State."
+    },
+    {
+      "id": "emerald-city",
+      "text": "Welcome to the Emerald City.",
+      "means": "Welcome to Seattle, green even in January.",
+      "origin": "Seattle's tourism promoters picked the nickname in a contest in the early 1980s.",
+      "example": "Mossy roofs, evergreen hills and a ferry in the rain: welcome to the Emerald City."
+    }
+  ],
+  "words": [
+    {
+      "id": "w-geoduck",
+      "word": "geoduck",
+      "means": "A giant clam with a neck so long it can't pull it into its shell.",
+      "where": "Puget Sound and the Washington coast.",
+      "origin": "From Lushootseed, a Native language of Puget Sound.",
+      "say": "GOO-ee-duck",
+      "example": "We dug a geoduck at low tide and it squirted me right in the face."
+    },
+    {
+      "id": "w-the-sound",
+      "word": "the Sound",
+      "means": "Puget Sound, the long arm of the sea that Seattle, Tacoma and Olympia sit on.",
+      "example": "We took the ferry across the Sound to Bainbridge."
+    },
+    {
+      "id": "w-pineapple-express",
+      "word": "Pineapple Express",
+      "means": "A warm, soaking storm that streams in from near Hawaiʻi, melting mountain snow and swelling the rivers.",
+      "example": "There's a Pineapple Express coming this weekend, so watch the rivers.",
+      "also": [
+        "california"
+      ]
+    },
+    {
+      "id": "w-convergence-zone",
+      "word": "the convergence zone",
+      "means": "The band north of Seattle where winds split by the Olympic Mountains meet again and pile up showers.",
+      "where": "Puget Sound, usually around Everett.",
+      "example": "Sunny in Seattle and pouring in Everett: that's the convergence zone."
+    },
+    {
+      "id": "w-cascade-curtain",
+      "word": "the Cascade Curtain",
+      "means": "The Cascade Mountains as a dividing line: the rainy, crowded west side and the dry, wide-open east side, which see things very differently.",
+      "example": "Moving from Seattle to Yakima is a trip across the Cascade Curtain."
+    },
+    {
+      "id": "w-stumptown",
+      "word": "Stumptown",
+      "means": "Portland, Oregon.",
+      "origin": "Early Portland cleared its forest so fast that tree stumps were left standing in the streets.",
+      "example": "Back in Stumptown, and it's drizzling, of course."
+    },
+    {
+      "id": "w-sasquatch",
+      "word": "Sasquatch",
+      "means": "Bigfoot, the big, hairy creature said to roam the Northwest woods.",
+      "origin": "From Halkomelem, a Native language of southern British Columbia.",
+      "example": "Those big footprints by the creek were probably an elk, or maybe Sasquatch."
+    },
+    {
+      "id": "w-tolo",
+      "word": "tolo",
+      "means": "A school dance where the girls ask the boys, called a Sadie Hawkins dance elsewhere.",
+      "where": "Washington and Oregon.",
+      "example": "She asked him to tolo with a sign taped to his locker."
+    },
+    {
+      "id": "w-the-eastside",
+      "word": "the Eastside",
+      "means": "Bellevue, Redmond, Kirkland and the other towns across Lake Washington from Seattle.",
+      "example": "She lives on the Eastside and takes the bridge into Seattle every day."
+    },
+    {
+      "id": "w-marionberry",
+      "word": "marionberry",
+      "means": "A plump, tangy blackberry bred in Oregon and baked into pies and jams all over the state.",
+      "origin": "Named for Marion County, Oregon.",
+      "example": "Get a slice of the marionberry pie, it's the best thing on the menu."
+    },
+    {
+      "id": "w-the-gorge",
+      "word": "the Gorge",
+      "means": "The Columbia River Gorge, the deep, windy canyon the river cuts through the Cascades between Oregon and Washington.",
+      "example": "We drove out the Gorge to see the waterfalls."
+    },
+    {
+      "id": "w-willamette",
+      "word": "Willamette",
+      "means": "The river that runs through Portland, and the green valley of farms it drains.",
+      "say": "wil-AM-it",
+      "example": "We kayaked the Willamette right through downtown."
+    },
+    {
+      "id": "w-seattle-dog",
+      "word": "Seattle dog",
+      "means": "A hot dog with cream cheese and grilled onions, sold from carts outside games and concerts.",
+      "where": "Seattle.",
+      "example": "Grab a Seattle dog on the way out of the stadium."
     }
   ]
 }

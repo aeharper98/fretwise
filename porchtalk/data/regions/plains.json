@@ -54,6 +54,136 @@
       "text": "Don't count your chickens before they hatch.",
       "means": "Don't count on something until it actually happens.",
       "example": "The rain's not here yet. Don't count your chickens before they hatch."
+    },
+    {
+      "id": "not-in-kansas-anymore",
+      "text": "We're not in Kansas anymore.",
+      "means": "We're somewhere strange and new.",
+      "origin": "Dorothy says it to Toto in The Wizard of Oz (1939), after the twister drops her in Oz.",
+      "example": "Twelve-dollar coffee? We're not in Kansas anymore."
+    },
+    {
+      "id": "ad-astra-per-aspera",
+      "text": "Ad astra per aspera.",
+      "means": "Reach high, even when the going's rough. It's Kansas's state motto.",
+      "literal": "To the stars through difficulties.",
+      "origin": "Kansas put it on its state seal in 1861, the year it became a state.",
+      "example": "Rough harvest this year, but ad astra per aspera."
+    },
+    {
+      "id": "wind-sweepin-down",
+      "text": "Where the wind comes sweepin' down the plain.",
+      "means": "Oklahoma, as its state song tells it.",
+      "origin": "From the title song of Rodgers and Hammerstein's 1943 musical Oklahoma!, now the official state song.",
+      "example": "Hold onto your hat. This is where the wind comes sweepin' down the plain."
+    },
+    {
+      "id": "rain-follows-the-plow",
+      "text": "Rain follows the plow.",
+      "means": "An old promise that plowing up the plains would bring more rain. It didn't.",
+      "origin": "Land boosters spread the idea in the late 1800s to draw settlers west. The droughts that followed proved them wrong.",
+      "example": "They came out believing rain follows the plow. The dry years taught them otherwise."
+    },
+    {
+      "id": "million-dollar-rain",
+      "text": "That was a million-dollar rain.",
+      "means": "A good, soaking rain right when the crops needed it.",
+      "example": "An inch and a half overnight, right as the wheat's heading out. That was a million-dollar rain."
+    },
+    {
+      "id": "dirty-thirties",
+      "text": "Back in the Dirty Thirties...",
+      "means": "The 1930s, when drought and dust storms stripped the topsoil off the plains.",
+      "example": "Great-grandpa's family hung on through the Dirty Thirties."
+    },
+    {
+      "id": "go-big-red",
+      "text": "Go Big Red!",
+      "means": "Go Huskers! On a fall Saturday in Lincoln, the stadium is a sea of red.",
+      "where": "Nebraska.",
+      "example": "Go Big Red! Kickoff's at eleven."
+    }
+  ],
+  "words": [
+    {
+      "id": "w-shelterbelt",
+      "word": "shelterbelt",
+      "means": "Long rows of trees planted to break the wind and hold the soil.",
+      "origin": "During the Dust Bowl of the 1930s, the government planted thousands of miles of them across the plains.",
+      "example": "Park on the south side of the shelterbelt, out of the wind."
+    },
+    {
+      "id": "w-section",
+      "word": "section",
+      "means": "A square mile of land, 640 acres. Country roads follow the section lines, a mile apart.",
+      "example": "They farm two sections west of town."
+    },
+    {
+      "id": "w-custom-cutter",
+      "word": "custom cutter",
+      "means": "A harvest crew that follows the wheat north each summer, from Texas up through the Dakotas, cutting grain for hire.",
+      "example": "The custom cutters pulled in last night, so we start Monday."
+    },
+    {
+      "id": "w-bierock",
+      "word": "bierock",
+      "means": "A soft bun stuffed with seasoned ground beef, cabbage and onion.",
+      "where": "Kansas. In Nebraska, the same thing is a runza.",
+      "origin": "Volga Germans, German-speaking farmers who came from Russia, brought them to the plains.",
+      "example": "The church is selling bierocks for the youth trip."
+    },
+    {
+      "id": "w-ground-blizzard",
+      "word": "ground blizzard",
+      "means": "Wind whipping snow that's already down into a whiteout, even under a clear sky.",
+      "example": "No new snow, but there's a ground blizzard out on the highway."
+    },
+    {
+      "id": "w-black-blizzard",
+      "word": "black blizzard",
+      "means": "A dust storm so thick it turns day to night.",
+      "origin": "From the Dust Bowl of the 1930s. The worst came on Black Sunday, April 14, 1935.",
+      "example": "Grandma remembered a black blizzard so dark the chickens went to roost at noon."
+    },
+    {
+      "id": "w-elevator",
+      "word": "elevator",
+      "means": "The grain elevator by the railroad tracks, where farmers haul their wheat. Usually the tallest thing in town.",
+      "example": "You can see the elevator ten miles before you get to town."
+    },
+    {
+      "id": "w-gumbo-mud",
+      "word": "gumbo",
+      "means": "Sticky clay mud that balls up on boots and tires after a rain.",
+      "example": "Stay off the dirt roads till they dry. They're pure gumbo."
+    },
+    {
+      "id": "w-chili-cinnamon-rolls",
+      "word": "chili and cinnamon rolls",
+      "means": "A bowl of chili with a cinnamon roll on the side. It sounds odd elsewhere, but it's a school-lunch classic here.",
+      "where": "Nebraska and Kansas.",
+      "example": "Thursday is chili and cinnamon rolls in the cafeteria."
+    },
+    {
+      "id": "w-chislic",
+      "word": "chislic",
+      "means": "Cubes of lamb, mutton or beef, fried or grilled and eaten off toothpicks, often with saltines.",
+      "where": "South Dakota, where it's the official state nosh.",
+      "example": "Order a basket of chislic for the table."
+    },
+    {
+      "id": "w-kuchen",
+      "word": "kuchen",
+      "means": "A German custard pie on a sweet-dough crust, often with peaches, apples or rhubarb.",
+      "where": "The Dakotas. It's South Dakota's official state dessert.",
+      "say": "KOO-ken",
+      "example": "Bring a kuchen to the church supper."
+    },
+    {
+      "id": "w-tornado-alley",
+      "word": "Tornado Alley",
+      "means": "The stretch of the plains, from North Texas up through Oklahoma, Kansas and Nebraska, famous for its tornadoes.",
+      "example": "Welcome to Tornado Alley. Know where your basement is."
     }
   ]
 }

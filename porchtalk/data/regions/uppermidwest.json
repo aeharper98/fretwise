@@ -76,6 +76,156 @@
       "text": "I'm from the Mitten.",
       "means": "I'm from Michigan. Hold up your hand and point to the town: the Lower Peninsula is shaped like a mitten.",
       "example": "Where in Michigan? Right about here, by my thumb."
+    },
+    {
+      "id": "long-goodbye",
+      "text": "Well, I s'pose we should get going.",
+      "means": "The start of a Minnesota goodbye: another hour of talk in the kitchen, at the door and in the driveway.",
+      "where": "Minnesota and all over the Midwest.",
+      "example": "Well, I s'pose we should get going, but did I tell you about Karen's new kitchen?",
+      "also": [
+        "midwest"
+      ]
+    },
+    {
+      "id": "go-pack-go",
+      "text": "Go Pack Go!",
+      "means": "Go, Green Bay Packers! Wisconsin's cheer on any fall Sunday.",
+      "where": "Wisconsin.",
+      "example": "Noon kickoff and brats on the grill. Go Pack Go!"
+    },
+    {
+      "id": "cold-enough-for-ya",
+      "text": "Cold enough for ya?",
+      "means": "Small talk on a bitter winter day, traded at the gas pump or the post office.",
+      "where": "Minnesota, where it's practically a greeting all winter.",
+      "example": "Twenty-two below this morning. Cold enough for ya?"
+    },
+    {
+      "id": "say-yah-to-da-up",
+      "text": "Say yah to da U.P., eh!",
+      "means": "Say yes to Michigan's Upper Peninsula, in Yooper talk.",
+      "origin": "A U.P. bumper sticker poking fun at the state's old tourism slogan, “Say Yes to Michigan.”",
+      "example": "Every truck at the gas station had the sticker: Say yah to da U.P., eh!"
+    },
+    {
+      "id": "ten-thousand-lakes",
+      "text": "Land of 10,000 Lakes.",
+      "means": "Minnesota, as its license plates say. The state actually counts nearly 12,000 lakes of ten acres or more.",
+      "example": "Land of 10,000 Lakes, and we still argue over which one has the best walleye."
+    },
+    {
+      "id": "dontcha-know",
+      "text": "...don'tcha know.",
+      "means": "A friendly tag at the end of a sentence, like “you know.” It isn't really a question.",
+      "where": "Minnesota, Wisconsin and the Dakotas. The 1996 movie “Fargo” is full of it.",
+      "example": "We got a foot of snow last night, don'tcha know."
+    }
+  ],
+  "words": [
+    {
+      "id": "w-bars",
+      "word": "bars",
+      "means": "Pan desserts cut into squares, like lemon bars or Special K bars. A potluck isn't complete without them.",
+      "where": "Minnesota and around the Upper Midwest.",
+      "example": "I'll bring a hotdish and a pan of bars."
+    },
+    {
+      "id": "w-lutefisk",
+      "word": "lutefisk",
+      "means": "Dried cod soaked in lye, rinsed for days and cooked until it's soft and jiggly, served with melted butter.",
+      "where": "Lutheran church suppers across Minnesota, Wisconsin and the Dakotas, every fall and winter.",
+      "origin": "A Norwegian and Swedish holiday dish brought over by immigrants.",
+      "say": "LOO-tuh-fisk",
+      "example": "Lutefisk supper at church Saturday, and there's meatballs too if you're not brave."
+    },
+    {
+      "id": "w-lefse",
+      "word": "lefse",
+      "means": "A soft Norwegian flatbread made with potatoes, rolled up with butter and sugar.",
+      "say": "LEF-suh",
+      "example": "Grandma's making lefse for Christmas, so clear off the counter."
+    },
+    {
+      "id": "w-booyah",
+      "word": "booyah",
+      "means": "A thick chicken and vegetable stew, cooked by the kettleful for church picnics and fundraisers.",
+      "where": "Green Bay and northeast Wisconsin, and parts of Minnesota.",
+      "origin": "Often traced to “bouillon” and the Belgian settlers around Green Bay, though that's not proven.",
+      "example": "Church booyah's Sunday, so bring your own pail."
+    },
+    {
+      "id": "w-cheese-curds",
+      "word": "cheese curds",
+      "means": "Fresh little nuggets of young cheddar that squeak against your teeth. Battered and fried, they're a fair-food favorite.",
+      "where": "Wisconsin and Minnesota.",
+      "example": "If they don't squeak, they're not fresh."
+    },
+    {
+      "id": "w-supper-club",
+      "word": "supper club",
+      "means": "An old-style family restaurant, often out by a lake or in the country, with relish trays, prime rib and a Friday fish fry.",
+      "where": "Wisconsin above all.",
+      "example": "We're taking Grandpa to the supper club for his birthday."
+    },
+    {
+      "id": "w-pasty",
+      "word": "pasty",
+      "means": "A hand pie of beef, potato, onion and rutabaga baked in a sturdy crust.",
+      "where": "Michigan's Upper Peninsula.",
+      "origin": "Brought by Cornish miners who came to work the copper and iron mines in the 1800s.",
+      "say": "PASS-tee",
+      "example": "Grab a pasty for the drive to Marquette."
+    },
+    {
+      "id": "w-michigan-left",
+      "word": "Michigan left",
+      "means": "To turn left, you drive through the intersection, U-turn at a gap in the median, then turn right.",
+      "where": "Michigan, where many divided roads ban left turns at the light.",
+      "example": "No left turn here, so take the Michigan left up ahead."
+    },
+    {
+      "id": "w-the-cities",
+      "word": "the Cities",
+      "means": "Minneapolis and Saint Paul, the Twin Cities.",
+      "where": "All over Minnesota, especially outside the metro.",
+      "example": "We're driving down to the Cities for the Twins game."
+    },
+    {
+      "id": "w-outstate",
+      "word": "outstate",
+      "means": "The parts of Minnesota outside the Twin Cities. Some prefer “Greater Minnesota.”",
+      "example": "She works in Minneapolis but grew up outstate, near Willmar."
+    },
+    {
+      "id": "w-the-range",
+      "word": "the Range",
+      "means": "Minnesota's Iron Range, the mining country up north around Hibbing and Eveleth.",
+      "example": "He grew up on the Range, so a little snow doesn't scare him."
+    },
+    {
+      "id": "w-kringle",
+      "word": "kringle",
+      "means": "A big, flaky oval Danish pastry with a fruit or nut filling.",
+      "where": "Racine, Wisconsin, and all over the state.",
+      "origin": "Danish immigrants brought it to Racine in the 1800s. Wisconsin made it the official state pastry in 2013.",
+      "example": "Pick up a pecan kringle for the office."
+    },
+    {
+      "id": "w-davenport",
+      "word": "davenport",
+      "means": "A sofa, especially to older folks.",
+      "example": "Grandpa's asleep on the davenport again.",
+      "also": [
+        "midwest"
+      ]
+    },
+    {
+      "id": "w-juicy-lucy",
+      "word": "Juicy Lucy",
+      "means": "A burger with the cheese sealed inside the patty. Let it cool, or the molten cheese will burn you.",
+      "where": "Minneapolis, where two old neighborhood spots both claim they invented it, and one spells it “Jucy.”",
+      "example": "Careful, that Juicy Lucy is still lava inside."
     }
   ]
 }

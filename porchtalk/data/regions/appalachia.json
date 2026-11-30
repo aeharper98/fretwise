@@ -116,6 +116,144 @@
       "text": "Scattered ever which way.",
       "means": "Scattered every direction at once.",
       "example": "The wind got the laundry and it went ever which way."
+    },
+    {
+      "id": "blackberry-winter",
+      "text": "Must be blackberry winter.",
+      "means": "A cold snap in late spring, right when the blackberries bloom.",
+      "where": "The mountains keep a whole calendar of these little winters: redbud winter, dogwood winter, blackberry winter.",
+      "example": "Get the quilts back out, it's blackberry winter.",
+      "also": ["south"]
+    },
+    {
+      "id": "comin-up-a-cloud",
+      "text": "It's comin' up a cloud.",
+      "means": "A storm is on its way.",
+      "example": "Get the wash off the line, it's comin' up a cloud.",
+      "also": ["south"]
+    },
+    {
+      "id": "i-swan",
+      "text": "Well, I swan!",
+      "means": "Well, I declare! A way of saying “I swear” without swearing.",
+      "example": "Well, I swan, look how tall you've gotten.",
+      "also": ["south"]
+    },
+    {
+      "id": "dont-gee-haw",
+      "text": "Those two just don't gee-haw.",
+      "means": "They don't get along or work well together.",
+      "origin": "“Gee” and “haw” are the calls that turn a mule or a team right and left. A pair that won't gee-haw won't pull together.",
+      "example": "Put them on different committees. They just don't gee-haw."
+    },
+    {
+      "id": "nary-a-one",
+      "text": "Nary a one.",
+      "means": "Not a single one.",
+      "origin": "“Nary” is an old running-together of “ne'er a,” never a.",
+      "example": "Fished all morning and caught nary a one.",
+      "also": ["south"]
+    },
+    {
+      "id": "country-roads",
+      "text": "Take me home, country roads.",
+      "means": "Take me home. It's the song West Virginians sing together, at home or far away.",
+      "origin": "John Denver's 1971 hit, written with Bill Danoff and Taffy Nivert. West Virginia made it an official state song in 2014.",
+      "example": "Last song of the night, and the whole room sang Country Roads."
+    },
+    {
+      "id": "montani-semper-liberi",
+      "text": "Montani semper liberi.",
+      "means": "Mountaineers are always free. It's West Virginia's state motto.",
+      "origin": "The first state legislature adopted it with the state seal in 1863, the year West Virginia became a state.",
+      "example": "Don't tell a West Virginian what to do. Montani semper liberi."
+    }
+  ],
+  "words": [
+    {
+      "id": "w-holler",
+      "word": "holler",
+      "means": "A narrow valley between steep hills, usually with a creek, a road and a few houses strung along it. It's the mountain way of saying “hollow.”",
+      "example": "They live way up the holler, past the church."
+    },
+    {
+      "id": "w-ramps",
+      "word": "ramps",
+      "means": "Wild leeks that come up in the mountain woods in early spring. They taste like onion and garlic together, and the smell lingers.",
+      "where": "West Virginia and the southern mountains, where towns and churches hold ramp suppers every spring.",
+      "example": "The fire hall's having its ramp supper Saturday."
+    },
+    {
+      "id": "w-sang",
+      "word": "sang",
+      "means": "Wild ginseng. Digging the roots to sell has paid many a mountain family's bills.",
+      "example": "Uncle Roy won't tell a soul where he goes sang digging."
+    },
+    {
+      "id": "w-leather-britches",
+      "word": "leather britches",
+      "means": "Green beans strung on thread and hung up to dry, then soaked and cooked slow in winter. Also called shuck beans.",
+      "example": "We strung leather britches on the porch all afternoon."
+    },
+    {
+      "id": "w-toboggan",
+      "word": "toboggan",
+      "means": "A knit winter cap.",
+      "where": "Appalachia and much of the South. Farther north, a toboggan is a sled.",
+      "example": "Put your toboggan on, it's cold out there.",
+      "also": ["south"]
+    },
+    {
+      "id": "w-branch",
+      "word": "branch",
+      "means": "A small stream, smaller than a creek.",
+      "where": "The South and the southern mountains. Farther north, a stream that size is a run or a brook.",
+      "example": "The kids are down at the branch catching crawdads.",
+      "also": ["south"]
+    },
+    {
+      "id": "w-bald",
+      "word": "bald",
+      "means": "A treeless mountaintop covered in grass or shrubs, with views for miles. Nobody knows for sure why they're bare.",
+      "where": "The southern Appalachians, like the grassy balds of Roan Mountain.",
+      "example": "We hiked up to the bald to watch the sun go down."
+    },
+    {
+      "id": "w-you-uns",
+      "word": "you'uns",
+      "means": "You all; more than one of you. It's “you ones,” run together.",
+      "where": "The mountains and the Ohio Valley. Pittsburgh's “yinz” grew out of the same word.",
+      "example": "Are you'uns coming to the singing Sunday?"
+    },
+    {
+      "id": "w-mamaw",
+      "word": "mamaw",
+      "means": "Grandma. Grandpa is Papaw.",
+      "where": "Most common in Appalachia, and heard all over the South.",
+      "example": "We're eating Sunday dinner at Mamaw and Papaw's.",
+      "also": ["south"]
+    },
+    {
+      "id": "w-snake-doctor",
+      "word": "snake doctor",
+      "means": "A dragonfly.",
+      "where": "The South and the Midland. Some folks say “snake feeder.”",
+      "example": "A snake doctor landed right on the end of my fishing pole.",
+      "also": ["south"]
+    },
+    {
+      "id": "w-mess-of",
+      "word": "a mess of",
+      "means": "Enough of something to cook for a meal: a mess of beans, greens or fish.",
+      "example": "Go pick us a mess of beans for supper.",
+      "also": ["south"]
+    },
+    {
+      "id": "w-decoration-day",
+      "word": "Decoration Day",
+      "means": "A Sunday when families gather at the old cemetery to clean the graves, lay flowers and share dinner on the grounds.",
+      "where": "Mountain churches and family cemeteries, each on its own day, mostly in late spring and summer.",
+      "example": "Decoration Day's the second Sunday in June, so bring flowers and a covered dish."
     }
   ]
 }

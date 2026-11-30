@@ -45,6 +45,157 @@
       "means": "It's freezing!",
       "example": "Moins trente ce matin. Il fait frette!",
       "where": "“Frette” is the Québécois way of saying “froid,” cold."
+    },
+    {
+      "id": "cest-pas-pire",
+      "text": "C'est pas pire.",
+      "means": "It's pretty good. Higher praise than it sounds.",
+      "say": "say pa PEER",
+      "literal": "It's not worse.",
+      "example": "How was the show? C'est pas pire!"
+    },
+    {
+      "id": "ca-va-bien-aller",
+      "text": "Ça va bien aller.",
+      "means": "It's going to be okay.",
+      "say": "sa va byen a-LAY",
+      "origin": "In spring 2020 it went up all over Québec on children's rainbow drawings in windows.",
+      "example": "Courage, ma belle. Ça va bien aller."
+    },
+    {
+      "id": "bottines-babines",
+      "text": "Les bottines suivent les babines.",
+      "means": "Actions should match the words; walk the talk.",
+      "literal": "The boots follow the lips.",
+      "example": "Promises are easy. Faut que les bottines suivent les babines."
+    },
+    {
+      "id": "tire-toi-une-buche",
+      "text": "Tire-toi une bûche!",
+      "means": "Pull up a chair and stay a while!",
+      "literal": "Pull yourself up a log!",
+      "example": "Entre, tire-toi une bûche, le café est prêt."
+    },
+    {
+      "id": "deux-pieds-meme-bottine",
+      "text": "Il a les deux pieds dans la même bottine.",
+      "means": "He's clumsy and awkward; all thumbs.",
+      "literal": "He's got both feet in the same boot.",
+      "example": "Le nouveau a les deux pieds dans la même bottine. Give him time."
+    },
+    {
+      "id": "etre-aux-oiseaux",
+      "text": "Je suis aux oiseaux!",
+      "means": "I'm over the moon!",
+      "literal": "I'm at the birds!",
+      "example": "Elle a eu le poste? Elle doit être aux oiseaux!"
+    },
+    {
+      "id": "front-tour-de-la-tete",
+      "text": "Il a du front tout le tour de la tête.",
+      "means": "He's got some nerve!",
+      "literal": "He's got forehead all the way around his head.",
+      "example": "Il a pris ma place de stationnement. Il a du front tout le tour de la tête!"
+    }
+  ],
+  "words": [
+    {
+      "id": "w-depanneur",
+      "word": "dépanneur",
+      "means": "The corner store, open late for milk, snacks and lottery tickets. Usually just “le dep.”",
+      "say": "day-pa-NUR",
+      "example": "Plus de lait? I'll run to the dep.",
+      "literal": "the one who gets you out of a jam"
+    },
+    {
+      "id": "w-char",
+      "word": "char",
+      "means": "A car. In France it would be a voiture.",
+      "say": "shar",
+      "example": "J'ai stationné mon char en face. I parked my car out front.",
+      "literal": "chariot"
+    },
+    {
+      "id": "w-mon-chum",
+      "word": "mon chum, ma blonde",
+      "means": "My boyfriend, or just my buddy; and my girlfriend, whatever colour her hair is.",
+      "example": "Je te présente ma blonde, Julie. Meet my girlfriend, Julie."
+    },
+    {
+      "id": "w-pantoute",
+      "word": "pantoute",
+      "means": "Not at all; none whatsoever. A squeezed “pas en tout.”",
+      "say": "pan-TOOT",
+      "example": "T'es fâché? Non, pantoute! Not one bit!"
+    },
+    {
+      "id": "w-magasiner",
+      "word": "magasiner",
+      "means": "To go shopping; to shop around.",
+      "say": "ma-ga-zee-NAY",
+      "example": "On va magasiner samedi? Shopping on Saturday?"
+    },
+    {
+      "id": "w-courriel",
+      "word": "courriel",
+      "means": "Email.",
+      "say": "koo-RYEL",
+      "example": "Envoie-moi un courriel. Send me an email.",
+      "origin": "A Québec coinage from courrier électronique, now recommended in France too."
+    },
+    {
+      "id": "w-fin-de-semaine",
+      "word": "fin de semaine",
+      "means": "The weekend. In France it's “le week-end.”",
+      "example": "Bonne fin de semaine! Have a good weekend!",
+      "literal": "end of the week"
+    },
+    {
+      "id": "w-chialer",
+      "word": "chialer",
+      "means": "To complain; to whine.",
+      "say": "shya-LAY",
+      "example": "Arrête de chialer, on est presque arrivés. Stop whining, we're nearly there."
+    },
+    {
+      "id": "w-bibitte",
+      "word": "bibitte",
+      "means": "A bug; any insect or creepy-crawly.",
+      "say": "bee-BIT",
+      "example": "Les bibittes sont terribles au chalet en juin. The bugs at the cottage are brutal in June."
+    },
+    {
+      "id": "w-poutine",
+      "word": "poutine",
+      "means": "Fries topped with squeaky cheese curds and hot gravy.",
+      "say": "poo-TSIN",
+      "example": "Une grosse poutine, s'il vous plaît. A large poutine, please.",
+      "origin": "Several towns in central Québec claim they invented it in the 1950s or '60s. It's never been settled.",
+      "also": [
+        "canada"
+      ]
+    },
+    {
+      "id": "w-cabane-a-sucre",
+      "word": "cabane à sucre",
+      "means": "A sugar shack, where maple sap is boiled into syrup and everyone goes in spring for a big maple feast.",
+      "say": "ka-BAN a SOOKR",
+      "example": "On va à la cabane à sucre en mars. We're off to the sugar shack in March.",
+      "literal": "sugar cabin"
+    },
+    {
+      "id": "w-piasse",
+      "word": "piasse",
+      "means": "A dollar. From piastre, the old word for it.",
+      "say": "pyass",
+      "example": "Ça coûte dix piasses. That's ten bucks."
+    },
+    {
+      "id": "w-toune",
+      "word": "toune",
+      "means": "A song; a tune. From the English “tune.”",
+      "say": "toon",
+      "example": "Monte le son, c'est ma toune! Turn it up, that's my song!"
     }
   ]
 }

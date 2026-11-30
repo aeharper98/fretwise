@@ -25,17 +25,130 @@
       "example": "Plain fries? Put Old Bay on it."
     },
     {
-      "id": "natty-boh",
-      "text": "Grab a Natty Boh.",
-      "means": "Grab a National Bohemian, Baltimore's old hometown beer.",
-      "example": "Crabs on the table and a Natty Boh in hand."
-    },
-    {
       "id": "inside-the-beltway",
       "text": "That's an inside-the-Beltway thing.",
       "means": "That's something only Washington insiders care about.",
       "where": "Washington, D.C., ringed by the Capital Beltway highway.",
       "example": "Nobody back home cares about that bill. It's an inside-the-Beltway thing."
+    },
+    {
+      "id": "walk-left-stand-right",
+      "text": "Walk left, stand right.",
+      "means": "Escalator manners on the Washington Metro: stand on the right so people can walk up the left.",
+      "example": "Tourist season again. Please, walk left, stand right."
+    },
+    {
+      "id": "friend-in-washington",
+      "text": "If you want a friend in Washington, get a dog.",
+      "means": "Washington runs on allies, not friends.",
+      "origin": "Usually credited to Harry Truman, but nobody has found that he said it.",
+      "example": "He took credit for your idea? If you want a friend in Washington, get a dog."
+    },
+    {
+      "id": "shout-the-o",
+      "text": "“O!” say does that star-spangled banner yet wave",
+      "means": "Baltimore's anthem tradition: at Orioles games the crowd shouts the “O!” for the O's.",
+      "origin": "Francis Scott Key wrote the anthem's words in 1814, after watching the British bombard Fort McHenry in Baltimore's harbor.",
+      "example": "First game at Camden Yards? Get ready to yell the O."
+    },
+    {
+      "id": "city-that-reads",
+      "text": "The City That Reads.",
+      "means": "Baltimore's old slogan, from a push to get the whole city reading.",
+      "origin": "It came from Mayor Kurt Schmoke's literacy campaign, and went on bus benches all over town.",
+      "example": "My grandmother still has the mug: Baltimore, the City That Reads."
+    },
+    {
+      "id": "taxation-without-representation",
+      "text": "Taxation without representation.",
+      "means": "D.C.'s complaint: people there pay federal taxes but have no voting member of Congress.",
+      "origin": "It's been on D.C. license plates since 2000.",
+      "example": "Read the license plate: Taxation without representation."
+    },
+    {
+      "id": "lets-pick-crabs",
+      "text": "Let's go pick crabs.",
+      "means": "Let's go eat steamed crabs, cracking them open by hand.",
+      "example": "Weather's perfect. Let's go pick crabs."
+    }
+  ],
+  "words": [
+    {
+      "id": "w-bawlmer",
+      "word": "Bawlmer",
+      "means": "Baltimore, the way Baltimore says it.",
+      "example": "Born and raised in Bawlmer, hon."
+    },
+    {
+      "id": "w-smalltimore",
+      "word": "Smalltimore",
+      "means": "Baltimore, where everyone seems to know everyone.",
+      "example": "Your dentist is my cousin's neighbor? Smalltimore."
+    },
+    {
+      "id": "w-formstone",
+      "word": "Formstone",
+      "means": "Fake stone stucco pressed onto the fronts of Baltimore rowhouses. Filmmaker John Waters called it “the polyester of brick.”",
+      "example": "Our rowhouse still has its Formstone front."
+    },
+    {
+      "id": "w-arabber",
+      "word": "arabber",
+      "means": "A street vendor who sells fruit and vegetables from a horse-drawn cart, calling out to the block.",
+      "say": "AY-rab-er",
+      "example": "The arabber came by with strawberries this morning.",
+      "where": "Baltimore."
+    },
+    {
+      "id": "w-crab-feast",
+      "word": "crab feast",
+      "means": "A party where everybody cracks steamed crabs dumped on newspaper-covered tables.",
+      "example": "Crab feast at my uncle's Saturday. Bring a mallet."
+    },
+    {
+      "id": "w-smith-island-cake",
+      "word": "Smith Island cake",
+      "means": "A tall cake of eight to ten thin yellow layers, with chocolate fudge icing between them.",
+      "example": "Somebody always brings a Smith Island cake to the reunion.",
+      "origin": "Named for Smith Island, out in the Chesapeake Bay. Maryland made it the official state dessert in 2008."
+    },
+    {
+      "id": "w-eastern-shore",
+      "word": "the Eastern Shore",
+      "means": "The side of Maryland across the Chesapeake Bay: farms, fishing towns and the road to the ocean.",
+      "example": "My grandparents farm on the Eastern Shore."
+    },
+    {
+      "id": "w-delmarva",
+      "word": "Delmarva",
+      "means": "The peninsula between the Chesapeake Bay and the Atlantic Ocean.",
+      "example": "Chicken farms are all over Delmarva.",
+      "origin": "A blend of Delaware, Maryland and Virginia, the three states that share it."
+    },
+    {
+      "id": "w-the-district",
+      "word": "the District",
+      "means": "Washington, D.C., the way people who live there say it.",
+      "example": "I live in the District but work in Virginia."
+    },
+    {
+      "id": "w-the-dmv",
+      "word": "the DMV",
+      "means": "D.C., Maryland and Virginia: the whole Washington area. Not where you renew your license.",
+      "example": "Best crabs in the DMV, no contest."
+    },
+    {
+      "id": "w-go-go",
+      "word": "go-go",
+      "means": "D.C.'s own funk music, built on nonstop drums and call-and-response with the crowd.",
+      "example": "There's a go-go band playing at the festival tonight.",
+      "origin": "Chuck Brown, “the Godfather of Go-Go,” helped create it in the 1970s. D.C. made it the city's official music in 2020."
+    },
+    {
+      "id": "w-mumbo-sauce",
+      "word": "mumbo sauce",
+      "means": "A sweet, tangy red sauce poured over wings and fries at D.C. carryouts. Some spell it mambo.",
+      "example": "Six wings and fries with mumbo sauce."
     }
   ]
 }

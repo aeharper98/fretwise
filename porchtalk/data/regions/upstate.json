@@ -38,6 +38,135 @@
       "text": "Not the city. Upstate.",
       "means": "Upstaters correcting everyone who thinks all of New York is New York City.",
       "example": "Yes, I'm from New York. Not the city. Upstate."
+    },
+    {
+      "id": "go-bills",
+      "text": "Go Bills!",
+      "means": "Go Buffalo Bills! Western New York's battle cry, snow or no snow.",
+      "example": "See you Sunday. Go Bills!"
+    },
+    {
+      "id": "city-of-good-neighbors",
+      "text": "The City of Good Neighbors.",
+      "means": "Buffalo's nickname. After a big storm, neighbors dig each other out.",
+      "example": "A stranger helped push my car out of the drift. City of Good Neighbors."
+    },
+    {
+      "id": "forever-wild",
+      "text": "Forever wild.",
+      "means": "The promise that the state's forest preserve in the Adirondacks and Catskills stays wild: no logging, no selling.",
+      "origin": "From New York's 1894 constitution, which says the forest preserve “shall be forever kept as wild forest lands.”",
+      "example": "No cabins on that lake, ever. It's forever wild."
+    },
+    {
+      "id": "low-bridge",
+      "text": "Low bridge, everybody down!",
+      "means": "Duck! In the old Erie Canal song, it's the call when the boat comes up on a low bridge.",
+      "origin": "From Thomas S. Allen's 1905 song “Low Bridge, Everybody Down,” about a mule named Sal and fifteen miles on the Erie Canal.",
+      "example": "Watch your head on the cellar stairs. Low bridge, everybody down!"
+    },
+    {
+      "id": "flower-city",
+      "text": "Welcome to the Flower City.",
+      "means": "Welcome to Rochester.",
+      "origin": "Rochester was the Flour City when mills lined the Genesee River. Later its plant nurseries made it the Flower City.",
+      "example": "Lilacs are out in Highland Park. Welcome to the Flower City."
+    },
+    {
+      "id": "ithaca-is-gorges",
+      "text": "Ithaca is Gorges.",
+      "means": "Ithaca is gorgeous, and full of gorges: deep ravines with waterfalls, right in town.",
+      "example": "Walk the trail along Cascadilla Creek. Ithaca is Gorges."
+    },
+    {
+      "id": "wide-right",
+      "text": "Wide right.",
+      "means": "A heartbreaking near miss, like the Bills' last-second field goal that sailed wide right in the 1991 Super Bowl.",
+      "example": "Missed the bus by two seconds. Wide right."
+    }
+  ],
+  "words": [
+    {
+      "id": "w-thruway",
+      "word": "the Thruway",
+      "means": "The New York State Thruway, the toll road from New York City up to Albany and across to Buffalo.",
+      "example": "Take the Thruway to Syracuse, then head north."
+    },
+    {
+      "id": "w-southern-tier",
+      "word": "the Southern Tier",
+      "means": "The counties along the Pennsylvania line, from Jamestown east through Elmira and Binghamton.",
+      "example": "She grew up in the Southern Tier, outside Elmira."
+    },
+    {
+      "id": "w-north-country",
+      "word": "the North Country",
+      "means": "New York's far north, from the Adirondacks up to the St. Lawrence River and the Canadian line.",
+      "example": "Thirty below this morning in the North Country."
+    },
+    {
+      "id": "w-sponge-candy",
+      "word": "sponge candy",
+      "means": "Crunchy, airy toffee dipped in chocolate.",
+      "example": "Bring back a box of sponge candy from Buffalo.",
+      "where": "Buffalo."
+    },
+    {
+      "id": "w-loganberry",
+      "word": "loganberry",
+      "means": "A sweet, purple-red fruit drink poured at hot dog stands and summer festivals.",
+      "example": "Two hot dogs and a large loganberry.",
+      "where": "Buffalo and Western New York."
+    },
+    {
+      "id": "w-white-hots",
+      "word": "white hots",
+      "means": "Pale hot dogs of pork, beef and veal, uncured and unsmoked.",
+      "example": "Two white hots with mustard and onions.",
+      "where": "Rochester."
+    },
+    {
+      "id": "w-spiedie",
+      "word": "spiedie",
+      "means": "Cubes of marinated meat grilled on a skewer, then pulled off into a slice of Italian bread.",
+      "say": "SPEE-dee",
+      "example": "Chicken spiedies on the grill tonight.",
+      "where": "Binghamton, which holds a Spiedie Fest every summer."
+    },
+    {
+      "id": "w-salt-potatoes",
+      "word": "salt potatoes",
+      "means": "Small potatoes boiled in very salty water until the skins crust white, then dunked in melted butter.",
+      "example": "Bring a bag of salt potatoes to the cookout.",
+      "where": "Syracuse, the old Salt City."
+    },
+    {
+      "id": "w-half-moon",
+      "word": "half-moon cookie",
+      "means": "A soft, cakey cookie frosted half chocolate, half vanilla. New York City's cousin is the black-and-white.",
+      "example": "Pick up a half-moon at the bakery for me.",
+      "where": "Utica and across upstate."
+    },
+    {
+      "id": "w-chicken-riggies",
+      "word": "chicken riggies",
+      "means": "Rigatoni and chicken in a spicy tomato cream sauce with hot cherry peppers.",
+      "example": "Every Italian place in town has its own chicken riggies.",
+      "where": "Utica."
+    },
+    {
+      "id": "w-michigan",
+      "word": "Michigan",
+      "means": "A hot dog smothered in a spiced meat sauce, on a top-split bun.",
+      "example": "Two Michigans, buried with onions.",
+      "where": "Plattsburgh and the North Country."
+    },
+    {
+      "id": "w-wedge",
+      "word": "wedge",
+      "means": "A sub sandwich.",
+      "example": "Grab me an Italian wedge from the deli.",
+      "where": "Westchester, Putnam and Dutchess counties, and over the line in Fairfield County, Connecticut."
     }
   ]
 }

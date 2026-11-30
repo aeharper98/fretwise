@@ -29,14 +29,18 @@
       "text": "Goin' down the shore.",
       "means": "Heading to the Jersey Shore for the weekend.",
       "example": "Can't come Saturday, we're goin' down the shore.",
-      "also": ["newjersey"]
+      "also": [
+        "newjersey"
+      ]
     },
     {
       "id": "youse",
       "text": "Youse want anything?",
       "means": "Do you all want anything?",
       "example": "I'm getting coffee. Youse want anything?",
-      "also": ["newjersey"]
+      "also": [
+        "newjersey"
+      ]
     },
     {
       "id": "whiz-wit",
@@ -50,6 +54,124 @@
       "text": "Go Birds!",
       "means": "Go Eagles. In Philadelphia it also works as hello, goodbye and sometimes amen.",
       "example": "See you Sunday. Go Birds!"
+    },
+    {
+      "id": "city-of-brotherly-love",
+      "text": "The City of Brotherly Love.",
+      "means": "Philadelphia's nickname, and what its name means.",
+      "origin": "William Penn chose the name from the Greek words for love and brother.",
+      "example": "Welcome to the City of Brotherly Love. Want a soft pretzel?"
+    },
+    {
+      "id": "proclaim-liberty",
+      "text": "Proclaim liberty throughout all the land.",
+      "means": "The words on the Liberty Bell.",
+      "origin": "From the Bible, Leviticus 25:10. The bell was made for the Pennsylvania State House, now Independence Hall, in the 1750s.",
+      "example": "Read what it says on the bell: Proclaim liberty throughout all the land."
+    },
+    {
+      "id": "ounce-of-prevention",
+      "text": "An ounce of prevention is worth a pound of cure.",
+      "means": "A little care now saves a lot of trouble later.",
+      "origin": "Benjamin Franklin wrote it in 1735, in a letter to his Philadelphia newspaper about preventing fires. The next year he helped start the city's first volunteer fire company.",
+      "example": "Get the furnace checked before winter. An ounce of prevention is worth a pound of cure."
+    },
+    {
+      "id": "well-done-well-said",
+      "text": "Well done is better than well said.",
+      "means": "Doing beats talking.",
+      "origin": "From Benjamin Franklin's Poor Richard's Almanack, printed in Philadelphia, in 1737.",
+      "example": "Less talk about fixing the steps, more fixing. Well done is better than well said."
+    },
+    {
+      "id": "trust-the-process",
+      "text": "Trust the process.",
+      "means": "Be patient; the hard times are part of the plan.",
+      "origin": "The 76ers fans' motto during the team's long rebuild under general manager Sam Hinkie, from 2013 to 2016.",
+      "example": "Lost again, but the kids are getting better. Trust the process."
+    },
+    {
+      "id": "fly-eagles-fly",
+      "text": "Fly, Eagles, Fly!",
+      "means": "The Eagles' fight song, belted out after every touchdown.",
+      "example": "Touchdown! Fly, Eagles, Fly!"
+    },
+    {
+      "id": "wawa-run",
+      "text": "Let's make a Wawa run.",
+      "means": "Let's stop at Wawa, the convenience store that's practically a landmark here, for coffee, a hoagie or anything else.",
+      "where": "Philly and South Jersey.",
+      "example": "Long drive down the shore. Let's make a Wawa run first.",
+      "also": [
+        "newjersey"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "id": "w-pavement",
+      "word": "pavement",
+      "means": "The sidewalk.",
+      "example": "Sweep the pavement out front before your mom gets home."
+    },
+    {
+      "id": "w-center-city",
+      "word": "Center City",
+      "means": "Philadelphia's downtown, by its Philly name.",
+      "example": "I work in Center City, by City Hall."
+    },
+    {
+      "id": "w-main-line",
+      "word": "the Main Line",
+      "means": "The well-to-do suburbs just west of the city.",
+      "example": "She's from the Main Line, out near Bryn Mawr.",
+      "origin": "Named for the Pennsylvania Railroad's Main Line, which the towns grew up along."
+    },
+    {
+      "id": "w-rowhome",
+      "word": "rowhome",
+      "means": "A row house, one of a whole block joined wall to wall.",
+      "example": "We grew up in a rowhome in South Philly."
+    },
+    {
+      "id": "w-mummers",
+      "word": "Mummers",
+      "means": "The costumed comics, string bands and fancy brigades who parade through the city every New Year's Day in feathers and sequins.",
+      "example": "We watch the Mummers every New Year's, rain or shine.",
+      "origin": "The city has held the Mummers Parade since 1901, and the custom is older than that."
+    },
+    {
+      "id": "w-iggles",
+      "word": "Iggles",
+      "means": "The Eagles, said the Philly way.",
+      "example": "You watchin' the Iggles Sunday?"
+    },
+    {
+      "id": "w-schuylkill",
+      "word": "the Schuylkill",
+      "means": "The river through Philadelphia, and the jammed expressway that runs beside it.",
+      "say": "SKOO-kul",
+      "example": "The Schuylkill's backed up all the way to King of Prussia."
+    },
+    {
+      "id": "w-delco",
+      "word": "Delco",
+      "means": "Delaware County, just west of the city, with its own accent and plenty of pride.",
+      "example": "He's Delco, born and raised."
+    },
+    {
+      "id": "w-tomato-pie",
+      "word": "tomato pie",
+      "means": "A thick, square pizza with sweet tomato sauce and a dusting of grated cheese, eaten at room temperature.",
+      "example": "Pick up a tray of tomato pie for the party.",
+      "where": "Philly's Italian bakeries. In Trenton, a tomato pie is a different pizza."
+    },
+    {
+      "id": "w-rocky-steps",
+      "word": "the Rocky Steps",
+      "means": "The front steps of the Philadelphia Museum of Art, where visitors run to the top and throw their arms up.",
+      "example": "Cousins in town? Take 'em to run the Rocky Steps.",
+      "origin": "From the 1976 movie “Rocky.”"
     }
   ]
 }

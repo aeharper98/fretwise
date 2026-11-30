@@ -40,6 +40,126 @@
       "text": "Luh!",
       "means": "Look! Here, take it!",
       "example": "Luh, there's the iceberg."
+    },
+    {
+      "id": "big-jib-draw",
+      "text": "Long may your big jib draw.",
+      "means": "Good luck to you; may the wind always fill your sails.",
+      "example": "Safe travels, and long may your big jib draw."
+    },
+    {
+      "id": "whaddya-at",
+      "text": "Whaddya at?",
+      "means": "How's it going? What are you up to?",
+      "example": "Whaddya at, b'y? Not much, just mending the nets."
+    },
+    {
+      "id": "any-mummers",
+      "text": "Any mummers 'lowed in?",
+      "means": "Are mummers allowed in? Asked at the door at Christmas by neighbours in disguise, who come in to dance and make you guess who they are.",
+      "where": "The twelve days of Christmas.",
+      "example": "Knock at the door after supper: “Any mummers 'lowed in?”"
+    },
+    {
+      "id": "best-kind",
+      "text": "Best kind!",
+      "means": "Great; couldn't be better.",
+      "example": "“How's she going?” “Best kind, b'y!”"
+    },
+    {
+      "id": "who-knit-ya",
+      "text": "Who knit ya?",
+      "means": "Who are your parents? Who are your people?",
+      "example": "New around here, are you? Who knit ya?"
+    },
+    {
+      "id": "around-the-bay",
+      "text": "She's from around the bay.",
+      "means": "She's from one of the outports, the small places outside St. John's.",
+      "example": "Lives in town now, but she's from around the bay."
+    }
+  ],
+  "words": [
+    {
+      "id": "w-scoff",
+      "word": "scoff",
+      "means": "A big feed: a cooked meal shared with family or friends.",
+      "example": "Come over Sunday for a scoff."
+    },
+    {
+      "id": "w-jiggs-dinner",
+      "word": "Jiggs dinner",
+      "means": "Salt beef boiled with cabbage, potatoes, carrots and turnip, with pease pudding: the classic Sunday dinner.",
+      "example": "Nan's got the Jiggs dinner on, come for one o'clock."
+    },
+    {
+      "id": "w-mug-up",
+      "word": "mug-up",
+      "means": "A snack and a cup of tea; a quick break for one.",
+      "example": "Put the kettle on, time for a mug-up."
+    },
+    {
+      "id": "w-duckish",
+      "word": "duckish",
+      "means": "Dusk: the dim time between sunset and dark.",
+      "example": "Be home by duckish."
+    },
+    {
+      "id": "w-toutons",
+      "word": "toutons",
+      "means": "Fried bread dough, eaten hot with butter or molasses.",
+      "say": "TOW-tuns",
+      "example": "Fry up a few toutons, there's lassy in the cupboard."
+    },
+    {
+      "id": "w-brewis",
+      "word": "brewis",
+      "means": "Hard bread soaked overnight and boiled, served with salt cod as fish and brewis.",
+      "say": "brews",
+      "example": "Soak the hard bread tonight for brewis in the morning."
+    },
+    {
+      "id": "w-lassy",
+      "word": "lassy",
+      "means": "Molasses, as in lassy bread and lassy buns.",
+      "example": "Pass the lassy for the toutons."
+    },
+    {
+      "id": "w-figgy-duff",
+      "word": "figgy duff",
+      "means": "A raisin pudding boiled in a cloth bag, often with Jiggs dinner. The “figs” are raisins.",
+      "example": "Save room for figgy duff."
+    },
+    {
+      "id": "w-the-rock",
+      "word": "the Rock",
+      "means": "Newfoundland itself.",
+      "example": "Working out in Alberta, but I'm always coming home to the Rock."
+    },
+    {
+      "id": "w-come-from-away",
+      "word": "come from away",
+      "means": "Someone who isn't from Newfoundland. A CFA.",
+      "example": "Twenty years here and she's still a come from away.",
+      "origin": "It gave its name to the musical Come From Away, about how Gander took in thousands of stranded air passengers after 9/11."
+    },
+    {
+      "id": "w-tickle",
+      "word": "tickle",
+      "means": "A narrow stretch of water between an island and the shore, often with rough currents.",
+      "example": "Too much wind to cross the tickle today."
+    },
+    {
+      "id": "w-fish",
+      "word": "fish",
+      "means": "Cod. In Newfoundland, “fish” on its own means cod.",
+      "example": "Going out after fish? Bring back a few for supper."
+    },
+    {
+      "id": "w-crooked",
+      "word": "crooked",
+      "means": "Cranky; in a bad mood.",
+      "example": "Don't mind him, he's some crooked before his tea."
     }
   ]
 }

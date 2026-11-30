@@ -13,11 +13,11 @@
       "example": "He explained the tax form twice. Ich verstehe nur Bahnhof."
     },
     {
-      "id": "nicht-mein-bier",
-      "text": "Das ist nicht mein Bier.",
-      "means": "That's not my problem.",
-      "literal": "That's not my beer.",
-      "example": "Their argument? Das ist nicht mein Bier."
+      "id": "mein-schwein-pfeift",
+      "text": "Ich glaub, mein Schwein pfeift!",
+      "means": "I can't believe it!",
+      "literal": "I think my pig is whistling!",
+      "example": "You won the lottery? Ich glaub, mein Schwein pfeift!"
     },
     {
       "id": "da-steppt-der-baer",
@@ -53,6 +53,158 @@
       "means": "That was lucky!",
       "literal": "Had pig!",
       "example": "Caught the last train by a second. Schwein gehabt!"
+    },
+    {
+      "id": "mir-wurst",
+      "text": "Das ist mir Wurst.",
+      "means": "I don't care either way.",
+      "literal": "That's sausage to me.",
+      "example": "Pizza or pasta? Das ist mir Wurst."
+    },
+    {
+      "id": "schwein-pfeift",
+      "text": "Ich glaub, mein Schwein pfeift!",
+      "means": "I don't believe it! You've got to be kidding!",
+      "literal": "I think my pig's whistling!",
+      "example": "Ten euros for a sandwich? Ich glaub, mein Schwein pfeift!"
+    },
+    {
+      "id": "hund-begraben",
+      "text": "Da liegt der Hund begraben.",
+      "means": "That's the heart of the matter; that's the real problem.",
+      "literal": "That's where the dog is buried.",
+      "example": "The plan's fine, but nobody has the time. Da liegt der Hund begraben."
+    },
+    {
+      "id": "hals-und-beinbruch",
+      "text": "Hals- und Beinbruch!",
+      "means": "Break a leg! Good luck!",
+      "literal": "Neck and leg break!",
+      "origin": "A popular theory says it's a garbled Yiddish wish for “success and blessing.” Nobody has proved it.",
+      "example": "Driving test today? Hals- und Beinbruch!"
+    },
+    {
+      "id": "gelbe-vom-ei",
+      "text": "Das ist nicht das Gelbe vom Ei.",
+      "means": "It's not ideal; not the best.",
+      "literal": "That's not the yellow of the egg.",
+      "example": "A hotel right by the motorway? Not exactly das Gelbe vom Ei."
+    },
+    {
+      "id": "alles-in-butter",
+      "text": "Alles in Butter.",
+      "means": "Everything's fine; all sorted.",
+      "literal": "All in butter.",
+      "example": "Scratch on the car? Polished right out. Alles in Butter."
+    }
+  ],
+  "words": [
+    {
+      "id": "w-feierabend",
+      "word": "Feierabend",
+      "means": "Quitting time, and the free evening after the workday.",
+      "say": "FY-er-ah-bent",
+      "literal": "Celebration evening.",
+      "example": "Five o'clock! Feierabend!"
+    },
+    {
+      "id": "w-na",
+      "word": "Na?",
+      "means": "Hey, how's it going? A whole greeting in two letters.",
+      "say": "nah",
+      "example": "Na, alles klar? Haven't seen you in ages!"
+    },
+    {
+      "id": "w-doch",
+      "word": "Doch!",
+      "means": "Yes it is! Yes I did! The “yes” that contradicts a “no.”",
+      "say": "dokh",
+      "example": "You didn't buy milk? Doch! It's in the fridge."
+    },
+    {
+      "id": "w-jein",
+      "word": "jein",
+      "means": "Yes and no. A blend of “ja” and “nein.”",
+      "say": "yine",
+      "example": "Did you like the film? Jein. Great start, awful ending."
+    },
+    {
+      "id": "w-moin",
+      "word": "Moin!",
+      "means": "Hi! Said any time of day, not just in the morning.",
+      "say": "moyn",
+      "where": "Northern Germany, especially Hamburg and the coast.",
+      "example": "Moin! Two rolls and a coffee, please."
+    },
+    {
+      "id": "w-servus",
+      "word": "Servus!",
+      "means": "Hi! Or bye! It works both ways.",
+      "say": "ZAIR-voos",
+      "where": "Bavaria and Austria.",
+      "origin": "Latin for “servant,” as in “your humble servant.”",
+      "example": "Servus, Franz! See you Sunday."
+    },
+    {
+      "id": "w-handy",
+      "word": "Handy",
+      "means": "A mobile phone. It looks English, but English speakers never called a phone that.",
+      "say": "HEN-dee",
+      "example": "Have you seen my Handy? It was right here."
+    },
+    {
+      "id": "w-ohrwurm",
+      "word": "Ohrwurm",
+      "means": "A song you can't get out of your head. English borrowed it as “earworm.”",
+      "say": "OHR-voorm",
+      "literal": "Ear worm.",
+      "example": "That jingle is an Ohrwurm. I've hummed it all day."
+    },
+    {
+      "id": "w-kummerspeck",
+      "word": "Kummerspeck",
+      "means": "The weight you put on from comfort eating when you're sad.",
+      "say": "KOOM-er-shpek",
+      "literal": "Grief bacon.",
+      "example": "Three weeks of ice cream after the breakup. Hello, Kummerspeck."
+    },
+    {
+      "id": "w-fernweh",
+      "word": "Fernweh",
+      "means": "An ache for faraway places; the opposite of homesickness.",
+      "say": "FAIRN-vay",
+      "literal": "Far-ache.",
+      "example": "Every time a plane flies over, I get Fernweh."
+    },
+    {
+      "id": "w-schweinehund",
+      "word": "der innere Schweinehund",
+      "means": "The lazy voice inside you that says skip the workout. You have to beat it.",
+      "say": "dair IN-er-eh SHVINE-eh-hoont",
+      "literal": "The inner pig-dog.",
+      "example": "Rain, cold, a warm bed: der innere Schweinehund says stay put."
+    },
+    {
+      "id": "w-mahlzeit",
+      "word": "Mahlzeit!",
+      "means": "The greeting coworkers trade around lunchtime.",
+      "say": "MAHL-tsite",
+      "literal": "Mealtime!",
+      "example": "Mahlzeit! Off to the canteen?"
+    },
+    {
+      "id": "w-quatsch",
+      "word": "Quatsch!",
+      "means": "Nonsense! Rubbish!",
+      "say": "kvahtch",
+      "example": "You think I'm angry? Quatsch! I'm just tired."
+    },
+    {
+      "id": "w-kaffee-und-kuchen",
+      "word": "Kaffee und Kuchen",
+      "means": "Afternoon coffee and cake, a weekend ritual with family and friends.",
+      "say": "KAH-fay oont KOO-khen",
+      "example": "Come by on Sunday at three for Kaffee und Kuchen."
     }
   ]
 }

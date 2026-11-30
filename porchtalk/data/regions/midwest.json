@@ -10,7 +10,9 @@
       "text": "Ope!",
       "means": "The little noise a Midwesterner makes when they bump into you, drop something, or need to squeeze past.",
       "example": "Ope, just gonna sneak right past ya.",
-      "also": ["uppermidwest"]
+      "also": [
+        "uppermidwest"
+      ]
     },
     {
       "id": "grab-a-pop",
@@ -18,7 +20,10 @@
       "means": "Grab me a soda.",
       "where": "The Midwest, the Great Lakes and the Northwest say “pop.” The South says “Coke,” and the coasts say “soda.”",
       "example": "There's pop in the cooler.",
-      "also": ["uppermidwest", "pnw"]
+      "also": [
+        "uppermidwest",
+        "pnw"
+      ]
     },
     {
       "id": "come-with",
@@ -26,21 +31,29 @@
       "means": "Do you want to come along?",
       "origin": "Probably from German and Scandinavian settlers, whose languages let “come with” stand on its own, like German “mitkommen.”",
       "example": "I'm running to the hardware store. Wanna come with?",
-      "also": ["uppermidwest", "chicago"]
+      "also": [
+        "uppermidwest",
+        "chicago"
+      ]
     },
     {
       "id": "supper",
       "text": "Supper's at five.",
       "means": "The evening meal is at five. On the farm, “dinner” was the big meal at noon.",
       "example": "Dinner's at noon and supper's at five, so don't be late.",
-      "also": ["south", "plains"]
+      "also": [
+        "south",
+        "plains"
+      ]
     },
     {
       "id": "you-betcha",
       "text": "You betcha!",
       "means": "You bet; absolutely.",
       "example": "Need a hand with that? You betcha.",
-      "also": ["uppermidwest"]
+      "also": [
+        "uppermidwest"
+      ]
     },
     {
       "id": "round-on-the-ends",
@@ -63,7 +76,9 @@
       "means": "Put on your sneakers.",
       "where": "Chicago, Cincinnati, Detroit and around the Great Lakes.",
       "example": "We're walking to the park, so put on your gym shoes.",
-      "also": ["chicago"]
+      "also": [
+        "chicago"
+      ]
     },
     {
       "id": "warsh-up",
@@ -77,14 +92,174 @@
       "text": "It's all cattywampus.",
       "means": "It's crooked, askew, out of whack.",
       "example": "The garage door's off the track and all cattywampus.",
-      "also": ["south"]
+      "also": [
+        "south"
+      ]
     },
     {
       "id": "not-the-heat",
       "text": "It's not the heat, it's the humidity.",
       "means": "The heat isn't the problem; it's how muggy it is.",
       "example": "Ninety degrees and my shirt's soaked. It's not the heat, it's the humidity.",
-      "also": ["south", "florida"]
+      "also": [
+        "south",
+        "florida"
+      ]
+    },
+    {
+      "id": "show-me",
+      "text": "I'm from Missouri. You've got to show me.",
+      "means": "I won't believe it until I see the proof.",
+      "where": "Missouri, the Show-Me State.",
+      "origin": "Often credited to Congressman Willard Vandiver around 1899, but it was already going around earlier in the 1890s.",
+      "example": "The new road will be done by June? I'm from Missouri. You've got to show me."
+    },
+    {
+      "id": "o-h-i-o",
+      "text": "O-H! I-O!",
+      "means": "Ohio State's call and answer: yell “O-H!” and any Buckeye fan in earshot shouts back “I-O!”",
+      "where": "Ohio, and anywhere Ohioans turn up.",
+      "example": "I saw a Buckeyes hat at the airport, yelled O-H, and got an I-O right back."
+    },
+    {
+      "id": "where-high-school",
+      "text": "Where'd you go to high school?",
+      "means": "The first thing St. Louisans ask someone new. The answer tells them your neighborhood and a whole lot more.",
+      "where": "St. Louis, where it means high school, not college.",
+      "example": "So you're from St. Louis too? Where'd you go to high school?"
+    },
+    {
+      "id": "corn-sweat",
+      "text": "That's the corn sweat.",
+      "means": "Why July feels so sticky in farm country: millions of acres of corn give off water through their leaves and make muggy air even muggier.",
+      "example": "The dew point's in the upper seventies, and that's the corn sweat."
+    },
+    {
+      "id": "hoosier-hysteria",
+      "text": "It's Hoosier Hysteria.",
+      "means": "Indiana's basketball fever, at its wildest when the high school tournament comes around.",
+      "where": "Indiana.",
+      "example": "The whole town drove to the sectional, because it's Hoosier Hysteria."
+    },
+    {
+      "id": "who-dey",
+      "text": "Who dey!",
+      "means": "The Cincinnati Bengals chant: “Who dey think gonna beat them Bengals? Nobody!”",
+      "where": "Cincinnati.",
+      "example": "Bengals score again. Who dey!"
+    },
+    {
+      "id": "winter-and-construction",
+      "text": "There's two seasons: winter and road construction.",
+      "means": "A northern joke: the roads get torn up all winter and fixed all summer.",
+      "example": "Orange barrels on every road again, since there's two seasons: winter and road construction.",
+      "also": [
+        "uppermidwest"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "id": "w-devil-strip",
+      "word": "devil strip",
+      "means": "The strip of grass between the sidewalk and the street.",
+      "where": "Akron and nearby Northeast Ohio. Cleveland calls it the tree lawn.",
+      "example": "The city is planting new trees along the devil strip."
+    },
+    {
+      "id": "w-mango",
+      "word": "mango",
+      "means": "A green bell pepper. Plenty of older folks still call them mangoes.",
+      "where": "Pockets of Indiana, Ohio, Illinois and Kentucky.",
+      "origin": "Probably from old-time pickling: anything stuffed and pickled was once called a mango, and stuffed green peppers became the best-known kind.",
+      "example": "Grandma's stuffed mangoes are always the first thing gone at the church supper."
+    },
+    {
+      "id": "w-pitch-in",
+      "word": "pitch-in",
+      "means": "A potluck, where everybody brings a dish to share.",
+      "where": "Indiana, where it's often a “pitch-in dinner.”",
+      "example": "Bring your green bean casserole to the pitch-in after church."
+    },
+    {
+      "id": "w-sweeper",
+      "word": "sweeper",
+      "means": "A vacuum cleaner. To “run the sweeper” is to vacuum.",
+      "where": "Ohio and Indiana, and east into Pennsylvania and West Virginia.",
+      "example": "Run the sweeper before your grandma gets here.",
+      "also": [
+        "pittsburgh",
+        "appalachia"
+      ]
+    },
+    {
+      "id": "w-goetta",
+      "word": "goetta",
+      "means": "A breakfast sausage of ground meat and pinhead oats, sliced and fried crisp.",
+      "where": "Cincinnati and Northern Kentucky.",
+      "origin": "From the city's German immigrants, who stretched their meat with grain.",
+      "say": "GET-uh",
+      "example": "Goetta and eggs, and keep the coffee coming."
+    },
+    {
+      "id": "w-hoosier",
+      "word": "Hoosier",
+      "means": "Someone from Indiana.",
+      "origin": "Nobody knows. It was in writing by 1831, and the guesses run from a frontier “Who's here?” to a preacher named Harry Hoosier, but none is proven.",
+      "example": "She moved to Texas, but she's still a Hoosier at heart."
+    },
+    {
+      "id": "w-buckeye",
+      "word": "buckeye",
+      "means": "Someone from Ohio, named for the state tree. Also a peanut butter candy dipped in chocolate to look like the tree's shiny brown nut.",
+      "example": "Aunt Linda brought a tin of buckeyes to the Ohio State game."
+    },
+    {
+      "id": "w-the-region",
+      "word": "the Region",
+      "means": "Northwest Indiana, the steel-mill corner of the state right next to Chicago.",
+      "where": "Lake, Porter and LaPorte counties in Indiana.",
+      "example": "She grew up in the Region, so her big city is Chicago, not Indianapolis."
+    },
+    {
+      "id": "w-tenderloin",
+      "word": "tenderloin",
+      "means": "A breaded, fried pork tenderloin sandwich, pounded so thin it hangs way past the bun.",
+      "where": "Indiana and Iowa.",
+      "example": "Get the tenderloin, it's bigger than the plate."
+    },
+    {
+      "id": "w-loose-meat",
+      "word": "loose meat",
+      "means": "A sandwich of crumbled, seasoned ground beef on a bun, like a sloppy joe without the sauce.",
+      "where": "Iowa, home of the Maid-Rite.",
+      "example": "Two loose meats with mustard and pickles, please."
+    },
+    {
+      "id": "w-toasted-ravioli",
+      "word": "toasted ravioli",
+      "means": "Ravioli that's breaded and deep-fried, not toasted at all, and served with marinara for dipping.",
+      "where": "St. Louis, especially the Italian neighborhood called the Hill.",
+      "example": "Start us off with an order of toasted ravioli."
+    },
+    {
+      "id": "w-puppy-chow",
+      "word": "puppy chow",
+      "means": "Cereal coated in melted chocolate and peanut butter, then shaken in powdered sugar. Elsewhere it's called muddy buddies.",
+      "example": "Who brought the puppy chow? The bowl's already empty.",
+      "also": [
+        "uppermidwest"
+      ]
+    },
+    {
+      "id": "w-coney",
+      "word": "coney",
+      "means": "A hot dog topped with meaty chili, mustard and onions. In Detroit, a “coney island” is also the diner that serves them.",
+      "where": "Detroit and the rest of Michigan, and Cincinnati, where it comes under a heap of shredded cheese.",
+      "example": "Two coneys with everything and a side of fries.",
+      "also": [
+        "uppermidwest"
+      ]
     }
   ]
 }

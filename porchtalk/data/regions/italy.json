@@ -47,6 +47,155 @@
       "means": "He's involved; he has a hand in it.",
       "literal": "He has his hands in the dough.",
       "example": "Ask him, he has his hands in the dough on that project."
+    },
+    {
+      "id": "chi-va-piano",
+      "text": "Chi va piano va sano e va lontano.",
+      "means": "Slow and steady wins the race.",
+      "literal": "Who goes slowly goes safely and goes far.",
+      "example": "No need to rush the climb. Chi va piano va sano e va lontano."
+    },
+    {
+      "id": "acqua-in-bocca",
+      "text": "Acqua in bocca!",
+      "means": "Keep it secret! Don't tell a soul.",
+      "literal": "Water in your mouth!",
+      "example": "It's a surprise party. Acqua in bocca!"
+    },
+    {
+      "id": "cacio-sui-maccheroni",
+      "text": "Come il cacio sui maccheroni.",
+      "means": "Just right; perfect timing.",
+      "literal": "Like cheese on macaroni.",
+      "example": "An umbrella, just as it starts to pour? Come il cacio sui maccheroni."
+    },
+    {
+      "id": "due-piccioni",
+      "text": "Prendere due piccioni con una fava.",
+      "means": "To kill two birds with one stone.",
+      "literal": "To catch two pigeons with one bean.",
+      "example": "Visiting my sister and the museum on one trip: due piccioni con una fava."
+    },
+    {
+      "id": "ogni-morte-di-papa",
+      "text": "Ogni morte di papa.",
+      "means": "Once in a blue moon.",
+      "literal": "Every time a pope dies.",
+      "example": "My brother calls home ogni morte di papa."
+    },
+    {
+      "id": "tutto-fa-brodo",
+      "text": "Tutto fa brodo.",
+      "means": "Every little bit helps.",
+      "literal": "Everything makes broth.",
+      "example": "Only five euros in tips today? Tutto fa brodo."
+    }
+  ],
+  "words": [
+    {
+      "id": "w-boh",
+      "word": "Boh",
+      "means": "Dunno. Usually with a shrug.",
+      "say": "boh",
+      "example": "Where are the keys? Boh."
+    },
+    {
+      "id": "w-magari",
+      "word": "Magari!",
+      "means": "I wish! If only! It can also mean “maybe.”",
+      "say": "mah-GAH-ree",
+      "example": "A week in Sicily? Magari!"
+    },
+    {
+      "id": "w-dai",
+      "word": "Dai!",
+      "means": "Come on! As encouragement, or in disbelief.",
+      "say": "dye",
+      "where": "Everywhere. In Rome it's “Daje!”",
+      "example": "Dai, one more lap and we're done!"
+    },
+    {
+      "id": "w-allora",
+      "word": "allora",
+      "means": "So; well then. Italians start half their sentences with it.",
+      "say": "ahl-LOH-rah",
+      "example": "Allora, who wants coffee?"
+    },
+    {
+      "id": "w-figurati",
+      "word": "Figurati!",
+      "means": "Don't mention it! No problem at all.",
+      "say": "fee-GOO-rah-tee",
+      "literal": "Imagine!",
+      "example": "Thanks for the ride! Figurati!"
+    },
+    {
+      "id": "w-mannaggia",
+      "word": "Mannaggia!",
+      "means": "Darn it! Drat!",
+      "say": "mahn-NAHJ-jah",
+      "example": "Mannaggia, I missed the bus!"
+    },
+    {
+      "id": "w-scarpetta",
+      "word": "fare la scarpetta",
+      "means": "To mop up the last of the sauce with a piece of bread.",
+      "say": "FAH-reh lah skar-PET-tah",
+      "literal": "To make the little shoe.",
+      "example": "Sauce this good? Time to fare la scarpetta."
+    },
+    {
+      "id": "w-abbiocco",
+      "word": "abbiocco",
+      "means": "The heavy, drowsy feeling after a big meal.",
+      "say": "ahb-BYOK-koh",
+      "example": "Sunday lunch at Nonna's, then the abbiocco on the sofa."
+    },
+    {
+      "id": "w-pennichella",
+      "word": "pennichella",
+      "means": "A short afternoon nap.",
+      "say": "pen-nee-KEL-lah",
+      "example": "Too hot to go out. Time for a pennichella."
+    },
+    {
+      "id": "w-campanilismo",
+      "word": "campanilismo",
+      "means": "Fierce loyalty to your own hometown, and rivalry with the next town over.",
+      "say": "kahm-pah-nee-LEEZ-moh",
+      "literal": "Bell-tower-ism.",
+      "example": "Ask which town makes the best pizza and watch the campanilismo come out."
+    },
+    {
+      "id": "w-bella-figura",
+      "word": "fare bella figura",
+      "means": "To make a good impression: look sharp, act graciously, bring the right gift.",
+      "say": "FAH-reh BEL-lah fee-GOO-rah",
+      "literal": "To make a beautiful figure.",
+      "example": "Bring flowers for the host. Fare bella figura."
+    },
+    {
+      "id": "w-dolce-far-niente",
+      "word": "dolce far niente",
+      "means": "The sweet pleasure of doing nothing at all.",
+      "say": "DOHL-cheh far NYEN-teh",
+      "literal": "Sweet doing nothing.",
+      "example": "A hammock, the sea, no plans: dolce far niente."
+    },
+    {
+      "id": "w-passeggiata",
+      "word": "la passeggiata",
+      "means": "The evening stroll through town, to see and be seen.",
+      "say": "lah pahs-sed-JAH-tah",
+      "example": "After dinner the whole town is out for la passeggiata."
+    },
+    {
+      "id": "w-pantofolaio",
+      "word": "pantofolaio",
+      "means": "A homebody who'd rather stay in, in slippers, than go out.",
+      "say": "pahn-toh-foh-LYE-oh",
+      "literal": "Slipper-maker.",
+      "example": "Out on Saturday night? No, he's a pantofolaio."
     }
   ]
 }

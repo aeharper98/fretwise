@@ -40,6 +40,145 @@
       "text": "Do you want a wee cup of tea?",
       "means": "Do you want a cup of tea? Everything is “wee” here, whatever its size.",
       "example": "Sit down there and have a wee cup of tea."
+    },
+    {
+      "id": "give-my-head-peace",
+      "text": "Give my head peace.",
+      "means": "Leave me alone; stop going on at me. A BBC Northern Ireland comedy is named after it.",
+      "example": "I said I'd do it later. Give my head peace."
+    },
+    {
+      "id": "up-to-high-doh",
+      "text": "She's up to high doh.",
+      "means": "She's in a right state: stressed, worked up, or giddy with excitement.",
+      "example": "Wedding's tomorrow and her mum's up to high doh.",
+      "also": [
+        "scotland"
+      ]
+    },
+    {
+      "id": "hes-a-geg",
+      "text": "He's a geg.",
+      "means": "He's great fun; a real laugh to be around.",
+      "example": "Ask Sean along, he's a geg."
+    },
+    {
+      "id": "stickin-out",
+      "text": "Stickin' out, big lad!",
+      "means": "Fantastic! Doing great, thanks.",
+      "example": "“Bout ye?” “Stickin' out, big lad!”"
+    },
+    {
+      "id": "thats-wheeker",
+      "text": "That's wheeker!",
+      "means": "That's brilliant! Excellent.",
+      "example": "Free tickets for the match? That's wheeker!"
+    },
+    {
+      "id": "ulster-fry",
+      "text": "Get an Ulster fry into ye.",
+      "means": "Eat the big Northern Irish breakfast: bacon, sausage and egg, with soda bread and potato bread fried in the pan.",
+      "example": "Long day ahead. Get an Ulster fry into ye first."
+    },
+    {
+      "id": "pastie-supper",
+      "text": "A pastie supper, please.",
+      "means": "A chippy pastie, a deep-fried patty of minced pork and potato, with chips. Any “supper” comes with chips.",
+      "example": "Two pastie suppers, salt and vinegar on both."
+    }
+  ],
+  "words": [
+    {
+      "id": "w-wean",
+      "word": "wean",
+      "means": "A child. It comes from “wee one.”",
+      "say": "wane",
+      "example": "Bring the weans round on Sunday.",
+      "also": [
+        "scotland"
+      ]
+    },
+    {
+      "id": "w-dander",
+      "word": "dander",
+      "means": "A stroll; an easy walk.",
+      "example": "Fancy a wee dander along the river?"
+    },
+    {
+      "id": "w-gurn",
+      "word": "gurn",
+      "means": "To moan and complain.",
+      "example": "Would you quit your gurnin'?"
+    },
+    {
+      "id": "w-thran",
+      "word": "thran",
+      "means": "Stubborn; awkward; contrary.",
+      "say": "thrahn",
+      "example": "Ask him nicely, he's awful thran if you push him."
+    },
+    {
+      "id": "w-hoke",
+      "word": "hoke",
+      "means": "To rummage; to root around for something.",
+      "example": "She was hoking in her bag for the keys."
+    },
+    {
+      "id": "w-sheugh",
+      "word": "sheugh",
+      "means": "A ditch.",
+      "say": "shuhkh, with the ch of “loch”",
+      "example": "The car slid off the road into the sheugh."
+    },
+    {
+      "id": "w-gutties",
+      "word": "gutties",
+      "means": "Plimsolls; canvas gym shoes.",
+      "example": "The wee lad's grown out of his gutties again.",
+      "origin": "From gutta-percha, an old name for the rubber they were made with.",
+      "also": [
+        "scotland"
+      ]
+    },
+    {
+      "id": "w-oxter",
+      "word": "oxter",
+      "means": "The armpit.",
+      "example": "He came in with the paper tucked under his oxter.",
+      "also": [
+        "scotland"
+      ]
+    },
+    {
+      "id": "w-farl",
+      "word": "farl",
+      "means": "A quarter of a round, flat loaf. Soda farls and potato farls get fried for breakfast.",
+      "example": "Throw a soda farl on the pan for me."
+    },
+    {
+      "id": "w-poke",
+      "word": "poke",
+      "means": "An ice cream cone, often with a chocolate flake stuck in it.",
+      "example": "Get us a poke from the van, would you?"
+    },
+    {
+      "id": "w-yellowman",
+      "word": "yellowman",
+      "means": "Chewy, golden honeycomb toffee, broken off the block.",
+      "example": "We got a bag of yellowman at the fair.",
+      "where": "The Ould Lammas Fair in Ballycastle, County Antrim, at the end of August."
+    },
+    {
+      "id": "w-footering",
+      "word": "footering",
+      "means": "Fiddling about; wasting time on nothing much.",
+      "example": "Stop footering about and get your coat on."
+    },
+    {
+      "id": "w-norn-iron",
+      "word": "Norn Iron",
+      "means": "Northern Ireland, said fondly the way it sounds in a broad local accent.",
+      "example": "Coming home to Norn Iron for Christmas."
     }
   ]
 }

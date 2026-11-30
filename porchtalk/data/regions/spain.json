@@ -46,6 +46,155 @@
       "means": "There's no way around it; nothing to be done.",
       "literal": "There's no your aunt.",
       "example": "The car won't start, no hay tu tía. We're walking."
+    },
+    {
+      "id": "hablar-por-los-codos",
+      "text": "Habla por los codos.",
+      "means": "She talks nonstop.",
+      "literal": "She talks through her elbows.",
+      "example": "Sit next to my aunt and you won't get a word in. Habla por los codos."
+    },
+    {
+      "id": "ponte-las-pilas",
+      "text": "¡Ponte las pilas!",
+      "means": "Get your act together! Wake up and get moving!",
+      "literal": "Put your batteries in!",
+      "example": "Exams are next week. ¡Ponte las pilas!"
+    },
+    {
+      "id": "tomar-el-pelo",
+      "text": "¿Me estás tomando el pelo?",
+      "means": "Are you pulling my leg?",
+      "literal": "Are you taking my hair?",
+      "example": "You won the lottery? ¿Me estás tomando el pelo?"
+    },
+    {
+      "id": "quinto-pino",
+      "text": "Vive en el quinto pino.",
+      "means": "He lives miles from anywhere.",
+      "literal": "He lives at the fifth pine.",
+      "example": "Forty minutes on the bus each way? Vive en el quinto pino."
+    },
+    {
+      "id": "comieron-perdices",
+      "text": "Y fueron felices y comieron perdices.",
+      "means": "And they lived happily ever after. The Spanish fairy-tale ending.",
+      "literal": "And they were happy and ate partridges.",
+      "example": "The prince found the princess, y fueron felices y comieron perdices."
+    },
+    {
+      "id": "me-importa-un-pepino",
+      "text": "Me importa un pepino.",
+      "means": "I couldn't care less.",
+      "literal": "It matters a cucumber to me.",
+      "example": "Who wins the match? Me importa un pepino."
+    }
+  ],
+  "words": [
+    {
+      "id": "w-guay",
+      "word": "guay",
+      "means": "Cool; great. “¡Qué guay!” means “How cool!”",
+      "say": "gwhy",
+      "example": "You got tickets for the concert? ¡Qué guay!"
+    },
+    {
+      "id": "w-vale",
+      "word": "vale",
+      "means": "OK; sure; fine. You'll hear it all day long.",
+      "say": "BAH-leh",
+      "example": "Meet at eight? Vale, see you there."
+    },
+    {
+      "id": "w-tio",
+      "word": "tío / tía",
+      "means": "Mate; dude. Friends call each other this, whether or not they're related.",
+      "say": "TEE-oh / TEE-ah",
+      "literal": "Uncle / aunt.",
+      "example": "¡Tío, that was amazing!"
+    },
+    {
+      "id": "w-mola",
+      "word": "mola",
+      "means": "It's cool. “Me mola” means “I love it.”",
+      "say": "MOH-lah",
+      "example": "That new bike? Me mola mucho."
+    },
+    {
+      "id": "w-majo",
+      "word": "majo / maja",
+      "means": "Nice; kind; lovely, said of a person.",
+      "say": "MAH-hoh / MAH-hah",
+      "example": "Your neighbour's very maja, she brought us a cake."
+    },
+    {
+      "id": "w-sobremesa",
+      "word": "sobremesa",
+      "means": "The long, lazy talk around the table after a meal, when nobody's in a hurry to get up.",
+      "say": "soh-breh-MEH-sah",
+      "literal": "Over the table.",
+      "example": "Lunch took two hours, and the sobremesa another three."
+    },
+    {
+      "id": "w-curro",
+      "word": "curro",
+      "means": "Work; your job. “Currar” means to work.",
+      "say": "KOO-rroh",
+      "example": "Can't stay, me voy al curro."
+    },
+    {
+      "id": "w-pasta",
+      "word": "pasta",
+      "means": "Money. “Cuesta una pasta” means it costs a fortune.",
+      "say": "PAHS-tah",
+      "literal": "Dough.",
+      "example": "That new phone cost una pasta."
+    },
+    {
+      "id": "w-finde",
+      "word": "finde",
+      "means": "The weekend. Short for “fin de semana.”",
+      "say": "FEEN-deh",
+      "example": "Any plans for el finde?"
+    },
+    {
+      "id": "w-puente",
+      "word": "puente",
+      "means": "A long weekend, made by taking off the day between a holiday and the weekend.",
+      "say": "PWEN-teh",
+      "literal": "Bridge.",
+      "example": "Thursday's a holiday, so we're making a puente and heading to the coast."
+    },
+    {
+      "id": "w-venga",
+      "word": "¡Venga!",
+      "means": "Come on! OK! Also a cheery way to wrap up: “¡Venga, hasta luego!”",
+      "say": "BEN-gah",
+      "literal": "Come!",
+      "example": "¡Venga! We'll miss the train."
+    },
+    {
+      "id": "w-enchufe",
+      "word": "enchufe",
+      "means": "Connections; someone on the inside who can pull strings for you.",
+      "say": "en-CHOO-feh",
+      "literal": "Plug.",
+      "example": "He got the job without an interview. Tiene enchufe."
+    },
+    {
+      "id": "w-mogollon",
+      "word": "mogollón",
+      "means": "Loads; tons; a huge amount.",
+      "say": "moh-goh-YOHN",
+      "example": "There was mogollón de gente at the beach."
+    },
+    {
+      "id": "w-buen-rollo",
+      "word": "buen rollo",
+      "means": "Good vibes; a relaxed, friendly feeling.",
+      "say": "bwen ROH-yoh",
+      "literal": "Good roll.",
+      "example": "Great team, lots of buen rollo."
     }
   ]
 }

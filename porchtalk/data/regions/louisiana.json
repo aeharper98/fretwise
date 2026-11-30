@@ -97,6 +97,144 @@
       "text": "I'ma make a pass by Mama's.",
       "means": "I'm going to stop by Mama's for a bit.",
       "example": "Make a pass by the house after work."
+    },
+    {
+      "id": "first-make-a-roux",
+      "text": "First you make a roux.",
+      "means": "How every gumbo starts: flour stirred into hot oil, slow and steady, until it's the color of chocolate. Good advice for anything: start with the basics.",
+      "say": "roo",
+      "example": "Want to learn gumbo? First you make a roux, and you don't walk away from it."
+    },
+    {
+      "id": "throw-me-something",
+      "text": "Throw me something, mister!",
+      "means": "The cry of every parade-goer at Mardi Gras, begging the riders on the floats for beads, cups and doubloons.",
+      "example": "The kids up on the ladder yelled “Throw me something, mister!” at every float."
+    },
+    {
+      "id": "yeah-you-right",
+      "text": "Yeah, you right!",
+      "means": "You're absolutely right; you said it.",
+      "where": "New Orleans.",
+      "example": "Best po'boy in town? Yeah, you right."
+    },
+    {
+      "id": "lache-pas-la-patate",
+      "text": "Lâche pas la patate!",
+      "means": "Don't give up; hang in there.",
+      "literal": "Don't let go of the potato.",
+      "say": "lahsh pah lah pah-TAHT",
+      "example": "Tough semester, but lâche pas la patate, cher."
+    },
+    {
+      "id": "want-it-dressed",
+      "text": "You want it dressed?",
+      "means": "Do you want your po'boy with lettuce, tomato, pickles and mayo?",
+      "example": "Roast beef po'boy, dressed, with extra gravy."
+    },
+    {
+      "id": "geaux-tigers",
+      "text": "Geaux Tigers!",
+      "means": "Go LSU! The spelling borrows the French “-eaux” of Louisiana names like Breaux and Thibodeaux.",
+      "say": "go",
+      "example": "Geaux Tigers! Kickoff's at six."
+    },
+    {
+      "id": "ca-cest-bon",
+      "text": "Ça c'est bon!",
+      "means": "That's good! Usually said with a mouthful.",
+      "say": "sah say BAWN",
+      "example": "Taste that étouffée. Ça c'est bon!"
+    }
+  ],
+  "words": [
+    {
+      "id": "w-pirogue",
+      "word": "pirogue",
+      "means": "A small, flat-bottomed canoe, light enough to pole or paddle through a shallow bayou.",
+      "say": "PEE-rohg",
+      "example": "We took the pirogue back into the cypress to check the traps."
+    },
+    {
+      "id": "w-bayou",
+      "word": "bayou",
+      "means": "A slow, marshy stream or backwater where the water hardly seems to move.",
+      "origin": "Louisiana French, from the Choctaw word bayuk, a small stream.",
+      "example": "Our camp sits right on the bayou."
+    },
+    {
+      "id": "w-parrain",
+      "word": "parrain",
+      "means": "Your godfather. Your godmother is your nanan.",
+      "example": "My parrain taught me to fish when I was six."
+    },
+    {
+      "id": "w-krewe",
+      "word": "krewe",
+      "means": "A Carnival club that puts on a Mardi Gras parade or ball.",
+      "origin": "The Mistick Krewe of Comus, which first paraded in 1857, gave the old word “crew” its fancy spelling.",
+      "say": "crew",
+      "example": "Our krewe rolls the Saturday before Mardi Gras."
+    },
+    {
+      "id": "w-second-line",
+      "word": "second line",
+      "means": "The crowd that falls in behind a brass band and a parading club, dancing down the street and waving handkerchiefs. The club and the band are the first line.",
+      "example": "There's a second line coming down the street, grab your umbrella."
+    },
+    {
+      "id": "w-king-cake",
+      "word": "king cake",
+      "means": "A ring of sweet dough iced in purple, green and gold, eaten from Twelfth Night to Mardi Gras. Whoever gets the little plastic baby buys the next one.",
+      "example": "You got the baby, so you're bringing the king cake next week."
+    },
+    {
+      "id": "w-sno-ball",
+      "word": "sno-ball",
+      "means": "New Orleans shaved ice, fluffy as fresh snow and soaked in flavored syrup. Don't call it a snow cone.",
+      "example": "Let's get sno-balls. I want nectar cream."
+    },
+    {
+      "id": "w-galerie",
+      "word": "galerie",
+      "means": "A porch, especially the deep covered porch across the front of a Cajun house.",
+      "say": "gal-REE",
+      "example": "Everybody ended up out on the galerie after supper."
+    },
+    {
+      "id": "w-parish",
+      "word": "parish",
+      "means": "A county. Louisiana is the only state divided into parishes.",
+      "origin": "Local government lines were first drawn along the Catholic church parishes of colonial days, and the name stuck.",
+      "example": "She's the best cook in Lafourche Parish."
+    },
+    {
+      "id": "w-camp",
+      "word": "camp",
+      "means": "A weekend cabin for fishing and hunting, often up on stilts, out on the water or deep in the woods.",
+      "example": "We're going down to the camp this weekend."
+    },
+    {
+      "id": "w-mirliton",
+      "word": "mirliton",
+      "means": "A pale green, pear-shaped squash, also called chayote. Stuffed with shrimp, it's a holiday dish in New Orleans.",
+      "say": "MEL-ee-tawn",
+      "example": "Mama's making stuffed mirlitons for Thanksgiving."
+    },
+    {
+      "id": "w-zydeco",
+      "word": "zydeco",
+      "means": "The accordion-and-rubboard dance music of the Creoles of southwest Louisiana.",
+      "origin": "The usual explanation is the old song “Les haricots sont pas salés” (the snap beans aren't salty). Sung fast, “les haricots” sounds like “zydeco.”",
+      "say": "ZY-deh-koh",
+      "example": "Let's go two-step to some zydeco Saturday."
+    },
+    {
+      "id": "w-po-boy",
+      "word": "po'boy",
+      "means": "New Orleans's sandwich: fried shrimp, fried oysters or roast beef in gravy on crusty French bread.",
+      "origin": "The usual story credits Bennie and Clovis Martin, former streetcar men whose sandwich shop fed striking streetcar workers, the “poor boys,” in 1929.",
+      "example": "Nobody makes a fried oyster po'boy like that corner store."
     }
   ]
 }

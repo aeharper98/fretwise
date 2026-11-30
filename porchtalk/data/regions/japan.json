@@ -46,6 +46,158 @@
       "means": "Whoever stands out gets knocked down.",
       "literal": "The stake that sticks up gets hammered down.",
       "example": "He spoke up in the meeting and got scolded. Deru kui wa utareru."
+    },
+    {
+      "id": "neko-no-te",
+      "text": "猫の手も借りたい (Neko no te mo karitai)",
+      "means": "I'm so busy I'd take any help at all.",
+      "literal": "I'd even borrow a cat's paws.",
+      "example": "Three big orders at once and the shop is full. Neko no te mo karitai."
+    },
+    {
+      "id": "neko-ni-koban",
+      "text": "猫に小判 (Neko ni koban)",
+      "means": "Something precious, wasted on someone who can't appreciate it.",
+      "literal": "Gold coins to a cat.",
+      "example": "Buying him a first edition? He never reads. Neko ni koban."
+    },
+    {
+      "id": "ishibashi-o-tataite",
+      "text": "石橋を叩いて渡る (Ishibashi o tataite wataru)",
+      "means": "To be extra careful, even when it's surely safe.",
+      "literal": "Tap on a stone bridge before you cross it.",
+      "example": "She checked the stove three times before we left. Ishibashi o tataite wataru."
+    },
+    {
+      "id": "isogaba-maware",
+      "text": "急がば回れ (Isogaba maware)",
+      "means": "More haste, less speed. The sure way is often the quicker one.",
+      "literal": "If you're in a hurry, go the long way round.",
+      "example": "Skip the shortcut through the traffic jam. Isogaba maware."
+    },
+    {
+      "id": "junin-toiro",
+      "text": "十人十色 (Jūnin toiro)",
+      "means": "Everyone's different; to each their own.",
+      "literal": "Ten people, ten colours.",
+      "example": "Some love natto, some can't stand it. Jūnin toiro."
+    },
+    {
+      "id": "warau-kado",
+      "text": "笑う門には福来る (Warau kado ni wa fuku kitaru)",
+      "means": "Good luck comes to a cheerful home.",
+      "literal": "Fortune comes to the gate where people laugh.",
+      "example": "Money's tight, but we keep laughing. Warau kado ni wa fuku kitaru."
+    }
+  ],
+  "words": [
+    {
+      "id": "w-itadakimasu",
+      "word": "いただきます (itadakimasu)",
+      "means": "Said with hands together before eating: thanks for the food, and to everyone who brought it to the table.",
+      "say": "ee-tah-dah-kee-mahss",
+      "literal": "I humbly receive.",
+      "example": "Hands together, chopsticks ready: “Itadakimasu!”"
+    },
+    {
+      "id": "w-gochisosama",
+      "word": "ごちそうさま (gochisōsama)",
+      "means": "Said after a meal: thank you, that was a feast.",
+      "say": "go-chee-soh-sah-mah",
+      "literal": "(It was) a feast.",
+      "example": "Gochisōsama! That was the best curry I've had all year."
+    },
+    {
+      "id": "w-otsukaresama",
+      "word": "お疲れ様 (otsukaresama)",
+      "means": "Thanks for your hard work; good job today. Coworkers say it all day, and again when someone heads home.",
+      "say": "oh-tsoo-kah-reh-sah-mah",
+      "literal": "(You are) honourably tired.",
+      "example": "Heading home? Otsukaresama!"
+    },
+    {
+      "id": "w-yoroshiku",
+      "word": "よろしく (yoroshiku)",
+      "means": "Nice to meet you; please look after me; I'm counting on you. One word, many jobs.",
+      "say": "yoh-rosh-koo",
+      "example": "I'm the new guy on the team. Yoroshiku!"
+    },
+    {
+      "id": "w-yabai",
+      "word": "やばい (yabai)",
+      "means": "Dangerous or terrible, or, from younger people, totally amazing. The tone tells you which.",
+      "say": "yah-bye",
+      "example": "This ramen is yabai! You have to try it."
+    },
+    {
+      "id": "w-mottainai",
+      "word": "もったいない (mottainai)",
+      "means": "What a waste! For food left on the plate, or anything thrown out too soon.",
+      "say": "moht-tah-ee-nye",
+      "example": "You're throwing out that rice? Mottainai!"
+    },
+    {
+      "id": "w-shoganai",
+      "word": "しょうがない (shō ga nai)",
+      "means": "It can't be helped. Accept it and move on.",
+      "say": "shoh-gah-nye",
+      "literal": "There's no way (to do anything).",
+      "example": "The train's delayed again. Shō ga nai."
+    },
+    {
+      "id": "w-donmai",
+      "word": "ドンマイ (donmai)",
+      "means": "Never mind! Shake it off! Said to a teammate after a mistake.",
+      "say": "don-my",
+      "origin": "From the English “don't mind.”",
+      "example": "Missed the goal? Donmai, next one!"
+    },
+    {
+      "id": "w-tadaima",
+      "word": "ただいま (tadaima)",
+      "means": "I'm home! The family answers “okaeri,” welcome back.",
+      "say": "tah-dah-ee-mah",
+      "literal": "Just now.",
+      "example": "Tadaima! Okaeri, dinner's almost ready."
+    },
+    {
+      "id": "w-kuki-o-yomu",
+      "word": "空気を読む (kūki o yomu)",
+      "means": "To read the room: pick up on what nobody is saying out loud.",
+      "say": "koo-kee oh yoh-moo",
+      "literal": "To read the air.",
+      "example": "Everyone went quiet, so she changed the subject. That's kūki o yomu."
+    },
+    {
+      "id": "w-bochi-bochi",
+      "word": "ぼちぼち (bochi-bochi)",
+      "means": "So-so; getting by. In Osaka the classic shop greeting goes “Mōkarimakka?” (Making money?) “Bochi-bochi denna.” (Getting by.)",
+      "say": "boh-chee boh-chee",
+      "where": "Heard all over Japan, but that shop greeting is pure Osaka.",
+      "example": "How's business? Bochi-bochi."
+    },
+    {
+      "id": "w-ganbatte",
+      "word": "頑張って (ganbatte)",
+      "means": "Do your best! Hang in there! Good luck!",
+      "say": "gahn-baht-teh",
+      "example": "First day at the new job? Ganbatte!"
+    },
+    {
+      "id": "w-komorebi",
+      "word": "木漏れ日 (komorebi)",
+      "means": "Sunlight filtering through the leaves of trees.",
+      "say": "koh-moh-reh-bee",
+      "literal": "Tree-leaking sun.",
+      "example": "Lunch on a park bench in the komorebi under the maples."
+    },
+    {
+      "id": "w-tsundoku",
+      "word": "積ん読 (tsundoku)",
+      "means": "Buying books and letting them pile up unread.",
+      "say": "tsoon-doh-koo",
+      "origin": "A pun: “tsunde oku” (to pile things up and leave them) plus “doku” (reading).",
+      "example": "Another bookshop haul? Your tsundoku pile is taller than you."
     }
   ]
 }

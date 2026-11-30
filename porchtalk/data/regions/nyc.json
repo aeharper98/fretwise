@@ -97,6 +97,113 @@
       "means": "Succeed in New York and you can succeed anywhere.",
       "origin": "From “Theme from New York, New York” (1977); Frank Sinatra's 1980 recording made it the city's anthem.",
       "example": "Tiny apartment, big dreams. If you can make it there, you'll make it anywhere."
+    },
+    {
+      "id": "stand-clear",
+      "text": "Stand clear of the closing doors, please.",
+      "means": "The subway's recorded warning that the doors are about to shut. Don't hold them.",
+      "origin": "The voice is Charlie Pellett's, a Bloomberg Radio anchor who recorded it around 1999 for the subway's new cars.",
+      "example": "Too late, wait for the next one. Stand clear of the closing doors, please."
+    },
+    {
+      "id": "new-york-minute",
+      "text": "In a New York minute.",
+      "means": "In an instant. New York moves fast.",
+      "example": "Free tickets to the Garden? I'd say yes in a New York minute."
+    },
+    {
+      "id": "city-never-sleeps",
+      "text": "The city that never sleeps.",
+      "means": "New York, where something's always open and somebody's always up.",
+      "example": "Pizza at three in the morning? The city that never sleeps."
+    },
+    {
+      "id": "chopped-liver",
+      "text": "What am I, chopped liver?",
+      "means": "Hey, what about me? Why is everybody ignoring me?",
+      "example": "You thanked everybody at the table but me. What am I, chopped liver?"
+    }
+  ],
+  "words": [
+    {
+      "id": "w-egg-cream",
+      "word": "egg cream",
+      "means": "A fizzy fountain drink of chocolate syrup, milk and seltzer. There's no egg and no cream, and nobody knows for sure how it got the name.",
+      "example": "Two egg creams, and stir 'em good."
+    },
+    {
+      "id": "w-hero",
+      "word": "hero",
+      "means": "A sub sandwich on a long Italian roll.",
+      "example": "Chicken parm hero, extra sauce.",
+      "where": "New York City. In Westchester it turns into a wedge."
+    },
+    {
+      "id": "w-chopped-cheese",
+      "word": "chopped cheese",
+      "means": "A bodega sandwich: ground beef chopped up on the griddle with onions and melted cheese, piled on a hero roll.",
+      "example": "Chopped cheese and an iced tea, please.",
+      "where": "East Harlem, where a bodega called Hajji's is usually credited with it, and now all over the city."
+    },
+    {
+      "id": "w-black-and-white",
+      "word": "black-and-white cookie",
+      "means": "A big, soft cookie iced half chocolate, half vanilla.",
+      "example": "Get me a black-and-white from the deli counter."
+    },
+    {
+      "id": "w-super",
+      "word": "super",
+      "means": "The building superintendent, who fixes the heat, the leaks and pretty much everything else.",
+      "example": "The radiator's banging again. Call the super."
+    },
+    {
+      "id": "w-brownstone",
+      "word": "brownstone",
+      "means": "A row house faced with brown sandstone, with a tall stoop out front.",
+      "example": "They finally bought a brownstone in Park Slope.",
+      "where": "Brooklyn and Manhattan."
+    },
+    {
+      "id": "w-alternate-side",
+      "word": "alternate side",
+      "means": "The street-cleaning rule that makes you move your car to the other side of the street on set days.",
+      "example": "Can't stay out late, it's alternate side tomorrow and I gotta move the car."
+    },
+    {
+      "id": "w-gotham",
+      "word": "Gotham",
+      "means": "New York City.",
+      "example": "Nothing like Gotham in the fall.",
+      "origin": "Washington Irving first called the city Gotham in 1807, in his humor magazine Salmagundi. He borrowed the name of an English village whose people were famous in old stories for acting foolish."
+    },
+    {
+      "id": "w-knickerbocker",
+      "word": "Knickerbocker",
+      "means": "An old name for a New Yorker. The Knicks are short for the Knickerbockers.",
+      "example": "Go Knicks! That's Knickerbockers, for you tourists.",
+      "origin": "Washington Irving signed his comic 1809 history of New York with a made-up name, Diedrich Knickerbocker, an old Dutch New Yorker."
+    },
+    {
+      "id": "w-spaldeen",
+      "word": "spaldeen",
+      "means": "The pink rubber ball New York kids used for stickball and stoopball.",
+      "example": "All we needed for stickball was a broomstick and a spaldeen.",
+      "origin": "Most likely just the New York way of saying Spalding, the company that made it."
+    },
+    {
+      "id": "w-mensch",
+      "word": "mensch",
+      "means": "A good, decent person; someone you can count on.",
+      "example": "He drove his neighbor to every appointment. A real mensch.",
+      "origin": "From Yiddish."
+    },
+    {
+      "id": "w-nosh",
+      "word": "nosh",
+      "means": "A snack, or to snack.",
+      "example": "Grab a little nosh before the movie.",
+      "origin": "From Yiddish."
     }
   ]
 }

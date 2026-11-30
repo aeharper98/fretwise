@@ -47,6 +47,155 @@
       "means": "It costs an arm and a leg.",
       "literal": "It costs the eyes from your head.",
       "example": "A flat in Paris? Ça coûte les yeux de la tête."
+    },
+    {
+      "id": "metro-boulot-dodo",
+      "text": "Métro, boulot, dodo.",
+      "means": "The daily grind: commute, work, sleep, repeat.",
+      "literal": "Subway, work, sleep.",
+      "example": "Same thing every week: métro, boulot, dodo."
+    },
+    {
+      "id": "revenons-a-nos-moutons",
+      "text": "Revenons à nos moutons.",
+      "means": "Let's get back to the subject.",
+      "literal": "Let's get back to our sheep.",
+      "origin": "From La Farce de Maître Pathelin, a 15th-century comedy, where a judge keeps pulling a muddled cloth merchant back to the case of his stolen sheep.",
+      "example": "Enough about the holidays. Revenons à nos moutons: the budget."
+    },
+    {
+      "id": "il-pleut-des-cordes",
+      "text": "Il pleut des cordes.",
+      "means": "It's pouring.",
+      "literal": "It's raining ropes.",
+      "example": "Take an umbrella, il pleut des cordes."
+    },
+    {
+      "id": "occupe-toi-de-tes-oignons",
+      "text": "Occupe-toi de tes oignons!",
+      "means": "Mind your own business!",
+      "literal": "Look after your own onions!",
+      "example": "Who I'm dating? Occupe-toi de tes oignons!"
+    },
+    {
+      "id": "trois-pattes-a-un-canard",
+      "text": "Ça ne casse pas trois pattes à un canard.",
+      "means": "It's nothing special; nothing to write home about.",
+      "literal": "It doesn't break three legs off a duck.",
+      "example": "The new café? Ça ne casse pas trois pattes à un canard."
+    },
+    {
+      "id": "coeur-d-artichaut",
+      "text": "Il a un cœur d'artichaut.",
+      "means": "He falls in love with everyone.",
+      "literal": "He has an artichoke heart (a leaf for everybody).",
+      "example": "A new crush every week? Il a un cœur d'artichaut."
+    }
+  ],
+  "words": [
+    {
+      "id": "w-pote",
+      "word": "pote",
+      "means": "A buddy; a mate. “C'est mon pote” means “He's my buddy.”",
+      "say": "pot",
+      "example": "I'm off to the cinema avec mes potes."
+    },
+    {
+      "id": "w-sympa",
+      "word": "sympa",
+      "means": "Nice; friendly; pleasant. Short for “sympathique.”",
+      "say": "san-PAH",
+      "example": "Your friends are really sympa."
+    },
+    {
+      "id": "w-bof",
+      "word": "bof",
+      "means": "Meh. The French shrug in one syllable.",
+      "say": "boff",
+      "example": "How was the film? Bof."
+    },
+    {
+      "id": "w-verlan",
+      "word": "verlan",
+      "means": "Slang made by flipping a word's syllables around.",
+      "say": "vair-LAHN",
+      "origin": "The word itself is “l'envers” (the reverse), turned around.",
+      "example": "In verlan, “fou” becomes “ouf” and “louche” becomes “chelou.”"
+    },
+    {
+      "id": "w-ouf",
+      "word": "ouf",
+      "means": "Crazy; amazing. It's “fou” (crazy) in verlan.",
+      "say": "oof",
+      "example": "Did you see that goal? C'est ouf!"
+    },
+    {
+      "id": "w-chelou",
+      "word": "chelou",
+      "means": "Weird; shady. It's “louche” in verlan.",
+      "say": "sheh-LOO",
+      "example": "That alley looks a bit chelou. Let's go round."
+    },
+    {
+      "id": "w-bouffe",
+      "word": "la bouffe",
+      "means": "Food; grub. “Bouffer” is to eat.",
+      "say": "lah BOOF",
+      "example": "The party was great, and the bouffe was even better."
+    },
+    {
+      "id": "w-chouette",
+      "word": "chouette",
+      "means": "Great! Lovely!",
+      "say": "shoo-ET",
+      "literal": "Owl.",
+      "example": "You're coming on Saturday? Chouette!"
+    },
+    {
+      "id": "w-nickel",
+      "word": "nickel",
+      "means": "Spotless; perfect; just right.",
+      "say": "nee-KEL",
+      "example": "We scrubbed all morning and now the flat is nickel."
+    },
+    {
+      "id": "w-galere",
+      "word": "galère",
+      "means": "A hassle; a real ordeal. “Quelle galère!” means “What a nightmare!”",
+      "say": "gah-LAIR",
+      "literal": "Galley (a ship rowed by convicts).",
+      "example": "Strike, no trains, three buses to get home. Quelle galère!"
+    },
+    {
+      "id": "w-grasse-mat",
+      "word": "la grasse mat'",
+      "means": "A lie-in. “Faire la grasse mat'” is to sleep in late.",
+      "say": "lah grahss MAHT",
+      "literal": "The fat morning.",
+      "example": "Sunday, no alarm: grasse mat' until eleven."
+    },
+    {
+      "id": "w-la-bise",
+      "word": "la bise",
+      "means": "The greeting kiss on each cheek. Two is usual; some regions do three or even four.",
+      "say": "lah BEEZ",
+      "example": "Arriving at the party means faire la bise with everyone."
+    },
+    {
+      "id": "w-chocolatine",
+      "word": "chocolatine",
+      "means": "The chocolate pastry the rest of France calls a pain au chocolat. People argue about it with real passion.",
+      "say": "shoh-koh-lah-TEEN",
+      "where": "The south-west: Toulouse, Bordeaux and around.",
+      "example": "In Toulouse, ask for une chocolatine, not a pain au chocolat."
+    },
+    {
+      "id": "w-ras-le-bol",
+      "word": "ras-le-bol",
+      "means": "Fed up. “J'en ai ras-le-bol!” means “I've had it up to here!”",
+      "say": "rahl-BOL",
+      "literal": "Brim of the bowl.",
+      "example": "Third rainy weekend in a row. J'en ai ras-le-bol!"
     }
   ]
 }

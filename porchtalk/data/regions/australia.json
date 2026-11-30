@@ -43,9 +43,9 @@
     },
     {
       "id": "servo-bottle-o",
-      "text": "Stop at the servo, then the bottle-o.",
-      "means": "Stop at the gas station, then the liquor store.",
-      "example": "Need ice? Stop at the servo, then the bottle-o."
+      "text": "Pull into the servo.",
+      "means": "Stop at the gas station. “Servo” is short for service station.",
+      "example": "Running on empty. Pull into the servo."
     },
     {
       "id": "chuck-a-sickie",
@@ -72,6 +72,149 @@
       "means": "That's hard work.",
       "origin": "“Yakka” probably comes from an Aboriginal language of the Brisbane area, Yagara.",
       "example": "Shearing all day is hard yakka."
+    },
+    {
+      "id": "fair-go",
+      "text": "Give us a fair go!",
+      "means": "Give me a fair chance! A fair go for everyone is an old Australian ideal.",
+      "example": "Let her finish her sentence. Give her a fair go."
+    },
+    {
+      "id": "pork-chop",
+      "text": "Don't carry on like a pork chop.",
+      "means": "Stop making a silly fuss.",
+      "example": "It's only a scratch. Don't carry on like a pork chop."
+    },
+    {
+      "id": "spit-the-dummy",
+      "text": "Don't spit the dummy.",
+      "means": "Don't throw a tantrum. A dummy is a baby's pacifier.",
+      "example": "The umpire got it wrong, but don't spit the dummy."
+    },
+    {
+      "id": "happy-as-larry",
+      "text": "Happy as Larry.",
+      "means": "Very happy indeed.",
+      "origin": "Nobody knows who Larry was. A favourite story names the boxer Larry Foley, but nobody has proved it.",
+      "example": "Give the dog a bone and he's happy as Larry.",
+      "also": [
+        "newzealand"
+      ]
+    },
+    {
+      "id": "black-stump",
+      "text": "Out beyond the black stump.",
+      "means": "Way out in the remote outback, past the edge of anywhere.",
+      "origin": "Several towns, among them Coolah in New South Wales and Blackall in Queensland, claim the original black stump. None has proved it.",
+      "example": "Their cattle station's out beyond the black stump."
+    },
+    {
+      "id": "done-like-a-dinner",
+      "text": "We were done like a dinner.",
+      "means": "We were thoroughly beaten.",
+      "example": "Lost the grand final by ten goals. Done like a dinner."
+    }
+  ],
+  "words": [
+    {
+      "id": "w-gday",
+      "word": "G'day",
+      "means": "Hello. Usually followed by “How ya going?”, which means “How are you?”",
+      "example": "G'day, how ya going?"
+    },
+    {
+      "id": "w-brekkie",
+      "word": "brekkie",
+      "means": "Breakfast. Aussies shorten nearly every word they can, then stick -ie or -o on the end.",
+      "example": "Let's grab brekkie at the café on the corner."
+    },
+    {
+      "id": "w-avo",
+      "word": "avo",
+      "means": "Avocado. Smashed avo on toast is the classic café breakfast.",
+      "example": "I'll have the smashed avo and a flat white, thanks."
+    },
+    {
+      "id": "w-ute",
+      "word": "ute",
+      "means": "A pickup truck. Short for “utility vehicle.”",
+      "example": "Chuck the surfboards in the back of the ute.",
+      "also": [
+        "newzealand"
+      ]
+    },
+    {
+      "id": "w-esky",
+      "word": "esky",
+      "means": "A portable cooler for food and drinks.",
+      "origin": "Esky started out as a brand name, on a portable ice box from the 1950s.",
+      "example": "Pack the sandwiches and plenty of ice in the esky."
+    },
+    {
+      "id": "w-doona",
+      "word": "doona",
+      "means": "A duvet; the thick, puffy quilt on the bed.",
+      "example": "It's freezing tonight. Grab the doona."
+    },
+    {
+      "id": "w-tradie",
+      "word": "tradie",
+      "means": "A tradesperson: a plumber, electrician, builder or carpenter.",
+      "example": "The tradie's coming Tuesday to fix the hot water."
+    },
+    {
+      "id": "w-heaps",
+      "word": "heaps",
+      "means": "A lot; very much.",
+      "example": "Thanks heaps for the lift!",
+      "also": [
+        "newzealand"
+      ]
+    },
+    {
+      "id": "w-woop-woop",
+      "word": "woop woop",
+      "means": "Anywhere a long, long way from town; the middle of nowhere.",
+      "example": "They bought a farm out woop woop, three hours from the nearest shop."
+    },
+    {
+      "id": "w-cooee",
+      "word": "cooee",
+      "means": "A long, high call for finding each other in the bush. “Within cooee” means close by.",
+      "say": "KOO-ee",
+      "origin": "From Dharug, the language of the Sydney area. It was one of the first Aboriginal words the British colonists took up.",
+      "example": "The beach is within cooee of the house."
+    },
+    {
+      "id": "w-democracy-sausage",
+      "word": "democracy sausage",
+      "means": "A barbecued sausage on a slice of bread, from the sausage sizzle at a polling place on election day.",
+      "origin": "First recorded in 2012. The Australian National Dictionary Centre made it Word of the Year in 2016.",
+      "example": "Vote first, then grab a democracy sausage on the way out."
+    },
+    {
+      "id": "w-ripper",
+      "word": "ripper",
+      "means": "Excellent; terrific. “You little ripper!” is a shout of pure delight.",
+      "example": "Free upgrade to a sea view? You little ripper!"
+    },
+    {
+      "id": "w-dob-in",
+      "word": "dob in",
+      "means": "To tell on someone; to report them.",
+      "example": "My little brother dobbed me in for eating the last biscuit.",
+      "also": [
+        "newzealand"
+      ]
+    },
+    {
+      "id": "w-stickybeak",
+      "word": "stickybeak",
+      "means": "A nosy person. To “have a stickybeak” is to take a nosy look.",
+      "example": "Slow down, I want a stickybeak at that house for sale.",
+      "also": [
+        "newzealand"
+      ]
     }
   ]
 }
