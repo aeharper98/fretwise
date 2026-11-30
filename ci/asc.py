@@ -78,7 +78,17 @@ def call(method, path, body=None, api=None):
 
 
 def errors(r):
-    return '; '.join(f"{e.get('title', '')}: {e.get('detail', '')}" for e in r.get('errors', [])) or json.dumps(r)[:400]
+    """Apple's error list as one line. A 409 like "not in valid state" keeps the reasons in
+    meta.associatedErrors ({resource path: [errors]}), so those are listed too."""
+    out = []
+    for e in r.get('errors', []):
+        out.append(f"{e.get('title', '')}: {e.get('detail', '')}")
+        assoc = (e.get('meta') or {}).get('associatedErrors') or {}
+        for where, errs in (assoc.items() if isinstance(assoc, dict) else [('', assoc)]):
+            for a in errs if isinstance(errs, list) else [errs]:
+                if isinstance(a, dict):
+                    out.append(f"[{where}] {a.get('title', '')}: {a.get('detail', '')}")
+    return '; '.join(out) or json.dumps(r)[:400]
 
 
 def bundle_id(identifier):
