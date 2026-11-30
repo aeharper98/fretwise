@@ -48,7 +48,7 @@ enum PlaceChoice: String, AppEnum {
 
     static var caseDisplayRepresentations: [PlaceChoice: DisplayRepresentation] {
         [
-            .here: "Where I am",
+            .here: "Same as the app",
             .alaska: "Alaska",
             .appalachia: "Appalachia",
             .california: "California",

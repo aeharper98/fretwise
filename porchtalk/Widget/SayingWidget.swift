@@ -62,35 +62,43 @@ struct SayingProvider: AppIntentTimelineProvider {
     func snapshot(for configuration: PlaceIntent, in context: Context) async -> SayingEntry {
         if context.isPreview { return placeholder(in: context) }
         let (place, missing) = await resolve(configuration, wait: 2)
-        let saying = SayingPicker.saying(for: place, at: .now, mix: configuration.show.mix)
+        let saying = SayingPicker.saying(for: place, on: .now, mix: configuration.show.mix)
         return SayingEntry(date: .now, saying: saying, place: place, needsLocation: missing)
     }
 
     func timeline(for configuration: PlaceIntent, in context: Context) async -> Timeline<SayingEntry> {
         let (place, missing) = await resolve(configuration, wait: 5)
         let now = Date()
-        let hour = Calendar.current.dateInterval(of: .hour, for: now)?.start ?? now
-        // a new saying each hour; after three hours the widget asks again, which also notices if you've moved
-        let entries = (0..<4).map { i -> SayingEntry in
-            let date = i == 0 ? now : hour.addingTimeInterval(Double(i) * 3600)
-            return SayingEntry(date: date, saying: SayingPicker.saying(for: place, at: date, mix: configuration.show.mix),
-                               place: place, needsLocation: missing)
+        let calendar = Calendar.current
+        let midnight = calendar.date(byAdding: .day, value: 1, to: calendar.startOfDay(for: now)) ?? now.addingTimeInterval(86_400)
+        // today's saying now and tomorrow's at midnight; every few hours the widget looks again,
+        // which is how it notices that you've moved (and so gets that place's saying)
+        let entries = [now, midnight].map { date in
+            SayingEntry(date: date, saying: SayingPicker.saying(for: place, on: date, mix: configuration.show.mix),
+                        place: place, needsLocation: missing)
         }
-        return Timeline(entries: entries, policy: .atEnd)
+        return Timeline(entries: entries, policy: .after(now.addingTimeInterval(3 * 3600)))
     }
 
     /// The place to draw from, and whether it's only a stand-in because location isn't available yet.
+    /// Set to a region: that region. Otherwise the app's place, so the two show the same saying:
+    /// a place picked in the app always, and a place found by location while you're still near it.
+    /// Away from it (or before the app has run), the widget finds where you are itself.
     private func resolve(_ configuration: PlaceIntent, wait: TimeInterval) async -> (Place, Bool) {
         if configuration.place != .here, let region = Library.shared.region(configuration.place.rawValue) {
             return (Place(name: region.name, regions: [region.id]), false)
         }
+        let shared = SharedPlace.load()
+        if let shared, shared.picked { return (shared.place, false) }
         if let location = await WidgetLocator.shared.location(timeout: wait) {
+            if let app = shared?.place, PlaceCache.fits(app, location) { return (app, false) }
             if PlaceCache.fits(PlaceCache.last, location), let cached = PlaceCache.last { return (cached, false) }
             if let found = await PlaceFinder.place(for: location, timeout: wait + 1) {
                 PlaceCache.last = found
                 return (found, false)
             }
         }
+        if let app = shared?.place { return (app, false) }
         if let cached = PlaceCache.last { return (cached, false) }
         return (.anywhere, true)
     }

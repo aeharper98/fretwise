@@ -34,7 +34,7 @@ final class AppModel: NSObject, ObservableObject, CLLocationManagerDelegate {
     }
 
     // Screenshot mode, from launch arguments (see porchtalk/tools/screenshots.sh): a fixed place,
-    // a fixed saying for the hour, and a screen to open, so App Store screenshots come out the same.
+    // a fixed saying for the day, and a screen to open, so App Store screenshots come out the same.
     @Published var shotLock: Saying?
     @Published var shotRegion: Region?
     private(set) var pinnedNow: Saying?
@@ -95,11 +95,19 @@ final class AppModel: NSObject, ObservableObject, CLLocationManagerDelegate {
     private func refreshPlace() {
         if let shotPlace {
             place = shotPlace
-        } else if let id = pickedRegion, let region = Library.shared.region(id) {
+            return
+        }
+        let before = place
+        if let id = pickedRegion, let region = Library.shared.region(id) {
             place = Place(name: region.name, regions: [region.id])
         } else {
             place = found ?? .anywhere
         }
+        // the widget reads this to show the same saying as the app
+        if pickedRegion != nil || found != nil {
+            SharedPlace.save(place, picked: pickedRegion != nil)
+        }
+        if place != before { WidgetCenter.shared.reloadAllTimelines() }
     }
 
     nonisolated func locationManagerDidChangeAuthorization(_ manager: CLLocationManager) {

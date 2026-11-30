@@ -6,7 +6,7 @@ struct HereView: View {
     @EnvironmentObject private var model: AppModel
     @State private var picking = false
 
-    private var now: Saying? { model.pinnedNow ?? SayingPicker.saying(for: model.place, at: .now) }
+    private var now: Saying? { model.pinnedNow ?? SayingPicker.saying(for: model.place, on: .now) }
     private var more: [Saying] { SayingPicker.pool(for: model.place).filter { $0.id != now?.id && !$0.isWord } }
     private var words: [Saying] { SayingPicker.pool(for: model.place).filter { $0.id != now?.id && $0.isWord } }
 
@@ -18,8 +18,12 @@ struct HereView: View {
                     .listRowInsets(EdgeInsets(top: 8, leading: 4, bottom: 8, trailing: 4))
             }
             if let now {
-                Section("On your Lock Screen this hour") {
+                Section {
                     NavigationLink(value: now) { QuoteCard(saying: now) }
+                } header: {
+                    Text("Today's saying")
+                } footer: {
+                    Text("The same one is on your Lock Screen widget. A new one comes tomorrow, or as soon as you're somewhere new.")
                 }
             }
             Section {
@@ -210,13 +214,13 @@ struct WidgetHelpView: View {
                     step(2, "Tap Customize, then choose the Lock Screen.")
                     step(3, "Tap the widget area under the clock and choose Porch Talk. The wide one shows the whole saying.")
                     step(4, "On iOS 26 you can drag the widget row down to the bottom of the screen, just above the flashlight and camera.")
-                    step(5, "Tap Done. A new saying shows up every hour; tap it to read what it means.")
+                    step(5, "Tap Done. A new saying shows up every day, and right away when you're somewhere new. Tap it to read what it means.")
                 } header: {
                     Text("Lock Screen")
                 }
                 Section {
                     step(1, "Touch and hold the Porch Talk widget on your Lock Screen or Home Screen, then tap Edit Widget.")
-                    step(2, "Leave Place on Where I am, or pick a region to get its sayings wherever you are.")
+                    step(2, "Leave Place on Same as the app, or pick a region to get its sayings wherever you are.")
                 } header: {
                     Text("Sayings from somewhere else")
                 }

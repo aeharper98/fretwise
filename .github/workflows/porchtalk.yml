@@ -76,6 +76,13 @@ jobs:
             CURRENT_PROJECT_VERSION="${{ github.run_number }}" \
             archive
 
+      # An unsigned app has no entitlements for the export to keep, so sign it (and the widget) ad hoc
+      # with PorchTalk.entitlements first: a keychain group the app and widget share.
+      - name: Add the entitlements
+        run: |
+          cp -R "$RUNNER_TEMP/PorchTalk.xcarchive" "$RUNNER_TEMP/PorchTalk-unsigned.xcarchive"
+          ci/presign.sh "$RUNNER_TEMP/PorchTalk.xcarchive" porchtalk/PorchTalk.entitlements
+
       - name: Sign for the App Store
         run: |
           write_options() {
@@ -95,25 +102,36 @@ jobs:
           }
           write_options export
           write_options upload
-          xcodebuild -exportArchive \
-            -archivePath "$RUNNER_TEMP/PorchTalk.xcarchive" \
-            -exportOptionsPlist "$RUNNER_TEMP/ExportOptions-export.plist" \
-            -exportPath "$RUNNER_TEMP/export" \
-            -allowProvisioningUpdates \
-            -authenticationKeyPath "$ASC_KEY_PATH" \
-            -authenticationKeyID "$ASC_KEY_ID" \
-            -authenticationKeyIssuerID "$ASC_ISSUER_ID"
+          export_to() {
+            rm -rf "$RUNNER_TEMP/export"
+            xcodebuild -exportArchive \
+              -archivePath "$1" \
+              -exportOptionsPlist "$RUNNER_TEMP/ExportOptions-export.plist" \
+              -exportPath "$RUNNER_TEMP/export" \
+              -allowProvisioningUpdates \
+              -authenticationKeyPath "$ASC_KEY_PATH" \
+              -authenticationKeyID "$ASC_KEY_ID" \
+              -authenticationKeyIssuerID "$ASC_ISSUER_ID"
+          }
+          ARCHIVE="$RUNNER_TEMP/PorchTalk.xcarchive"
+          if ! export_to "$ARCHIVE"; then
+            echo "::warning::Signing with the shared keychain group failed (see above). Shipping without it: the widget then finds its place on its own."
+            ARCHIVE="$RUNNER_TEMP/PorchTalk-unsigned.xcarchive"
+            export_to "$ARCHIVE"
+          fi
+          echo "ARCHIVE=$ARCHIVE" >> "$GITHUB_ENV"
           IPA=$(ls "$RUNNER_TEMP"/export/*.ipa | head -1)
           ls -la "$RUNNER_TEMP/export"
           unzip -q "$IPA" -d "$RUNNER_TEMP/ipa"
           echo "Inside the app:"; ls "$RUNNER_TEMP"/ipa/Payload/*.app/PlugIns
-          ci/check-entitlements.sh "$IPA" application-identifier
+          ci/check-entitlements.sh "$IPA" application-identifier '?keychain-access-groups'
+          codesign -d --entitlements - --xml "$RUNNER_TEMP"/ipa/Payload/*.app/PlugIns/*.appex 2>/dev/null | plutil -p - || true
 
       - name: Upload to TestFlight
         if: steps.asc.outputs.upload == 'true'
         run: |
           xcodebuild -exportArchive \
-            -archivePath "$RUNNER_TEMP/PorchTalk.xcarchive" \
+            -archivePath "$ARCHIVE" \
             -exportOptionsPlist "$RUNNER_TEMP/ExportOptions-upload.plist" \
             -exportPath "$RUNNER_TEMP/upload" \
             -allowProvisioningUpdates \

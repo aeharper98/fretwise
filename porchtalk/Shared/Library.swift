@@ -117,20 +117,20 @@ enum SayingPicker {
         return out.isEmpty ? library.sayings : out
     }
 
-    /// The saying (or word) for the hour that holds `date`. Each day walks the pool in a fresh
-    /// shuffled order, so the lock screen changes every hour without repeats. Two of every three
-    /// come from the most local region, and with `.both` two sayings go by for every word.
-    static func saying(for place: Place, at date: Date, mix: Mix = .both) -> Saying? {
-        let order = dayOrder(for: place, at: date, mix: mix)
+    /// Today's saying (or word) for a place: one a day. Each place has its own fixed shuffled order
+    /// and each day takes the next one, so nothing repeats until the whole list has gone by, and
+    /// the app and the widget agree. Moving somewhere new starts that place's list. Two of every
+    /// three come from the most local region, and with `.both` two sayings go by for every word.
+    static func saying(for place: Place, on date: Date, mix: Mix = .both) -> Saying? {
+        let order = order(for: place, mix: mix)
         guard !order.isEmpty else { return nil }
-        let hour = Calendar.current.component(.hour, from: date)
-        return order[hour % order.count]
+        let day = Calendar.current.ordinality(of: .day, in: .era, for: date) ?? 0
+        return order[day % order.count]
     }
 
-    static func dayOrder(for place: Place, at date: Date, mix: Mix) -> [Saying] {
+    static func order(for place: Place, mix: Mix) -> [Saying] {
         let all = pool(for: place)
-        let day = Calendar.current.ordinality(of: .day, in: .era, for: date) ?? 0
-        var rng = SeededRandom(seed: UInt64(day) &* 0x9E37_79B9_7F4A_7C15 ^ stableHash(place.regions.joined(separator: ",")))
+        var rng = SeededRandom(seed: stableHash(place.regions.joined(separator: ",") + "|" + mix.rawValue))
         let sayings = localFirst(all.filter { !$0.isWord }, place: place, rng: &rng)
         let words = localFirst(all.filter { $0.isWord }, place: place, rng: &rng)
         switch mix {

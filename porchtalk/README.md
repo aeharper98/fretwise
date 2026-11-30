@@ -1,12 +1,12 @@
 # Porch Talk
 
-A lock screen widget that shows a saying people say where you are, a new one every hour. Tap it and
+A lock screen widget that shows a saying people say where you are, a new one every day (and right away when you move somewhere new). Tap it and
 the app explains what it means, where you'll hear it, where it comes from (when anyone knows), and how
 to use it, with Hear it (read aloud in the region's accent where iOS has one), Save and Share.
 
 - **Widget**: Lock Screen (rectangular and inline) and Home Screen (small and medium). Touch and hold,
   Edit Widget, to set it to a region instead of where you are.
-- **App**: Here (where you are, this hour's saying, more from around here), Explore (every region),
+- **App**: Here (where you are, today's saying, more from around here), Explore (every region),
   Saved.
 - **Where you are**: the app and the widget each find your location (While Using the App or Widgets),
   reverse geocode it to a country, state and town, and match that against `data/places.json`. No

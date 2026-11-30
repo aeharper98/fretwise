@@ -35,6 +35,8 @@
 	<false/>
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
+	<key>PorchTalkTeam</key>
+	<string>$(DEVELOPMENT_TEAM)</string>
 	<key>NSLocationWhenInUseUsageDescription</key>
 	<string>Porch Talk uses your location to show sayings from where you are, in the app and in its widgets. It only looks up your town and region.</string>
 	<key>UILaunchScreen</key>

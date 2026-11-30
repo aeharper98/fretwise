@@ -87,7 +87,7 @@ def swift_enum(library):
     lines += [f"    case {r['id']}" for r in library['regions']]
     lines += ['', '    static var typeDisplayRepresentation: TypeDisplayRepresentation { "Place" }', '',
               '    static var caseDisplayRepresentations: [PlaceChoice: DisplayRepresentation] {', '        [',
-              '            .here: "Where I am",']
+              '            .here: "Same as the app",']
     lines += [f"            .{r['id']}: {json.dumps(r['name'], ensure_ascii=False)}," for r in library['regions']]
     lines += ['        ]', '    }', '}', '']
     return '\n'.join(lines)

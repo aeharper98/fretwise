@@ -26,7 +26,7 @@ struct LockScreenMock: View {
                 VStack(spacing: 10) {
                     Text("Sayings from where you are")
                         .font(.system(size: 30, weight: .bold, design: .serif))
-                    Text("A new one every hour, right on your Lock Screen.")
+                    Text("A new one every day, right on your Lock Screen.")
                         .font(.system(size: 17, weight: .medium))
                         .opacity(0.85)
                 }
