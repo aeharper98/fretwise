@@ -12,7 +12,7 @@ website; when they're missing the submit step says so.
 
 Uses asc.py for the API key (ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_PATH).
 """
-import hashlib, json, os, sys, time, urllib.parse, urllib.request
+import hashlib, json, os, re, sys, time, urllib.parse, urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import asc  # noqa: E402
@@ -20,8 +20,9 @@ import asc  # noqa: E402
 EDITABLE = {'PREPARE_FOR_SUBMISSION', 'DEVELOPER_REJECTED', 'REJECTED', 'METADATA_REJECTED',
             'INVALID_BINARY', 'WAITING_FOR_REVIEW'}
 BOOLEAN_RATINGS = {'gambling', 'unrestrictedWebAccess', 'lootBox', 'messagingAndChat', 'parentalControls',
-                   'ageAssurance', 'userGeneratedContent', 'advertising', 'healthOrWellnessTopics', 'seventeenPlus'}
-SKIP_RATINGS = {'kidsAgeBand', 'developerAgeRatingInfoUrl'}
+                   'ageAssurance', 'userGeneratedContent', 'advertising', 'healthOrWellnessTopics', 'seventeenPlus',
+                   'datingAndRelationships', 'sharedLocation', 'socialMedia', 'socialMediaAgeRestricted'}
+SKIP_RATINGS = {'kidsAgeBand', 'developerAgeRatingInfoUrl', 'gracRatingClassificationNumber'}
 problems = []
 
 
@@ -115,19 +116,28 @@ def age_rating(info):
     attrs = {}
     for k, v in decl['attributes'].items():
         if k in SKIP_RATINGS:
+            if v == 'NONE':   # an earlier version of this script filled these in; they should be empty
+                attrs[k] = None
             continue
         if k in BOOLEAN_RATINGS or isinstance(v, bool):
             attrs[k] = False
         elif v is None or isinstance(v, str):
             attrs[k] = 'NONE'
-    print('Age rating answers:', json.dumps(attrs, sort_keys=True))
-    r = send('PATCH', f"/ageRatingDeclarations/{decl['id']}",
-             {'data': {'type': 'ageRatingDeclarations', 'id': decl['id'], 'attributes': attrs}}, 'Age rating')
-    if r is None:
-        # try again one answer at a time, so one unexpected field doesn't block the rest
-        for k, v in attrs.items():
-            asc.call('PATCH', f"/ageRatingDeclarations/{decl['id']}",
-                     {'data': {'type': 'ageRatingDeclarations', 'id': decl['id'], 'attributes': {k: v}}})
+    # Apple keeps adding questions. When it says one wants a yes/no instead of a frequency, answer
+    # it "no" and try again, so a new question doesn't hold up the rest.
+    for _ in range(3):
+        st, r = asc.call('PATCH', f"/ageRatingDeclarations/{decl['id']}",
+                         {'data': {'type': 'ageRatingDeclarations', 'id': decl['id'], 'attributes': attrs}})
+        if st in (200, 201):
+            print('Age rating: done (every question answered none or no)')
+            return
+        wrong = re.findall(r"attribute '(\w+)'\. Expected a BOOLEAN", asc.errors(r))
+        if not wrong:
+            break
+        for k in wrong:
+            attrs[k] = False
+    problems.append(f'age rating: {asc.errors(r)}')
+    print(f'::warning::Age rating failed ({st}): {asc.errors(r)}')
 
 
 def content_rights(app):
