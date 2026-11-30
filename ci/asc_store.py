@@ -123,6 +123,8 @@ def age_rating(info):
             attrs[k] = False
         elif v is None or isinstance(v, str):
             attrs[k] = 'NONE'
+    if 'ageRatingOverrideV2' in attrs:   # Apple refuses the old override field next to its replacement
+        attrs.pop('ageRatingOverride', None)
     # Apple keeps adding questions. When it says one wants a yes/no instead of a frequency, answer
     # it "no" and try again, so a new question doesn't hold up the rest.
     for _ in range(3):
