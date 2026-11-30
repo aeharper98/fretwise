@@ -20,6 +20,18 @@ final class AppModel: NSObject, ObservableObject, CLLocationManagerDelegate {
     @Published var opened: Saying?
     @Published var showWidgetHelp = false
     @Published var tab: AppTab = .here
+    @Published var suggesting: Suggestion?
+
+    /// Opens the suggestion form, filled in with where you are (and the saying, for a fix).
+    func suggest(_ kind: Suggestion.Kind, about saying: Saying? = nil) {
+        var s = Suggestion(kind: kind)
+        s.whereSaid = place.regions.isEmpty ? "" : place.name
+        if let saying {
+            s.text = saying.text
+            s.whereSaid = saying.regions.compactMap { Library.shared.region($0)?.name }.joined(separator: ", ")
+        }
+        suggesting = s
+    }
 
     // Screenshot mode, from launch arguments (see porchtalk/tools/screenshots.sh): a fixed place,
     // a fixed saying for the hour, and a screen to open, so App Store screenshots come out the same.

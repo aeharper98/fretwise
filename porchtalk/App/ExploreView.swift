@@ -2,8 +2,17 @@ import SwiftUI
 
 /// Browse every region's sayings.
 struct ExploreView: View {
+    @EnvironmentObject private var model: AppModel
+
     var body: some View {
         List {
+            Section {
+                Button {
+                    model.suggest(.saying)
+                } label: {
+                    Label("Know one we're missing? Suggest it", systemImage: "plus.bubble")
+                }
+            }
             ForEach(RegionGroups.all, id: \.title) { shelf in
                 Section(shelf.title) {
                     ForEach(shelf.regions) { region in
@@ -163,6 +172,13 @@ struct SayingDetailView: View {
                         }
                     }
                 }
+                Button {
+                    model.suggest(.fix, about: saying)
+                } label: {
+                    Label("Something not right? Suggest a fix", systemImage: "exclamationmark.bubble")
+                        .font(.footnote)
+                }
+                .padding(.top, 8)
             }
             .padding(20)
             .frame(maxWidth: .infinity, alignment: .leading)

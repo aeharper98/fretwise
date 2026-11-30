@@ -1,0 +1,40 @@
+name: Porch Talk saying
+description: Suggest a saying or word for Porch Talk, or a fix to one that's already in it.
+title: "Porch Talk: "
+labels: ["porchtalk"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for adding to Porch Talk! Tell us something people say where you live. We read every suggestion and add the ones we can confirm. Suggestions here are public.
+  - type: input
+    id: saying
+    attributes:
+      label: The saying or word
+      placeholder: "God willin' and the creek don't rise"
+    validations:
+      required: true
+  - type: textarea
+    id: meaning
+    attributes:
+      label: What it means
+      placeholder: If all goes to plan, barring something nobody can help.
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where people say it
+      placeholder: East Tennessee
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else
+      description: How to say it, an example, where it comes from (and how you know), or what's wrong with the one in the app.
+  - type: input
+    id: credit
+    attributes:
+      label: Name for credit (optional)
+      description: If we add it, we can thank you by this name.

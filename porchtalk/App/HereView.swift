@@ -28,6 +28,11 @@ struct HereView: View {
                 } label: {
                     Label("Put Porch Talk on your Lock Screen", systemImage: "lock.iphone")
                 }
+                Button {
+                    model.suggest(.saying)
+                } label: {
+                    Label("Suggest a saying or word from here", systemImage: "plus.bubble")
+                }
             }
             Section(model.place.regions.isEmpty ? "Sayings from all over" : "Sayings from around here") {
                 ForEach(more) { saying in

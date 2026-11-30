@@ -38,6 +38,7 @@ struct RootView: View {
             }
         }
         .sheet(isPresented: $model.showWidgetHelp) { WidgetHelpView() }
+        .sheet(item: $model.suggesting) { SuggestView(suggestion: $0) }
         .sheet(item: $model.shotRegion) { region in
             NavigationStack {
                 RegionView(region: region)
