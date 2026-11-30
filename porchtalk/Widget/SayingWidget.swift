@@ -28,6 +28,21 @@ struct PlaceIntent: WidgetConfigurationIntent {
 
     @Parameter(title: "Place", default: .here)
     var place: PlaceChoice
+
+    @Parameter(title: "Show", default: .both)
+    var show: ShowChoice
+}
+
+enum ShowChoice: String, AppEnum {
+    case both, sayings, words
+
+    static var typeDisplayRepresentation: TypeDisplayRepresentation { "Show" }
+
+    static var caseDisplayRepresentations: [ShowChoice: DisplayRepresentation] {
+        [.both: "Sayings and words", .sayings: "Sayings only", .words: "Words only"]
+    }
+
+    var mix: Mix { Mix(rawValue: rawValue) ?? .both }
 }
 
 struct SayingEntry: TimelineEntry {
@@ -47,7 +62,8 @@ struct SayingProvider: AppIntentTimelineProvider {
     func snapshot(for configuration: PlaceIntent, in context: Context) async -> SayingEntry {
         if context.isPreview { return placeholder(in: context) }
         let (place, missing) = await resolve(configuration, wait: 2)
-        return SayingEntry(date: .now, saying: SayingPicker.saying(for: place, at: .now), place: place, needsLocation: missing)
+        let saying = SayingPicker.saying(for: place, at: .now, mix: configuration.show.mix)
+        return SayingEntry(date: .now, saying: saying, place: place, needsLocation: missing)
     }
 
     func timeline(for configuration: PlaceIntent, in context: Context) async -> Timeline<SayingEntry> {
@@ -57,7 +73,8 @@ struct SayingProvider: AppIntentTimelineProvider {
         // a new saying each hour; after three hours the widget asks again, which also notices if you've moved
         let entries = (0..<4).map { i -> SayingEntry in
             let date = i == 0 ? now : hour.addingTimeInterval(Double(i) * 3600)
-            return SayingEntry(date: date, saying: SayingPicker.saying(for: place, at: date), place: place, needsLocation: missing)
+            return SayingEntry(date: date, saying: SayingPicker.saying(for: place, at: date, mix: configuration.show.mix),
+                               place: place, needsLocation: missing)
         }
         return Timeline(entries: entries, policy: .atEnd)
     }
@@ -126,75 +143,27 @@ struct SayingWidgetView: View {
     @Environment(\.widgetFamily) private var family
     let entry: SayingEntry
 
-    private var text: String {
-        entry.saying?.text ?? "Open Porch Talk to hear what folks say around here."
-    }
-    /// The region this saying comes from: the most local of the place's regions that says it,
-    /// or the saying's own region when the place has none.
     private var label: String {
-        if entry.needsLocation { return "Open Porch Talk" }
-        guard let saying = entry.saying else { return entry.place.shortLabel }
-        let id = entry.place.regions.first(where: { saying.regions.contains($0) }) ?? saying.regions.first
-        return id.flatMap { Library.shared.region($0)?.name } ?? entry.place.shortLabel
+        entry.needsLocation ? "Open Porch Talk" : SayingTile.label(for: entry.saying, at: entry.place)
     }
     private var link: URL {
         if let saying = entry.saying, !entry.needsLocation { return URL(string: "porchtalk://saying/\(saying.id)")! }
         return URL(string: "porchtalk://here")!
     }
+    private var style: SayingTile.Style {
+        switch family {
+        case .accessoryInline: return .inline
+        case .accessoryRectangular: return .rectangular
+        case .systemMedium: return .medium
+        default: return .small
+        }
+    }
 
     var body: some View {
-        Group {
-            switch family {
-            case .accessoryInline:
-                Text("“\(text)”")
-            case .accessoryRectangular:
-                rectangular
-            case .systemMedium:
-                card(size: 22, lines: 4)
-            default:
-                card(size: 17, lines: 5)
+        SayingTile(saying: entry.saying, label: label, style: style)
+            .widgetURL(link)
+            .containerBackground(for: .widget) {
+                if family == .systemSmall || family == .systemMedium { Theme.paper } else { Color.clear }
             }
-        }
-        .widgetURL(link)
-        .containerBackground(for: .widget) {
-            if family == .systemSmall || family == .systemMedium { Theme.paper } else { Color.clear }
-        }
-    }
-
-    /// Lock screen: the saying in up to three lines, the place underneath.
-    private var rectangular: some View {
-        VStack(alignment: .leading, spacing: 2) {
-            Text(text)
-                .font(.system(size: 15, weight: .semibold, design: .serif))
-                .lineLimit(3)
-                .minimumScaleFactor(0.7)
-                .widgetAccentable()
-            Text(label.uppercased())
-                .font(.system(size: 10, weight: .bold))
-                .lineLimit(1)
-                .opacity(0.7)
-        }
-        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
-    }
-
-    /// Home screen: the saying set like a quote on warm paper.
-    private func card(size: CGFloat, lines: Int) -> some View {
-        VStack(alignment: .leading, spacing: 6) {
-            Text("“")
-                .font(.system(size: 34, weight: .bold, design: .serif))
-                .foregroundStyle(Theme.amber)
-                .frame(height: 18, alignment: .top)
-            Text(text)
-                .font(.system(size: size, weight: .semibold, design: .serif))
-                .foregroundStyle(Theme.ink)
-                .lineLimit(lines)
-                .minimumScaleFactor(0.6)
-            Spacer(minLength: 0)
-            Text(label.uppercased())
-                .font(.system(size: 10, weight: .bold))
-                .foregroundStyle(Theme.amber)
-                .lineLimit(1)
-        }
-        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
     }
 }

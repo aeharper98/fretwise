@@ -1,0 +1,70 @@
+name: Porch Talk App Store listing
+
+# Takes the screenshots in the iPhone simulator, fills in Porch Talk's App Store listing (text,
+# categories, age rating, free price, availability, screenshots, newest build) and, when asked,
+# submits it for App Review. Run from the Actions tab after a TestFlight build has processed.
+on:
+  workflow_dispatch:
+    inputs:
+      submit:
+        description: Submit for App Review after updating the listing
+        type: boolean
+        default: false
+
+concurrency:
+  group: porchtalk-store
+  cancel-in-progress: false
+
+env:
+  APP_ID: com.aeharper98.porchtalk
+  HOMEBREW_NO_AUTO_UPDATE: 1
+
+jobs:
+  store:
+    runs-on: macos-latest
+    timeout-minutes: 75
+    env:
+      ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+      ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+      ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+    steps:
+      - name: Check that the Apple secrets are set
+        run: |
+          missing=0
+          for v in ASC_KEY_ID ASC_ISSUER_ID ASC_KEY_P8; do
+            if [ -z "${!v}" ]; then echo "::error::Add the repository secret $v (Settings > Secrets and variables > Actions)."; missing=1; fi
+          done
+          exit $missing
+
+      - uses: actions/checkout@v4
+
+      - uses: maxim-lobanov/setup-xcode@v1
+        with:
+          xcode-version: latest-stable
+
+      - name: Generate the Xcode project
+        run: |
+          brew install xcodegen
+          xcodegen generate --spec porchtalk/project.yml
+
+      - name: Take the screenshots
+        run: porchtalk/tools/screenshots.sh "$RUNNER_TEMP/shots"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: porchtalk-screenshots
+          path: ${{ runner.temp }}/shots
+          retention-days: 14
+
+      - name: Write the App Store Connect key
+        run: |
+          mkdir -p "$RUNNER_TEMP/keys"
+          printf '%s\n' "$ASC_KEY_P8" > "$RUNNER_TEMP/keys/AuthKey_$ASC_KEY_ID.p8"
+          echo "ASC_KEY_PATH=$RUNNER_TEMP/keys/AuthKey_$ASC_KEY_ID.p8" >> "$GITHUB_ENV"
+
+      - name: Update the listing${{ inputs.submit && ' and submit for review' || '' }}
+        run: python3 ci/asc_store.py "$APP_ID" porchtalk/store/metadata.json "$RUNNER_TEMP/shots" ${{ inputs.submit && '--submit' || '' }}
+
+      - name: Remove the key
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/keys"

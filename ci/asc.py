@@ -45,12 +45,15 @@ def token():
 
 
 TOKEN = None
+TOKEN_AT = 0.0
 
 
-def call(method, path, body=None):
-    global TOKEN
-    TOKEN = TOKEN or token()
-    req = urllib.request.Request(API + path, method=method,
+def call(method, path, body=None, api=None):
+    """One API request. `path` may include a query string; `api` overrides the base (for /v2)."""
+    global TOKEN, TOKEN_AT
+    if not TOKEN or time.time() - TOKEN_AT > 900:   # tokens last 1100 s; renew well before
+        TOKEN, TOKEN_AT = token(), time.time()
+    req = urllib.request.Request((api or API) + path, method=method,
                                  data=json.dumps(body).encode() if body is not None else None,
                                  headers={'Authorization': 'Bearer ' + TOKEN, 'Content-Type': 'application/json'})
     try:

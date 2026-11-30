@@ -6,8 +6,9 @@ struct HereView: View {
     @EnvironmentObject private var model: AppModel
     @State private var picking = false
 
-    private var now: Saying? { SayingPicker.saying(for: model.place, at: .now) }
-    private var more: [Saying] { SayingPicker.pool(for: model.place).filter { $0.id != now?.id } }
+    private var now: Saying? { model.pinnedNow ?? SayingPicker.saying(for: model.place, at: .now) }
+    private var more: [Saying] { SayingPicker.pool(for: model.place).filter { $0.id != now?.id && !$0.isWord } }
+    private var words: [Saying] { SayingPicker.pool(for: model.place).filter { $0.id != now?.id && $0.isWord } }
 
     var body: some View {
         List {
@@ -28,9 +29,16 @@ struct HereView: View {
                     Label("Put Porch Talk on your Lock Screen", systemImage: "lock.iphone")
                 }
             }
-            Section(model.place.regions.isEmpty ? "Sayings from all over" : "More from around here") {
+            Section(model.place.regions.isEmpty ? "Sayings from all over" : "Sayings from around here") {
                 ForEach(more) { saying in
                     NavigationLink(value: saying) { SayingRow(saying: saying) }
+                }
+            }
+            if !words.isEmpty {
+                Section(model.place.regions.isEmpty ? "Words from all over" : "Words from around here") {
+                    ForEach(words) { word in
+                        NavigationLink(value: word) { SayingRow(saying: word) }
+                    }
                 }
             }
         }
@@ -94,7 +102,12 @@ struct QuoteCard: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 8) {
-            Text("“\(saying.text)”")
+            if saying.isWord {
+                Text("WORD")
+                    .font(.caption2.weight(.heavy))
+                    .foregroundStyle(Theme.amber)
+            }
+            Text(saying.display)
                 .font(.system(.title2, design: .serif).weight(.semibold))
                 .foregroundStyle(Theme.ink)
                 .fixedSize(horizontal: false, vertical: true)

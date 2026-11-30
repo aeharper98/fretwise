@@ -1,11 +1,13 @@
 import Foundation
 
-/// One saying and what it means. Loaded from sayings.json, which tools/build.py makes from data/.
+/// One saying, or one regional word ("kind": "word"), and what it means. Loaded from sayings.json,
+/// which tools/build.py makes from data/.
 struct Saying: Codable, Identifiable, Hashable {
     let id: String
     let text: String
     let means: String
     let regions: [String]
+    var kind: String?
     var whereSaid: String?
     var origin: String?
     var example: String?
@@ -13,9 +15,19 @@ struct Saying: Codable, Identifiable, Hashable {
     var literal: String?   // word for word, for sayings in another language
 
     enum CodingKeys: String, CodingKey {
-        case id, text, means, regions, origin, example, say, literal
+        case id, text, means, regions, kind, origin, example, say, literal
         case whereSaid = "where"
     }
+
+    var isWord: Bool { kind == "word" }
+
+    /// Sayings go in quotes; words stand on their own.
+    var display: String { isWord ? text : "“\(text)”" }
+}
+
+/// What the widget shows: sayings and words mixed, or just one of them.
+enum Mix: String {
+    case both, sayings, words
 }
 
 /// A place whose sayings travel together, like Appalachia or New York City.
@@ -105,26 +117,52 @@ enum SayingPicker {
         return out.isEmpty ? library.sayings : out
     }
 
-    /// The saying for the hour that holds `date`. Each day walks the pool in a fresh shuffled order,
-    /// so the lock screen changes every hour. The most local region's sayings go in twice, so they
-    /// come up about twice as often as the wider region's.
-    static func saying(for place: Place, at date: Date) -> Saying? {
-        let pool = pool(for: place)
-        guard !pool.isEmpty else { return nil }
-        var weighted = pool
-        if place.regions.count > 1, let first = place.regions.first {
-            weighted += pool.filter { $0.regions.contains(first) }
-        }
-        let calendar = Calendar.current
-        let day = calendar.ordinality(of: .day, in: .era, for: date) ?? 0
-        let hour = calendar.component(.hour, from: date)
-        var rng = SeededRandom(seed: UInt64(day) &* 0x9E37_79B9_7F4A_7C15 ^ stableHash(place.regions.joined(separator: ",")))
-        var order = weighted.shuffled(using: &rng)
-        // the same saying twice in a row looks like the widget is stuck
-        for i in 1..<max(order.count, 1) where order[i].id == order[i - 1].id {
-            if let j = order.indices.first(where: { $0 > i && order[$0].id != order[i].id }) { order.swapAt(i, j) }
-        }
+    /// The saying (or word) for the hour that holds `date`. Each day walks the pool in a fresh
+    /// shuffled order, so the lock screen changes every hour without repeats. Two of every three
+    /// come from the most local region, and with `.both` two sayings go by for every word.
+    static func saying(for place: Place, at date: Date, mix: Mix = .both) -> Saying? {
+        let order = dayOrder(for: place, at: date, mix: mix)
+        guard !order.isEmpty else { return nil }
+        let hour = Calendar.current.component(.hour, from: date)
         return order[hour % order.count]
+    }
+
+    static func dayOrder(for place: Place, at date: Date, mix: Mix) -> [Saying] {
+        let all = pool(for: place)
+        let day = Calendar.current.ordinality(of: .day, in: .era, for: date) ?? 0
+        var rng = SeededRandom(seed: UInt64(day) &* 0x9E37_79B9_7F4A_7C15 ^ stableHash(place.regions.joined(separator: ",")))
+        let sayings = localFirst(all.filter { !$0.isWord }, place: place, rng: &rng)
+        let words = localFirst(all.filter { $0.isWord }, place: place, rng: &rng)
+        switch mix {
+        case .sayings: return sayings.isEmpty ? words : sayings
+        case .words: return words.isEmpty ? sayings : words
+        case .both: return interleave(sayings, words, every: 2)
+        }
+    }
+
+    /// Shuffled, with two from the place's most local region for each one from its wider regions.
+    private static func localFirst(_ items: [Saying], place: Place, rng: inout SeededRandom) -> [Saying] {
+        guard place.regions.count > 1, let first = place.regions.first else { return items.shuffled(using: &rng) }
+        let local = items.filter { $0.regions.contains(first) }.shuffled(using: &rng)
+        let rest = items.filter { !$0.regions.contains(first) }.shuffled(using: &rng)
+        return interleave(local, rest, every: 2)
+    }
+
+    /// `every` items from `a`, then one from `b`, until both run out.
+    private static func interleave(_ a: [Saying], _ b: [Saying], every: Int) -> [Saying] {
+        var out: [Saying] = []
+        var i = 0, j = 0
+        while i < a.count || j < b.count {
+            for _ in 0..<every where i < a.count {
+                out.append(a[i])
+                i += 1
+            }
+            if j < b.count {
+                out.append(b[j])
+                j += 1
+            }
+        }
+        return out
     }
 
     static func stableHash(_ s: String) -> UInt64 {

@@ -1,18 +1,22 @@
 #!/usr/bin/env python3
 """Builds Porch Talk's data from porchtalk/data and checks it.
 
-    python3 porchtalk/tools/build.py          write Shared/sayings.json and Widget/PlaceChoice.swift
-    python3 porchtalk/tools/build.py --check  fail if the data has problems or the outputs are stale
+    python3 porchtalk/tools/build.py             write Shared/sayings.json and Widget/PlaceChoice.swift
+    python3 porchtalk/tools/build.py --check     fail if the data has problems or the outputs are stale
+    python3 porchtalk/tools/build.py --validate  only check the data; write nothing
 
-data/regions/*.json: one file per region: id, name, country (ISO code), lang (voice), blurb, and its
-sayings. A saying can list "also": [other region ids]. data/places.json: ordered rules that map a
-country, state, town or coordinates to regions; the first rule that matches wins.
+data/regions/*.json: one file per region: id, name, country (ISO code), lang (voice), blurb, its
+sayings and its words. Sayings have id, text, means; words have id (starting "w-"), word, means.
+Both can have where, origin, example, say, literal, and "also": [other region ids].
+data/places.json: ordered rules that map a country, state, town or coordinates to regions; the
+first rule that matches wins. Words go into sayings.json beside the sayings, with "kind": "word".
 """
 import glob, json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SAYING_KEYS = {'id', 'text', 'means', 'where', 'origin', 'example', 'say', 'literal', 'also'}
-REGION_KEYS = {'id', 'name', 'country', 'lang', 'blurb', 'sayings'}
+WORD_KEYS = {'id', 'word', 'means', 'where', 'origin', 'example', 'say', 'literal', 'also'}
+REGION_KEYS = {'id', 'name', 'country', 'lang', 'blurb', 'sayings', 'words'}
 RULE_KEYS = {'country', 'state', 'cities', 'minLat', 'maxLat', 'minLon', 'maxLon', 'regions', 'note'}
 COUNTRY_ORDER = ['US', 'GB', 'IE', 'CA', 'AU', 'NZ']
 
@@ -40,6 +44,16 @@ def load():
             out = {k: s[k] for k in ('id', 'text', 'means', 'where', 'origin', 'example', 'say', 'literal') if s.get(k)}
             out['regions'] = [r['id']] + [x for x in s.get('also', []) if x != r['id']]
             sayings.append(out)
+        for w in r.get('words', []):
+            extra = set(w) - WORD_KEYS
+            if extra: problems.append(f"{name} {w.get('id')}: unknown keys {sorted(extra)}")
+            for k in ('id', 'word', 'means'):
+                if not w.get(k): problems.append(f"{name} {w.get('id')}: missing {k}")
+            if not str(w.get('id', '')).startswith('w-'): problems.append(f"{name} {w.get('id')}: word ids start with w-")
+            out = {'id': w.get('id', ''), 'text': w.get('word', ''), 'kind': 'word'}
+            out.update({k: w[k] for k in ('means', 'where', 'origin', 'example', 'say', 'literal') if w.get(k)})
+            out['regions'] = [r['id']] + [x for x in w.get('also', []) if x != r['id']]
+            sayings.append(out)
     places = json.load(open(os.path.join(ROOT, 'data', 'places.json'), encoding='utf-8'))
     ids = [r['id'] for r in regions]
     for dup in {i for i in ids if ids.count(i) > 1}: problems.append(f'region id {dup} used twice')
@@ -57,7 +71,7 @@ def load():
         for x in rule.get('regions', []):
             if x not in known: problems.append(f'places rule {i}: unknown region {x}')
     for r in regions:
-        n = sum(1 for s in sayings if r['id'] in s['regions'])
+        n = sum(1 for s in sayings if r['id'] in s['regions'] and s.get('kind') != 'word')
         if n < 5: problems.append(f"{r['id']}: only {n} sayings; a widget needs at least 5 to rotate")
     order = lambda r: (COUNTRY_ORDER.index(r['country']) if r['country'] in COUNTRY_ORDER else len(COUNTRY_ORDER), r['country'], ids.index(r['id']))
     regions.sort(key=order)
@@ -85,6 +99,12 @@ def main():
         os.path.join(ROOT, 'Shared', 'sayings.json'): json.dumps(library, ensure_ascii=False, indent=1) + '\n',
         os.path.join(ROOT, 'Widget', 'PlaceChoice.swift'): swift_enum(library),
     }
+    if '--validate' in sys.argv:
+        for p in problems: print('problem:', p)
+        if problems: sys.exit(1)
+        n_words = sum(1 for s in library['sayings'] if s.get('kind') == 'word')
+        print(f"data is fine: {len(library['sayings']) - n_words} sayings and {n_words} words")
+        return
     check = '--check' in sys.argv
     if check:
         for path, text in outputs.items():
@@ -94,9 +114,11 @@ def main():
     if problems: sys.exit(1)
     if not check:
         for path, text in outputs.items(): open(path, 'w', encoding='utf-8').write(text)
-    per = {r['id']: sum(1 for s in library['sayings'] if r['id'] in s['regions']) for r in library['regions']}
-    print(f"{len(library['sayings'])} sayings in {len(library['regions'])} regions, {len(library['places'])} place rules")
-    print(', '.join(f'{k} {v}' for k, v in per.items()))
+    words = [s for s in library['sayings'] if s.get('kind') == 'word']
+    per = {r['id']: (sum(1 for s in library['sayings'] if r['id'] in s['regions'] and s.get('kind') != 'word'),
+                     sum(1 for s in words if r['id'] in s['regions'])) for r in library['regions']}
+    print(f"{len(library['sayings']) - len(words)} sayings and {len(words)} words in {len(library['regions'])} regions, {len(library['places'])} place rules")
+    print(', '.join(f'{k} {a}+{b}w' for k, (a, b) in per.items()))
 
 
 if __name__ == '__main__':

@@ -12,7 +12,7 @@ struct ExploreView: View {
                                 Text(region.name)
                                     .font(.system(.body, design: .serif).weight(.semibold))
                                     .foregroundStyle(Theme.ink)
-                                Text("\(Library.shared.sayings(in: region.id).count) sayings")
+                                Text(counts(region))
                                     .font(.caption)
                                     .foregroundStyle(Theme.muted)
                             }
@@ -27,6 +27,13 @@ struct ExploreView: View {
         .navigationDestination(for: Region.self) { RegionView(region: $0) }
         .navigationDestination(for: Saying.self) { SayingDetailView(saying: $0) }
     }
+
+    private func counts(_ region: Region) -> String {
+        let all = Library.shared.sayings(in: region.id)
+        let words = all.filter(\.isWord).count
+        let sayings = all.count - words
+        return words == 0 ? "\(sayings) sayings" : "\(sayings) sayings · \(words) words"
+    }
 }
 
 struct RegionView: View {
@@ -40,9 +47,17 @@ struct RegionView: View {
                     .foregroundStyle(Theme.muted)
                     .listRowBackground(Color.clear)
             }
-            Section {
-                ForEach(Library.shared.sayings(in: region.id)) { saying in
+            Section("Sayings") {
+                ForEach(Library.shared.sayings(in: region.id).filter { !$0.isWord }) { saying in
                     NavigationLink(value: saying) { SayingRow(saying: saying) }
+                }
+            }
+            let words = Library.shared.sayings(in: region.id).filter(\.isWord)
+            if !words.isEmpty {
+                Section("Words") {
+                    ForEach(words) { word in
+                        NavigationLink(value: word) { SayingRow(saying: word) }
+                    }
                 }
             }
         }
@@ -97,7 +112,12 @@ struct SayingDetailView: View {
         ScrollView {
             VStack(alignment: .leading, spacing: 22) {
                 VStack(alignment: .leading, spacing: 10) {
-                    Text("“\(saying.text)”")
+                    if saying.isWord {
+                        Text("A WORD FROM \((regions.first?.name ?? "HERE").uppercased())")
+                            .font(.caption.weight(.heavy))
+                            .foregroundStyle(Theme.amber)
+                    }
+                    Text(saying.display)
                         .font(.system(.largeTitle, design: .serif).weight(.bold))
                         .foregroundStyle(Theme.ink)
                         .fixedSize(horizontal: false, vertical: true)
@@ -154,7 +174,7 @@ struct SayingDetailView: View {
     }
 
     private var shareText: String {
-        "“\(saying.text)” — \(saying.means)"
+        "\(saying.display) — \(saying.means)"
     }
 
     private func heading(_ text: String) -> some View {

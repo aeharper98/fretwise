@@ -19,6 +19,14 @@ final class AppModel: NSObject, ObservableObject, CLLocationManagerDelegate {
     }
     @Published var opened: Saying?
     @Published var showWidgetHelp = false
+    @Published var tab: AppTab = .here
+
+    // Screenshot mode, from launch arguments (see porchtalk/tools/screenshots.sh): a fixed place,
+    // a fixed saying for the hour, and a screen to open, so App Store screenshots come out the same.
+    @Published var shotLock: Saying?
+    @Published var shotRegion: Region?
+    private(set) var pinnedNow: Saying?
+    private var shotPlace: Place?
 
     private let manager = CLLocationManager()
     private var found: Place?
@@ -29,16 +37,37 @@ final class AppModel: NSObject, ObservableObject, CLLocationManagerDelegate {
         saved = UserDefaults.standard.stringArray(forKey: "saved") ?? []
         place = PlaceCache.last ?? .anywhere
         super.init()
+        readScreenshotArguments()
         manager.delegate = self
         manager.desiredAccuracy = kCLLocationAccuracyKilometer
         refreshPlace()
-        if found != nil { status = .found }
+        if found != nil || shotPlace != nil { status = .found }
+    }
+
+    private func readScreenshotArguments() {
+        let args = ProcessInfo.processInfo.arguments
+        func value(_ key: String) -> String? {
+            guard let i = args.firstIndex(of: key), i + 1 < args.count else { return nil }
+            return args[i + 1]
+        }
+        if let spec = value("-place") {   // "Knoxville, Tennessee|appalachia,south"
+            let parts = spec.split(separator: "|", maxSplits: 1).map(String.init)
+            if parts.count == 2 { shotPlace = Place(name: parts[0], regions: parts[1].split(separator: ",").map(String.init)) }
+        }
+        let library = Library.shared
+        pinnedNow = value("-now").flatMap { library.saying($0) }
+        opened = value("-open").flatMap { library.saying($0) }
+        shotLock = value("-lock").flatMap { library.saying($0) }
+        shotRegion = value("-region").flatMap { library.region($0) }
+        if let tab = value("-tab").flatMap(AppTab.init(rawValue:)) { self.tab = tab }
+        if let saved = value("-saved") { self.saved = saved.split(separator: ",").map(String.init) }
     }
 
     var authorization: CLAuthorizationStatus { manager.authorizationStatus }
 
     /// Asks for location the first time; afterwards just looks again.
     func locate() {
+        if shotPlace != nil { return }
         switch manager.authorizationStatus {
         case .notDetermined:
             status = .finding
@@ -52,7 +81,9 @@ final class AppModel: NSObject, ObservableObject, CLLocationManagerDelegate {
     }
 
     private func refreshPlace() {
-        if let id = pickedRegion, let region = Library.shared.region(id) {
+        if let shotPlace {
+            place = shotPlace
+        } else if let id = pickedRegion, let region = Library.shared.region(id) {
             place = Place(name: region.name, regions: [region.id])
         } else {
             place = found ?? .anywhere
@@ -62,6 +93,7 @@ final class AppModel: NSObject, ObservableObject, CLLocationManagerDelegate {
     nonisolated func locationManagerDidChangeAuthorization(_ manager: CLLocationManager) {
         let status = manager.authorizationStatus
         Task { @MainActor in
+            if self.shotPlace != nil { return }
             switch status {
             case .authorizedWhenInUse, .authorizedAlways:
                 self.status = .finding
@@ -113,6 +145,8 @@ final class AppModel: NSObject, ObservableObject, CLLocationManagerDelegate {
         }
     }
 }
+
+enum AppTab: String { case here, explore, saved }
 
 /// Reads sayings aloud in the voice of their region, through the speaker even with the ringer off.
 @MainActor
