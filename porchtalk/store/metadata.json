@@ -11,6 +11,7 @@
   "primaryCategory": "REFERENCE",
   "secondaryCategory": "LIFESTYLE",
   "releaseType": "AFTER_APPROVAL",
+  "excludeTerritories": ["CHN"],
   "reviewNotes": "Porch Talk shows a regional saying or word in a Lock Screen or Home Screen widget, chosen from the device's location (While Using the App or Widgets). To see another region without moving, tap Pick a place on the Here tab, or touch and hold the widget and choose Edit Widget. There is no account or sign-in, and the app collects no data.",
   "screenshotDisplayType": "APP_IPHONE_67"
 }

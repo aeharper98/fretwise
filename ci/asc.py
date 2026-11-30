@@ -87,7 +87,8 @@ def errors(r):
         for where, errs in (assoc.items() if isinstance(assoc, dict) else [('', assoc)]):
             for a in errs if isinstance(errs, list) else [errs]:
                 if isinstance(a, dict):
-                    out.append(f"[{where}] {a.get('title', '')}: {a.get('detail', '')}")
+                    code = f" ({a['code']})" if a.get('code') else ''
+                    out.append(f"[{where}] {a.get('title', '')}: {a.get('detail', '')}{code}")
     return '; '.join(out) or json.dumps(r)[:400]
 
 

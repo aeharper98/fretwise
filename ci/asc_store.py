@@ -5,14 +5,18 @@
 
 Sets the version's description, keywords, promotional text and URLs; the subtitle and privacy policy
 URL; categories, age rating (every question answered "none"), content rights, a free price and
-availability everywhere; uploads the screenshots (PNG files, in name order); attaches the newest
-processed build; and with --submit, sends the version to App Review. Apple's API can't fill in the
-App Privacy answers, and App Review contact details are personal, so those are done once on the
-website; when they're missing the submit step says so.
+availability everywhere except the metadata's excludeTerritories; uploads the screenshots (PNG files,
+in name order); attaches the newest processed build; and with --submit, sends the version to App
+Review. Apple's API can't fill in the App Privacy answers, and App Review contact details are
+personal, so those are done once on the website; when they're missing the submit step says so.
+
+China mainland (CHN) is best left out: it blocks the submission until its App Compliance declarations
+(a security assessment and one on AI-generated content) are answered, which only the website can do,
+and it needs a government ICP filing.
 
 Uses asc.py for the API key (ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_PATH).
 """
-import hashlib, json, os, re, sys, time, urllib.parse, urllib.request
+import base64, hashlib, json, os, re, sys, time, urllib.parse, urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import asc  # noqa: E402
@@ -169,10 +173,44 @@ def free_price(app):
         'Price: free')
 
 
-def availability(app):
+def territory_of(ta):
+    """The territory code of a territoryAvailabilities resource: from its relationship, or else from its
+    id, which is base64 JSON like {"s": app id, "t": "CHN"}."""
+    t = (((ta.get('relationships') or {}).get('territory') or {}).get('data') or {}).get('id')
+    if t:
+        return t
+    try:
+        return json.loads(base64.urlsafe_b64decode(ta['id'] + '=' * (-len(ta['id']) % 4))).get('t')
+    except (ValueError, KeyError):
+        return None
+
+
+def availability(app, leave_out=()):
+    """On sale everywhere except the territories in `leave_out`. When availability is already set, any of
+    those still on are turned off."""
+    leave_out = set(leave_out)
+    v2 = asc.API.replace('/v1', '/v2')
     st, r = asc.call('GET', f"/apps/{app['id']}/appAvailabilityV2")
     if st == 200 and r.get('data'):
-        print('Availability: already set')
+        path, on, off = f"/appAvailabilities/{r['data']['id']}/territoryAvailabilities?include=territory&limit=200", 0, []
+        while path:
+            st, rr = asc.call('GET', path, api=v2)
+            if st != 200:
+                problems.append(f'availability: could not read the territories: {asc.errors(rr)}')
+                print(f'::warning::Could not read the territories ({st}): {asc.errors(rr)}')
+                return
+            for ta in rr['data']:
+                t = territory_of(ta)
+                if ta['attributes'].get('available') and t in leave_out:
+                    if send('PATCH', f"/territoryAvailabilities/{ta['id']}", {'data': {
+                            'type': 'territoryAvailabilities', 'id': ta['id'], 'attributes': {'available': False}}},
+                            f'Availability: take {t} off'):
+                        off.append(t)
+                        continue
+                on += bool(ta['attributes'].get('available'))
+            nxt = rr.get('links', {}).get('next')
+            path = nxt.split('/v2', 1)[1] if nxt else None
+        print(f'Availability: on sale in {on} countries and regions' + (f" (just took off {', '.join(off)})" if off else ''))
         return
     territories, path = [], '/territories?limit=200'
     while path:
@@ -181,15 +219,15 @@ def availability(app):
         nxt = rr.get('links', {}).get('next')
         path = nxt.split('/v1', 1)[1] if nxt else None
     data = [{'type': 'territoryAvailabilities', 'id': f'${{{t}}}'} for t in territories]
-    included = [{'type': 'territoryAvailabilities', 'id': f'${{{t}}}', 'attributes': {'available': True},
+    included = [{'type': 'territoryAvailabilities', 'id': f'${{{t}}}', 'attributes': {'available': t not in leave_out},
                  'relationships': {'territory': {'data': {'type': 'territories', 'id': t}}}} for t in territories]
     body = {'data': {'type': 'appAvailabilities', 'attributes': {'availableInNewTerritories': True},
                      'relationships': {'app': {'data': {'type': 'apps', 'id': app['id']}},
                                        'territoryAvailabilities': {'data': data}}},
             'included': included}
-    st, r = asc.call('POST', '/appAvailabilities', body, api=asc.API.replace('/v1', '/v2'))
+    st, r = asc.call('POST', '/appAvailabilities', body, api=v2)
     if st in (200, 201):
-        print(f'Availability: {len(territories)} countries and regions')
+        print(f'Availability: {len([t for t in territories if t not in leave_out])} countries and regions')
     else:
         problems.append(f'availability: {asc.errors(r)}')
         print(f'::warning::Availability failed ({st}): {asc.errors(r)}')
@@ -302,7 +340,7 @@ def main():
     age_rating(info)
     content_rights(app)
     free_price(app)
-    availability(app)
+    availability(app, meta.get('excludeTerritories', []))
     if vloc:
         screenshots(vloc, meta['screenshotDisplayType'], shots)
     attach_build(app, version)
