@@ -3,12 +3,17 @@ import SwiftUI
 @main
 struct PorchTalkApp: App {
     @StateObject private var model = AppModel()
+    @Environment(\.scenePhase) private var phase
 
     var body: some Scene {
         WindowGroup {
             RootView()
                 .environmentObject(model)
                 .onOpenURL { model.open($0) }
+                .onChange(of: phase) { _, phase in if phase == .active { model.becameActive() } }
+                .onReceive(NotificationCenter.default.publisher(for: UIApplication.significantTimeChangeNotification)) { _ in
+                    model.refreshToday()
+                }
                 .tint(Theme.amber)
         }
     }

@@ -71,12 +71,15 @@ struct SayingProvider: AppIntentTimelineProvider {
         let now = Date()
         let calendar = Calendar.current
         let midnight = calendar.date(byAdding: .day, value: 1, to: calendar.startOfDay(for: now)) ?? now.addingTimeInterval(86_400)
-        // today's saying now and tomorrow's at midnight; every few hours the widget looks again,
-        // which is how it notices that you've moved (and so gets that place's saying)
-        let entries = [now, midnight].map { date in
-            SayingEntry(date: date, saying: SayingPicker.saying(for: place, on: date, mix: configuration.show.mix),
-                        place: place, needsLocation: missing)
-        }
+        // today's saying now and tomorrow's at midnight (worked out ahead, so nothing is written for
+        // it yet); every few hours the widget looks again, which is how it notices that you've moved
+        let mix = configuration.show.mix
+        let entries = [
+            SayingEntry(date: now, saying: SayingPicker.saying(for: place, on: now, mix: mix),
+                        place: place, needsLocation: missing),
+            SayingEntry(date: midnight, saying: SayingPicker.saying(for: place, on: midnight, mix: mix, record: false),
+                        place: place, needsLocation: missing),
+        ]
         return Timeline(entries: entries, policy: .after(now.addingTimeInterval(3 * 3600)))
     }
 

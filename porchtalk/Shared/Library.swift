@@ -117,15 +117,48 @@ enum SayingPicker {
         return out.isEmpty ? library.sayings : out
     }
 
-    /// Today's saying (or word) for a place: one a day. Each place has its own fixed shuffled order
-    /// and each day takes the next one, so nothing repeats until the whole list has gone by, and
-    /// the app and the widget agree. Moving somewhere new starts that place's list. Two of every
-    /// three come from the most local region, and with `.both` two sayings go by for every word.
-    static func saying(for place: Place, on date: Date, mix: Mix = .both) -> Saying? {
+    /// Today's saying (or word) for a place: one a day, the same in the app and on the widget.
+    /// It stays all day unless you go somewhere it isn't said; then that place gets its own (and
+    /// coming back the same day brings back the one you had). A new day never brings back one
+    /// already shown, from any place, until everything for where you are has been shown; then the
+    /// one shown longest ago comes first. The choices live in `DailyLog`, shared by the app and the
+    /// widget. `record: false` looks ahead without writing anything (the widget's midnight entry).
+    static func saying(for place: Place, on date: Date, mix: Mix = .both, record: Bool = true) -> Saying? {
         let order = order(for: place, mix: mix)
         guard !order.isEmpty else { return nil }
-        let day = Calendar.current.ordinality(of: .day, in: .era, for: date) ?? 0
-        return order[day % order.count]
+        let day = dayNumber(date)
+        let stored = DailyLog.load() ?? DailyLog()
+        var log = stored
+        if day < log.day { log = DailyLog(day: day, seen: log.seen) }   // asked about a day already past
+        log.roll(to: day)
+        let saying = pick(from: order, key: place.regions.joined(separator: ","), mix: mix, day: day, log: &log)
+        if record && day >= stored.day && log != stored { log.save() }
+        return saying
+    }
+
+    static func dayNumber(_ date: Date) -> Int {
+        Calendar.current.ordinality(of: .day, in: .era, for: date) ?? 0
+    }
+
+    /// The choice itself, given what's been shown (see `saying(for:on:mix:record:)`).
+    static func pick(from order: [Saying], key: String, mix: Mix, day: Int, log: inout DailyLog) -> Saying {
+        func inOrder(_ id: String?) -> Saying? { id.flatMap { id in order.first { $0.id == id } } }
+        if let kept = inOrder(log.current[mix.rawValue]) { return kept }
+        if let back = inOrder(log.here[key]) {
+            log.current[mix.rawValue] = back.id
+            return back
+        }
+        let today = Set(log.current.values).union(log.here.values)
+        var when: [String: Int] = [:]
+        for (i, id) in log.seen.enumerated() { when[id] = i }
+        let start = day % order.count
+        let turn = Array(order[start...] + order[..<start])
+        let choice = turn.first { when[$0.id] == nil && !today.contains($0.id) }
+            ?? turn.filter { !today.contains($0.id) }.min { when[$0.id, default: -1] < when[$1.id, default: -1] }
+            ?? turn[0]
+        log.here[key] = choice.id
+        log.current[mix.rawValue] = choice.id
+        return choice
     }
 
     static func order(for place: Place, mix: Mix) -> [Saying] {

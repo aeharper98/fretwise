@@ -18,6 +18,8 @@ final class AppModel: NSObject, ObservableObject, CLLocationManagerDelegate {
         didSet { UserDefaults.standard.set(saved, forKey: "saved") }
     }
     @Published var opened: Saying?
+    /// Today's saying for where you are: the same one the Lock Screen widget shows.
+    @Published private(set) var today: Saying?
     @Published var showWidgetHelp = false
     @Published var tab: AppTab = .here
     @Published var suggesting: Suggestion?
@@ -95,6 +97,7 @@ final class AppModel: NSObject, ObservableObject, CLLocationManagerDelegate {
     private func refreshPlace() {
         if let shotPlace {
             place = shotPlace
+            refreshToday()
             return
         }
         let before = place
@@ -108,6 +111,28 @@ final class AppModel: NSObject, ObservableObject, CLLocationManagerDelegate {
             SharedPlace.save(place, picked: pickedRegion != nil)
         }
         if place != before { WidgetCenter.shared.reloadAllTimelines() }
+        refreshToday()
+    }
+
+    /// Works out today's saying (also at midnight and whenever the app comes back). When that
+    /// picks a new one, the widget is told to catch up so the two keep showing the same saying.
+    func refreshToday() {
+        if let pinnedNow {
+            today = pinnedNow
+            return
+        }
+        let before = DailyLog.load()
+        today = SayingPicker.saying(for: place, on: .now)
+        if DailyLog.load() != before { WidgetCenter.shared.reloadAllTimelines() }
+    }
+
+    /// Back in the app: a new day may have started, and you may have moved since it last looked.
+    func becameActive() {
+        refreshToday()
+        if shotPlace == nil, pickedRegion == nil,
+           [.authorizedWhenInUse, .authorizedAlways].contains(manager.authorizationStatus) {
+            manager.requestLocation()
+        }
     }
 
     nonisolated func locationManagerDidChangeAuthorization(_ manager: CLLocationManager) {

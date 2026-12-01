@@ -62,13 +62,6 @@
       "example": "Pizza or pasta? Das ist mir Wurst."
     },
     {
-      "id": "schwein-pfeift",
-      "text": "Ich glaub, mein Schwein pfeift!",
-      "means": "I don't believe it! You've got to be kidding!",
-      "literal": "I think my pig's whistling!",
-      "example": "Ten euros for a sandwich? Ich glaub, mein Schwein pfeift!"
-    },
-    {
       "id": "hund-begraben",
       "text": "Da liegt der Hund begraben.",
       "means": "That's the heart of the matter; that's the real problem.",

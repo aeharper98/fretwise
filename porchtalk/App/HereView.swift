@@ -6,7 +6,7 @@ struct HereView: View {
     @EnvironmentObject private var model: AppModel
     @State private var picking = false
 
-    private var now: Saying? { model.pinnedNow ?? SayingPicker.saying(for: model.place, on: .now) }
+    private var now: Saying? { model.today }
     private var more: [Saying] { SayingPicker.pool(for: model.place).filter { $0.id != now?.id && !$0.isWord } }
     private var words: [Saying] { SayingPicker.pool(for: model.place).filter { $0.id != now?.id && $0.isWord } }
 
@@ -23,7 +23,7 @@ struct HereView: View {
                 } header: {
                     Text("Today's saying")
                 } footer: {
-                    Text("The same one is on your Lock Screen widget. A new one comes tomorrow, or as soon as you're somewhere new.")
+                    Text("The same one is on your Lock Screen widget. A new one comes every day, and none comes back until you've seen every one from here. Go somewhere this one isn't said and you'll get one from there.")
                 }
             }
             Section {
@@ -214,7 +214,7 @@ struct WidgetHelpView: View {
                     step(2, "Tap Customize, then choose the Lock Screen.")
                     step(3, "Tap the widget area under the clock and choose Porch Talk. The wide one shows the whole saying.")
                     step(4, "On iOS 26 you can drag the widget row down to the bottom of the screen, just above the flashlight and camera.")
-                    step(5, "Tap Done. A new saying shows up every day, and right away when you're somewhere new. Tap it to read what it means.")
+                    step(5, "Tap Done. A new saying shows up every day, and it never repeats until you've seen them all. Tap it to read what it means.")
                 } header: {
                     Text("Lock Screen")
                 }

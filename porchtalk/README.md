@@ -1,6 +1,6 @@
 # Porch Talk
 
-A lock screen widget that shows a saying people say where you are, a new one every day (and right away when you move somewhere new). Tap it and
+A lock screen widget that shows a saying people say where you are, a new one every day, never repeating until every saying for where you are has been shown (and one from there when you travel somewhere it isn't said). Tap it and
 the app explains what it means, where you'll hear it, where it comes from (when anyone knows), and how
 to use it, with Hear it (read aloud in the region's accent where iOS has one), Save and Share.
 
